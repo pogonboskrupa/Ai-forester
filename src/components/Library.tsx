@@ -367,8 +367,6 @@ export function Library() {
           </>
         ) : (
           <>
-            <h1>Biblioteka propisa</h1>
-            <p class="muted">{laws.value.length} propisa · {articles.value.length} članova · {faq.value.length} pripremljenih odgovora. Radi i bez interneta.</p>
             <div class="segmented" role="tablist">
               <button role="tab" aria-selected={tab === 'laws'} class={tab === 'laws' ? 'on' : ''} onClick={() => setTab('laws')}><Icon name="book" size={16} /> Propisi</button>
               <button role="tab" aria-selected={tab === 'faq'} class={tab === 'faq' ? 'on' : ''} onClick={() => setTab('faq')}><Icon name="check" size={16} /> Pitanja</button>
@@ -378,23 +376,27 @@ export function Library() {
             </div>
             {tab === 'saved' ? <SavedView /> : tab === 'faq' ? <FaqList /> : tab === 'duties' ? <DutiesView /> : tab === 'spd' && privateUnlocked.value ? <SpdView /> : <>
             <div class="searchbox big"><Icon name="search" size={18} /><input placeholder="Pretraži sve članove (npr. doznaka, otpremni iskaz, kazna)…" value={term} onInput={(e) => setTerm(e.currentTarget.value)} /></div>
-            <div class="filters scroll-x">
-              <button class={`chip ${!level ? 'on' : ''}`} onClick={() => setLevel(null)}>Svi nivoi</button>
-              {(laws.value.some((x) => x.level === 'ŠPD') ? [...LEVELS, 'ŠPD' as const] : LEVELS).map((l) => <button key={l} class={`chip ${level === l ? 'on' : ''}`} onClick={() => setLevel(level === l ? null : l)}>{l}</button>)}
-              <span class="sep" />
-              <button class={`chip ${!topic ? 'on' : ''}`} onClick={() => setTopic(null)}>Sve teme</button>
-              {topics.map((tp) => <button key={tp} class={`chip ${topic === tp ? 'on' : ''}`} onClick={() => { setTopic(topic === tp ? null : tp); setSub('generalno'); }}>{tp}</button>)}
+            <div class="lib-filters">
+              <label class="field">Nivo
+                <select class="select" value={level ?? ''} onChange={(e) => setLevel((e.currentTarget.value || null) as Level | null)}>
+                  <option value="">Svi nivoi</option>
+                  {(laws.value.some((x) => x.level === 'ŠPD') ? [...LEVELS, 'ŠPD' as const] : LEVELS).map((l) => <option key={l} value={l}>{l}</option>)}
+                </select>
+              </label>
+              <label class="field">Tema
+                <select class="select" value={topic ?? ''} onChange={(e) => { setTopic(e.currentTarget.value || null); setSub('generalno'); }}>
+                  <option value="">Sve teme</option>
+                  {topics.map((tp) => <option key={tp} value={tp}>{tp}</option>)}
+                </select>
+              </label>
+              {forestry && (
+                <label class="field wide">Oblast šumarstva
+                  <select class="select" value={sub} onChange={(e) => setSub(e.currentTarget.value as Sub)}>
+                    {SUB_TABS.map((st) => <option key={st.id} value={st.id}>{st.label} ({st.id === 'generalno' ? shown.length : (subIndex.get(st.id)?.length ?? 0)})</option>)}
+                  </select>
+                </label>
+              )}
             </div>
-            {forestry && (
-              <div class="subtopics" role="tablist" aria-label="Podkategorije šumarstva">
-                {SUB_TABS.map((st) => (
-                  <button key={st.id} role="tab" aria-selected={sub === st.id} class={`subtopic ${sub === st.id ? 'on' : ''}`} onClick={() => setSub(st.id)} title={st.hint}>
-                    <span>{st.label}</span>
-                    <span class="count">{st.id === 'generalno' ? shown.length : (subIndex.get(st.id)?.length ?? 0)}</span>
-                  </button>
-                ))}
-              </div>
-            )}
             {forestry && sub !== 'generalno' && <p class="muted small">{SUB_TABS.find((x) => x.id === sub)?.hint}. Članovi su razvrstani po sadržaju; jedan član može biti u više podkategorija.</p>}
             {subItems ? (
               <SubtopicView items={subItems} term={term} />

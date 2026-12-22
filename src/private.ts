@@ -1,6 +1,6 @@
 import { batch, signal } from '@preact/signals';
 import { WrongPassError, decryptJson, type EncryptedBundle } from './crypto';
-import { libraryFocus, libraryTab, openSourceId, setPrivateCorpus, setPrivatePending, view } from './store';
+import { libraryFocus, libraryTab, openSourceId, setPrivateCorpus, setPrivatePending, settingsTab, view } from './store';
 import { normalizeProcedure, procedure, type Procedure } from './procedure';
 import type { Article, LawInfo } from './types';
 
@@ -87,7 +87,10 @@ export function lockPrivate(): void {
     if (openSourceId.value && isPrivate(openSourceId.value)) openSourceId.value = null;
     if (libraryFocus.value && ids.has(libraryFocus.value.lawId)) libraryFocus.value = null;
     if (libraryTab.value === 'spd') libraryTab.value = 'laws';
-    if (view.value === 'procedure') view.value = 'settings';
+    if (view.value === 'procedure') {
+      settingsTab.value = 'app';
+      view.value = 'settings';
+    }
   });
 }
 

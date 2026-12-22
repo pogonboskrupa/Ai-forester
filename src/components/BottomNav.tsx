@@ -1,4 +1,4 @@
-import { libraryFocus, libraryTab, view, drawerOpen } from '../store';
+import { goHome, libraryFocus, libraryTab, view, drawerOpen } from '../store';
 import { procedure } from '../procedure';
 import { Icon, type IconName } from './Icon';
 
@@ -8,10 +8,10 @@ type Item = { id: string; label: string; icon: IconName; on: boolean; go: () => 
 export function BottomNav() {
   const v = view.value;
   const items: Item[] = [
-    { id: 'chat', label: 'Razgovor', icon: 'sparkle', on: v === 'chat' || v === 'project', go: () => (view.value = 'chat') },
+    { id: 'chat', label: 'Početna', icon: 'home', on: v === 'chat' || v === 'project', go: goHome },
     {
       id: 'lib', label: 'Propisi', icon: 'book', on: v === 'library',
-      go: () => { if (libraryTab.value === 'spd') libraryTab.value = 'laws'; libraryFocus.value = null; view.value = 'library'; },
+      go: () => { libraryTab.value = 'laws'; libraryFocus.value = null; view.value = 'library'; },
     },
     { id: 'tools', label: 'Alati', icon: 'tool', on: v === 'tools', go: () => (view.value = 'tools') },
     ...(procedure.value ? [{ id: 'proc', label: 'Procedura', icon: 'tree' as IconName, on: v === 'procedure', go: () => (view.value = 'procedure') }] : []),

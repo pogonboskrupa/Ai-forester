@@ -7,7 +7,7 @@ import type { Conversation } from '../types';
 import { canPrompt, installed, promptInstall } from '../install';
 import { privateUnlocked } from '../private';
 import { procedure } from '../procedure';
-import { libraryFocus, libraryTab } from '../store';
+import { goHome, libraryFocus, libraryTab, settingsTab } from '../store';
 import { ORG } from '../org';
 import { Icon } from './Icon';
 import { fold } from '../text';
@@ -41,6 +41,11 @@ const go = (v: typeof view.value) => {
   drawerOpen.value = false;
 };
 
+const openSettings = () => {
+  settingsTab.value = 'app';
+  go('settings');
+};
+
 export function Sidebar() {
   const f = filterProjectId.value;
   const term = fold(q.value.trim());
@@ -55,6 +60,19 @@ export function Sidebar() {
         <div class="brand"><span class="brand-mark"><Icon name="tree" size={16} /></span><span class="brand-text"><span>Forester <span class="version">v{__APP_VERSION__}</span></span><small>{ORG.short}</small></span></div>
         <button class="icon-btn only-mobile" aria-label="Zatvori meni" onClick={() => (drawerOpen.value = false)}><Icon name="x" /></button>
       </div>
+
+      <nav class="side-nav" aria-label="Glavni dijelovi">
+        <button class={`nav-item ${view.value === 'chat' && !activeConvId.value ? 'on' : ''}`} onClick={goHome}><Icon name="home" size={16} /> Početna</button>
+        <button class={`nav-item ${view.value === 'library' && libraryTab.value !== 'spd' ? 'on' : ''}`} onClick={() => { libraryTab.value = 'laws'; libraryFocus.value = null; go('library'); }}><Icon name="book" size={16} /> Biblioteka propisa</button>
+        <button class={`nav-item ${view.value === 'tools' ? 'on' : ''}`} onClick={() => go('tools')}><Icon name="tool" size={16} /> Alati</button>
+        {procedure.value && <button class={`nav-item ${view.value === 'procedure' ? 'on' : ''}`} onClick={() => go('procedure')}><Icon name="tree" size={16} /> Šumarska procedura</button>}
+        <button class={`nav-item ${view.value === 'office' ? 'on' : ''}`} onClick={() => go('office')}><Icon name="folder" size={16} /> Kancelarijsko poslovanje</button>
+        {privateUnlocked.value && (
+          <button class={`nav-item ${view.value === 'library' && libraryTab.value === 'spd' ? 'on' : ''}`} onClick={() => { libraryTab.value = 'spd'; libraryFocus.value = null; go('library'); }}>
+            <Icon name="folder" size={16} /> Pravilnici ŠPD
+          </button>
+        )}
+      </nav>
 
       <button class="btn primary block" onClick={() => newConversation(f === 'all' ? null : f)}>
         <Icon name="plus" /> Novi razgovor <kbd>Ctrl K</kbd>
@@ -103,19 +121,10 @@ export function Sidebar() {
 
       <div class="side-foot">
         {!installed.value && (
-          <button class="nav-item install-nav" onClick={() => (canPrompt.value ? void promptInstall() : go('settings'))}>
+          <button class="nav-item install-nav" onClick={() => (canPrompt.value ? void promptInstall() : openSettings())}>
             <Icon name="download" size={16} /> Instaliraj aplikaciju
           </button>
         )}
-        <button class={`nav-item ${view.value === 'tools' ? 'on' : ''}`} onClick={() => go('tools')}><Icon name="tool" size={16} /> Alati</button>
-        {procedure.value && <button class={`nav-item ${view.value === 'procedure' ? 'on' : ''}`} onClick={() => go('procedure')}><Icon name="tree" size={16} /> Šumarska procedura</button>}
-        <button class={`nav-item ${view.value === 'office' ? 'on' : ''}`} onClick={() => go('office')}><Icon name="folder" size={16} /> Kancelarijsko poslovanje</button>
-        {privateUnlocked.value && (
-          <button class={`nav-item ${view.value === 'library' && libraryTab.value === 'spd' ? 'on' : ''}`} onClick={() => { libraryTab.value = 'spd'; libraryFocus.value = null; go('library'); }}>
-            <Icon name="folder" size={16} /> Pravilnici ŠPD
-          </button>
-        )}
-        <button class={`nav-item ${view.value === 'library' && libraryTab.value !== 'spd' ? 'on' : ''}`} onClick={() => { if (libraryTab.value === 'spd') libraryTab.value = 'laws'; go('library'); }}><Icon name="book" size={16} /> Biblioteka propisa</button>
         <button class={`nav-item ${view.value === 'settings' ? 'on' : ''}`} onClick={() => go('settings')}><Icon name="settings" size={16} /> Postavke</button>
       </div>
     </aside>
