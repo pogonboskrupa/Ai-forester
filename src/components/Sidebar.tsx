@@ -6,7 +6,7 @@ import {
 import type { Conversation } from '../types';
 import { canPrompt, installed, promptInstall } from '../install';
 import { privateUnlocked } from '../private';
-import { procedure } from '../procedure';
+import { procNav, procedure } from '../procedure';
 import { goHome, libraryFocus, libraryTab, settingsTab } from '../store';
 import { ORG } from '../org';
 import { Icon } from './Icon';
@@ -65,7 +65,7 @@ export function Sidebar() {
         <button class={`nav-item ${view.value === 'chat' && !activeConvId.value ? 'on' : ''}`} onClick={goHome}><Icon name="home" size={16} /> Početna</button>
         <button class={`nav-item ${view.value === 'library' && libraryTab.value !== 'spd' ? 'on' : ''}`} onClick={() => { libraryTab.value = 'laws'; libraryFocus.value = null; go('library'); }}><Icon name="book" size={16} /> Biblioteka propisa</button>
         <button class={`nav-item ${view.value === 'tools' ? 'on' : ''}`} onClick={() => go('tools')}><Icon name="tool" size={16} /> Alati</button>
-        {procedure.value && <button class={`nav-item ${view.value === 'procedure' ? 'on' : ''}`} onClick={() => go('procedure')}><Icon name="tree" size={16} /> Šumarska procedura</button>}
+        {procedure.value && <button class={`nav-item ${view.value === 'procedure' ? 'on' : ''}`} onClick={() => { procNav.value = { tab: 'pregled' }; go('procedure'); }}><Icon name="tree" size={16} /> Šumarska procedura</button>}
         <button class={`nav-item ${view.value === 'office' ? 'on' : ''}`} onClick={() => go('office')}><Icon name="folder" size={16} /> Kancelarijsko poslovanje</button>
         {privateUnlocked.value && (
           <button class={`nav-item ${view.value === 'library' && libraryTab.value === 'spd' ? 'on' : ''}`} onClick={() => { libraryTab.value = 'spd'; libraryFocus.value = null; go('library'); }}>

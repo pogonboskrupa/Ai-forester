@@ -36,9 +36,9 @@ function Compare({ a, b }: { a: KeyRole; b: KeyRole }) {
 }
 
 /** Rukovodstvo: izvršni direktor za šumarstvo i upravnik šumarije – sve obaveze, ovlasti i ograničenja. */
-export function Leadership({ p }: { p: Procedure }) {
+export function Leadership({ p, focus }: { p: Procedure; focus?: string }) {
   const roles = leadershipRoles(p);
-  const [id, setId] = useState(roles[0]?.id ?? '');
+  const [id, setId] = useState(focus ?? roles[0]?.id ?? '');
   const role = roles.find((r) => r.id === id) ?? roles[0];
   if (!role) return <p class="muted">Opisi rukovodećih mjesta nisu dostupni u ovoj verziji internih akata.</p>;
   return (

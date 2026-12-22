@@ -120,14 +120,19 @@ export function RoleDetail({ r }: { r: KeyRole }) {
 }
 
 /** Ključna radna mjesta: šta tačno radi tehnolog, upravnik, pomoćnik, evidentičar, primač, otpremač… */
-export function KeyRoles({ p }: { p: Procedure }) {
+export function KeyRoles({ p, focus }: { p: Procedure; focus?: string }) {
   const roles = (p.keyRoles ?? []).filter((r) => r.tier !== 'rukovodstvo'); // rukovodstvo ima vlastitu cjelinu
-  const [id, setId] = useState(roles[0]?.id ?? '');
+  const [id, setId] = useState(focus ?? roles[0]?.id ?? '');
   const role = roles.find((r) => r.id === id) ?? roles[0];
   if (!role) return <p class="muted">Opisi radnih mjesta nisu dostupni u ovoj verziji internih akata.</p>;
   return (
     <div class="kr">
-      <nav class="kr-nav" aria-label="Radna mjesta">
+      <label class="field pick-mobile">Radno mjesto
+        <select class="select" value={role.id} onChange={(e) => setId(e.currentTarget.value)}>
+          {roles.map((r) => <option key={r.id} value={r.id}>{r.name}</option>)}
+        </select>
+      </label>
+      <nav class="kr-nav pick-desktop" aria-label="Radna mjesta">
         {roles.map((r) => (
           <button key={r.id} class={r.id === role.id ? 'on' : ''} onClick={() => setId(r.id)}>
             <strong>{r.name}</strong>
