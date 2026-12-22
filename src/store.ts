@@ -50,6 +50,8 @@ export const openSourceId = signal<string | null>(null);
 export const libraryFocus = signal<{ lawId: string; articleId?: string } | null>(null);
 export type LibraryTab = 'laws' | 'duties' | 'faq' | 'spd' | 'saved';
 export const libraryTab = signal<LibraryTab>('laws');
+export type SettingsTab = 'app' | 'ai' | 'look';
+export const settingsTab = signal<SettingsTab>('app');
 
 export interface Toast { id: string; text: string; kind: 'ok' | 'err' }
 export const toasts = signal<Toast[]>([]);
@@ -87,7 +89,7 @@ export async function init(): Promise<void> {
       faq.value = f;
       projects.value = p;
       conversations.value = c;
-      activeConvId.value = [...c].sort((x, y) => y.updatedAt - x.updatedAt)[0]?.id ?? null;
+      // Otvara se početni ekran; raniji razgovori su u meniju.
     });
     rebuildCorpus();
     faqIndex = buildFaqIndex(f);
@@ -156,6 +158,16 @@ export function newConversation(projectId: string | null = null): string {
     openSourceId.value = null;
   });
   return c.id;
+}
+
+/** Početni ekran: nijedan razgovor nije otvoren (prazan razgovor se ne upisuje u historiju). */
+export function goHome(): void {
+  batch(() => {
+    activeConvId.value = null;
+    view.value = 'chat';
+    drawerOpen.value = false;
+    openSourceId.value = null;
+  });
 }
 
 export function openConversation(id: string): void {

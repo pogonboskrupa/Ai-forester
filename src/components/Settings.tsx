@@ -7,7 +7,7 @@ import {
   CLAUDE_MODELS, GEMINI_MODELS, OPENAI_MODELS, PROVIDER_NAMES, configuredProviders, hasKey, settings, updateSettings,
   type Provider, type Settings as S, type Theme,
 } from '../settings';
-import { conversations, drawerOpen, exportAll, importAll, toast } from '../store';
+import { conversations, drawerOpen, exportAll, importAll, settingsTab, toast, type SettingsTab } from '../store';
 import { Icon, type IconName } from './Icon';
 import { InstallCard } from './InstallCard';
 import { UpdateCard } from './Update';
@@ -27,6 +27,12 @@ const PROVIDERS: ProviderDef[] = [
   { id: 'gemini', hint: 'Besplatni nivo uz dnevna ograničenja. Ako model prestane raditi, aplikacija sama prelazi na dostupni.', keyField: 'geminiKey', modelField: 'geminiModel', models: GEMINI_MODELS, placeholder: 'AIza…', url: 'https://aistudio.google.com/apikey' },
   { id: 'openai', hint: 'ChatGPT modeli, plaća se po upotrebi.', keyField: 'openaiKey', modelField: 'openaiModel', models: OPENAI_MODELS, placeholder: 'sk-…', url: 'https://platform.openai.com/api-keys' },
   { id: 'claude', hint: 'Plaća se po upotrebi. claude-haiku-4-5 je najjeftiniji; sonnet i opus su precizniji, ali skuplji.', keyField: 'claudeKey', modelField: 'claudeModel', models: CLAUDE_MODELS, placeholder: 'sk-ant-…', url: 'https://console.anthropic.com/settings/keys' },
+];
+
+const SETTINGS_TABS: { id: SettingsTab; label: string; icon: IconName }[] = [
+  { id: 'app', label: 'Aplikacija', icon: 'settings' },
+  { id: 'ai', label: 'AI', icon: 'sparkle' },
+  { id: 'look', label: 'Izgled', icon: 'sun' },
 ];
 
 const THEMES: { id: Theme; label: string; icon: IconName }[] = [
@@ -220,6 +226,7 @@ export function Settings() {
   const s = settings.value;
   const fileRef = useRef<HTMLInputElement>(null);
   const connected = configuredProviders(s);
+  const tab = settingsTab.value;
 
   const backup = () => {
     const a = Object.assign(document.createElement('a'), {
@@ -245,9 +252,31 @@ export function Settings() {
         <span class="topbar-title">Postavke</span>
       </header>
       <div class="page-inner narrow">
-        <InstallCard />
-        <UpdateCard />
+        <div class="segmented fill" role="tablist" aria-label="Dio postavki">
+          {SETTINGS_TABS.map((x) => (
+            <button key={x.id} role="tab" aria-selected={tab === x.id} class={tab === x.id ? 'on' : ''} onClick={() => (settingsTab.value = x.id)}>
+              <Icon name={x.icon} size={15} /> {x.label}
+            </button>
+          ))}
+        </div>
+        {tab === 'app' && (
+          <>
         <PrivateCard />
+        <UpdateCard />
+        <section class="card">
+          <h2>Podaci</h2>
+          <p class="muted small">{conversations.value.length} razgovora sačuvano u ovom pregledniku. Napravite backup prije brisanja podataka preglednika.</p>
+          <div class="row gap wrap">
+            <button class="btn" onClick={backup}><Icon name="download" size={16} /> Izvezi backup</button>
+            <button class="btn" onClick={() => fileRef.current?.click()}><Icon name="upload" size={16} /> Uvezi backup</button>
+            <input ref={fileRef} type="file" accept="application/json" hidden onChange={(e) => void restore(e.currentTarget.files?.[0])} />
+          </div>
+        </section>
+        <InstallCard />
+          </>
+        )}
+        {tab === 'ai' && (
+          <>
         <section class="card">
           <h2>Način odgovaranja</h2>
           <div class="segmented" role="radiogroup">
@@ -278,7 +307,10 @@ export function Settings() {
             {s.proxyUrl && s.provider !== 'proxy' && <button class="btn sm" onClick={() => updateSettings({ provider: 'proxy' })}>Postavi proxy kao glavni</button>}
           </details>
         </section>
-
+          </>
+        )}
+        {tab === 'look' && (
+          <>
         <section class="card">
           <h2>Izgled</h2>
           <div class="segmented" role="radiogroup">
@@ -312,16 +344,6 @@ export function Settings() {
         </section>
 
         <section class="card">
-          <h2>Podaci</h2>
-          <p class="muted small">{conversations.value.length} razgovora sačuvano u ovom pregledniku. Napravite backup prije brisanja podataka preglednika.</p>
-          <div class="row gap wrap">
-            <button class="btn" onClick={backup}><Icon name="download" size={16} /> Izvezi backup</button>
-            <button class="btn" onClick={() => fileRef.current?.click()}><Icon name="upload" size={16} /> Uvezi backup</button>
-            <input ref={fileRef} type="file" accept="application/json" hidden onChange={(e) => void restore(e.currentTarget.files?.[0])} />
-          </div>
-        </section>
-
-        <section class="card">
           <h2>Prečice</h2>
           <dl class="shortcuts">
             <dt><kbd>Ctrl</kbd> <kbd>K</kbd></dt><dd>Novi razgovor</dd>
@@ -329,6 +351,8 @@ export function Settings() {
             <dt><kbd>Esc</kbd></dt><dd>Zaustavi odgovor / zatvori panel</dd>
           </dl>
         </section>
+          </>
+        )}
 
         <p class="muted xs center-text">Forester · verzija {__APP_VERSION__}</p>
       </div>
