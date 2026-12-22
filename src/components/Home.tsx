@@ -3,7 +3,7 @@ import { bookmarks } from '../bookmarks';
 import { homeTiles, type TileId } from '../home';
 import { ORG } from '../org';
 import { privateUnlocked } from '../private';
-import { procedure } from '../procedure';
+import { procNav, procedure } from '../procedure';
 import { isConfigured } from '../settings';
 import { articles, faq, filterProjectId, laws, libraryFocus, libraryTab, projectOf, sendMessage, settingsTab, view, type LibraryTab } from '../store';
 import { Icon, type IconName } from './Icon';
@@ -21,7 +21,7 @@ function openLibrary(tab: LibraryTab): void {
 }
 
 const OPEN: Record<TileId, () => void> = {
-  procedure: () => (view.value = 'procedure'),
+  procedure: () => { procNav.value = { tab: 'pregled' }; view.value = 'procedure'; },
   spd: () => openLibrary('spd'),
   laws: () => openLibrary('laws'),
   fines: () => { toolTab.value = 'kazne'; view.value = 'tools'; },

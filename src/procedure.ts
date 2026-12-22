@@ -1,4 +1,5 @@
 import { signal } from '@preact/signals';
+import { fold } from './text';
 
 /** Strukturirani pregled interne šumarske procedure ŠPD-a; sadržaj dolazi samo iz šifrovanog paketa. */
 export interface ProcedureDoc {
@@ -106,23 +107,68 @@ function dayOf(year: number, dd: number, mm: number): Date | null {
   return d.getMonth() === mm - 1 && d.getDate() === dd ? d : null;
 }
 
-/** Sljedeći godišnji rok oblika "dd.mm." od danas. */
-export function nextDated(p: Procedure, today = new Date()): { date: Date; what: string; who: string } | null {
+export interface AnnualDeadline extends ProcedureDeadline {
+  date: Date | null;
+  days: number | null; // null: datum se ne može pročitati (npr. "31.09." ili opisni rok)
+}
+
+/** Prvi sljedeći datum za rok oblika "dd.mm."; do 8 godina naprijed pokriva i 29.02. */
+function nextOccurrence(when: string, t0: Date): Date | null {
+  const m = /^(\d{1,2})\.(\d{1,2})\.$/.exec(when.trim());
+  if (!m) return null;
+  for (let y = t0.getFullYear(); y <= t0.getFullYear() + 8; y++) {
+    const date = dayOf(y, Number(m[1]), Number(m[2]));
+    if (date && date >= t0) return date;
+  }
+  return null;
+}
+
+/** Godišnji rokovi od najbližeg; oni bez čitljivog datuma ostaju na kraju. */
+export function annualDeadlines(p: Procedure, today = new Date()): AnnualDeadline[] {
   const t0 = new Date(today.getFullYear(), today.getMonth(), today.getDate());
-  const dated = p.deadlines
+  return p.deadlines
+    .filter((d) => d.kind === 'godišnje')
     .map((d) => {
-      const m = d.kind === 'godišnje' ? /^(\d{1,2})\.(\d{1,2})\.$/.exec(d.when.trim()) : null;
-      if (!m) return null;
-      const dd = Number(m[1]);
-      const mm = Number(m[2]);
-      // Do 8 godina naprijed pokriva i 29.02.; nevalidan datum (npr. 31.04.) se preskače.
-      for (let y = t0.getFullYear(); y <= t0.getFullYear() + 8; y++) {
-        const date = dayOf(y, dd, mm);
-        if (date && date >= t0) return { date, what: d.what, who: d.who };
-      }
-      return null;
+      const date = nextOccurrence(d.when, t0);
+      return { ...d, date, days: date ? Math.round((date.getTime() - t0.getTime()) / 86_400_000) : null };
     })
-    .filter((x): x is { date: Date; what: string; who: string } => !!x)
-    .sort((a, b) => a.date.getTime() - b.date.getTime());
-  return dated[0] ?? null;
+    .sort((a, b) => (a.days ?? Infinity) - (b.days ?? Infinity) || 0);
+}
+
+/** Sljedeći godišnji rok oblika "dd.mm." od danas. */
+export function nextDated(p: Procedure, today = new Date()): { date: Date; days: number; what: string; who: string } | null {
+  const d = annualDeadlines(p, today)[0];
+  return d?.date && d.days !== null ? { date: d.date, days: d.days, what: d.what, who: d.who } : null;
+}
+
+export type ProcTab = 'pregled' | 'dokumenti' | 'tokovi' | 'uloge' | 'rukovodstvo' | 'radna' | 'rokovi' | 'obrasci' | 'sifre' | 'tekst' | 'kancelarija';
+
+/** Otvoreni dio procedure; focus je id ili naziv stavke na koju je korisnik došao iz pretrage. */
+export const procNav = signal<{ tab: ProcTab; focus?: string }>({ tab: 'pregled' });
+
+export interface ProcHit {
+  tab: ProcTab;
+  title: string;
+  sub: string;
+  focus?: string;
+}
+
+/** Pretraga cijele procedure s jednog mjesta; pogodak u nazivu ili šifri ide prije pogotka u tekstu. */
+export function searchProcedure(p: Procedure, query: string, limit = 20): ProcHit[] {
+  const q = fold(query.trim());
+  if (q.length < 2) return [];
+  const all: (ProcHit & { body: string })[] = [
+    ...p.documents.map((d) => ({ tab: 'dokumenti' as const, title: `${d.code} ${d.name}`.trim(), sub: d.group, focus: d.name, body: `${d.keeper} ${d.users} ${d.deadline ?? ''} ${d.rules.join(' ')}` })),
+    ...p.forms.map((f) => ({ tab: 'obrasci' as const, title: `${f.code} ${f.name}`.trim(), sub: `Obrazac · ${f.freq}`, focus: f.name, body: `${f.who} ${f.to}` })),
+    ...p.flows.map((f) => ({ tab: 'tokovi' as const, title: f.title, sub: `Tok · ${f.steps.length} koraka`, focus: f.id, body: f.steps.map((s) => `${s.who} ${s.what}`).join(' ') })),
+    ...p.roles.map((r) => ({ tab: 'uloge' as const, title: r.name, sub: 'Ko šta radi', focus: r.id, body: r.duties.join(' ') })),
+    ...(p.keyRoles ?? []).map((r) => ({
+      tab: r.tier === 'rukovodstvo' ? ('rukovodstvo' as const) : ('radna' as const),
+      title: r.name, sub: r.tier === 'rukovodstvo' ? 'Rukovodstvo' : 'Radno mjesto', focus: r.id, body: r.duties.map((d) => `${d.t} ${d.d}`).join(' '),
+    })),
+    ...p.deadlines.map((d) => ({ tab: 'rokovi' as const, title: `${d.when} ${d.what}`, sub: `Rok · ${d.who}`, body: '' })),
+  ];
+  const inTitle = all.filter((h) => fold(h.title).includes(q));
+  const inBody = all.filter((h) => !inTitle.includes(h) && fold(h.body).includes(q));
+  return [...inTitle, ...inBody].slice(0, limit).map(({ body: _, ...h }) => h);
 }

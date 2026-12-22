@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { leadershipRoles, nextDated, normalizeProcedure, type KeyRole, type Procedure } from './procedure';
+import { annualDeadlines, leadershipRoles, nextDated, searchProcedure, normalizeProcedure, type KeyRole, type Procedure } from './procedure';
 import { fold, reflow } from './text';
 
 const base = normalizeProcedure({ title: 'T' }) as Procedure;
@@ -54,5 +54,40 @@ describe('leadershipRoles', () => {
   it('bez rukovodstva vraća prazan niz', () => {
     expect(leadershipRoles({ ...base, keyRoles: [role('a')] })).toEqual([]);
     expect(leadershipRoles({ ...base, keyRoles: undefined })).toEqual([]);
+  });
+});
+
+describe('annualDeadlines', () => {
+  it('reda po blizini i računa preostale dane', () => {
+    const r = annualDeadlines(withDeadlines([annual('31.12.'), annual('15.01.'), annual('01.06.')]), new Date(2026, 11, 22, 15));
+    expect(r.map((x) => [x.when, x.days])).toEqual([['31.12.', 9], ['15.01.', 24], ['01.06.', 161]]);
+  });
+  it('rok bez čitljivog datuma ostaje na kraju, ne gubi se', () => {
+    const r = annualDeadlines(withDeadlines([annual('krajem godine'), annual('31.09.'), annual('31.12.')]), new Date(2026, 0, 1));
+    expect(r.map((x) => x.when)).toEqual(['31.12.', 'krajem godine', '31.09.']);
+    expect(r[1]?.days).toBeNull();
+  });
+});
+
+describe('searchProcedure', () => {
+  const p: Procedure = {
+    ...base,
+    documents: [{ code: 'RSZT', name: 'Primka trupaca', group: 'Prijem', keeper: 'Primač', users: 'Poslovođa', rules: ['Dostaviti do 05. u mjesecu.'] }],
+    forms: [{ code: '7/a', name: 'Pregled otpreme', who: 'Evidentičar', freq: 'mjesečno', to: 'Direkcija' }],
+    roles: [{ id: 'primac', name: 'Primač', duties: ['Vodi knjigu prijema', 'Mjeri trupce'] }],
+    flows: [{ id: 'otprema', title: 'Otprema drveta', steps: [{ who: 'Otpremač', what: 'Ispisuje otpremni iskaz' }] }],
+    deadlines: [annual('31.12.')],
+  };
+  it('nalazi po šifri, nazivu i sadržaju, bez obzira na dijakritike', () => {
+    expect(searchProcedure(p, 'rszt').map((h) => h.tab)).toEqual(['dokumenti']);
+    expect(searchProcedure(p, 'primac').map((h) => h.tab)).toEqual(['uloge', 'dokumenti']);
+    expect(searchProcedure(p, 'otpremni iskaz')[0]).toMatchObject({ tab: 'tokovi', focus: 'otprema' });
+  });
+  it('pogodak u nazivu ide prije pogotka u tekstu', () => {
+    expect(searchProcedure(p, 'primk')[0]?.title).toContain('Primka');
+    expect(searchProcedure(p, 'otprem')[0]?.title).toMatch(/otprem/i);
+  });
+  it('prekratak upit ne vraća ništa', () => {
+    expect(searchProcedure(p, ' r ')).toEqual([]);
   });
 });
