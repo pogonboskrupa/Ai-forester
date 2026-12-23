@@ -716,5 +716,126 @@
     ],
     "answer": "Radnik i poslodavac mogu se **prije tužbe dogovoriti** o mirnom rješavanju spora [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#7].\n\n1. **Prijedlog** se podnosi Federalnom ministarstvu rada i socijalne politike, zajednički ili pojedinačno; druga strana ima **pet dana** da se izjasni [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#11].\n2. **Miritelj** se bira s Liste u roku od tri dana, inače ga određuje federalni ministar [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#12].\n3. **Sporazum** je obavezujući i ima snagu izvršne isprave [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#17].\n\nMirenje može trajati **najviše 30 dana**; ako ne uspije, može se podnijeti tužba [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#7]. Spor se može sporazumno povjeriti i arbitraži [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#18].\n\n**Važno:** radnik prvo mora poslodavcu podnijeti zahtjev za zaštitu prava u roku od **30 dana**, osim kod novčanih potraživanja [@fbih-zakon-o-radu#114].",
     "reviewed": false
+  },
+  {
+    "id": "pozar-obaveze-preduzeca",
+    "topic": "Požari",
+    "q": "Šta preduzeće mora imati za zaštitu od požara?",
+    "alt": [
+      "opći akt zaštite od požara",
+      "obuka radnika zaštita od požara",
+      "ispitivanje vatrogasnih aparata",
+      "osmatračko dojavna služba",
+      "obaveze preduzeća protivpožarna zaštita"
+    ],
+    "answer": "**Dokumenti i ljudi**\n- opći akt o zaštiti od požara, s vlastitim planom i zaduženom osobom [@fbih-zakon-o-zastiti-od-pozara#24]\n- obuka i provjera znanja svih zaposlenih **najmanje jednom u dvije godine** [@fbih-zakon-o-zastiti-od-pozara#128]\n- evidencija o požarima na svojoj imovini [@fbih-zakon-o-zastiti-od-pozara#54]\n\n**Oprema**\n- aparati se ispituju po uputstvu proizvođača, a bez njega **najmanje svakih šest mjeseci**, uz zapisnik [@fbih-zakon-o-zastiti-od-pozara#39]\n- ugrađeni sistemi za dojavu i gašenje najmanje dva puta godišnje [@fbih-zakon-o-zastiti-od-pozara#48]\n\n**U šumi**\n- osmatračko-dojavna služba, protivpožarne prosjeke i putevi, oprema za gašenje [@fbih-zakon-o-zastiti-od-pozara#27]\n- dežurstvo u šumama I i II stepena ugroženosti [@fbih-zakon-o-zastiti-od-pozara#46]\n\nKazne za pravno lice su **5.000–15.000 KM** ako nema općeg akta ili zaštite u šumama [@fbih-zakon-o-zastiti-od-pozara#166], odnosno **3.000–10.000 KM** za neispitane aparate, neprovedenu obuku ili dežurstvo [@fbih-zakon-o-zastiti-od-pozara#167].\n\nPlanove zaštite šuma od požara uređuje kantonalni zakon [@usk-zakon-o-sumama#33].",
+    "reviewed": false
+  },
+  {
+    "id": "pozar-naknada-gasenje",
+    "topic": "Požari",
+    "q": "Ko plaća radnika i opremu kad se gasi šumski požar po naredbi civilne zaštite?",
+    "alt": [
+      "naknada za gašenje požara",
+      "plaća radnika gašenje požara",
+      "oštećena oprema gašenje požara",
+      "civilna zaštita naredba gašenje"
+    ],
+    "answer": "**Radnik** ima pravo na naknadu u visini prosječne plaće iz prethodnog mjeseca, srazmjerno vremenu. Isplaćuje je **poslodavac**, koji zatim od civilne zaštite traži povrat [@fbih-zakon-o-zastiti-od-pozara#120]. To vrijeme se računa u radni staž [@fbih-zakon-o-zastiti-od-pozara#120].\n\n**Oprema:** za alat i vozila oštećena ili uništena pri gašenju pripada naknada stvarne štete, na zahtjev, od civilne zaštite koja ih je zatražila [@fbih-zakon-o-zastiti-od-pozara#122].\n\n**Uslov** je da je učešće naredio štab civilne zaštite ili drugi nadležni organ, pa sačuvajte pisanu naredbu ili zabilježite ko ju je i kada izdao.",
+    "reviewed": false
+  },
+  {
+    "id": "otpad-sumarija-pilana",
+    "topic": "Zemljište i gradnja",
+    "q": "Šta s otpadnim uljem, gumama i drugim otpadom iz šumarije ili pilane?",
+    "alt": [
+      "otpadno ulje",
+      "stare gume akumulatori otpad",
+      "otpad iz pilane piljevina",
+      "plan upravljanja otpadom",
+      "kazna za odlaganje otpada"
+    ],
+    "answer": "Otpadna ulja, gume, akumulatori, vozila i ambalaža su **posebne kategorije otpada** [@fbih-zakon-o-upravljanju-otpadom#18a]. Vlasnik ih skladišti na okolinski prihvatljiv način i brine o njihovoj reciklaži ili odlaganju [@fbih-zakon-o-upravljanju-otpadom#24]. U praksi to znači predaju ovlaštenom operatoru, uz sačuvan dokaz.\n\n- **Zabranjeno** je napuštanje, gomilanje i odlaganje bez nadzora [@fbih-zakon-o-upravljanju-otpadom#15].\n- Za kretanje otpada unutar vlastite lokacije dozvola nije potrebna [@fbih-zakon-o-upravljanju-otpadom#12].\n- Ostaci koji se vraćaju u proizvodnju nisu otpad dok ne izađu iz proizvodnog ciklusa [@fbih-zakon-o-upravljanju-otpadom#16].\n- Pogon s okolinskom dozvolom ima **plan upravljanja otpadom** [@fbih-zakon-o-upravljanju-otpadom#19] i odgovornu osobu [@fbih-zakon-o-upravljanju-otpadom#20].\n\nRad bez dozvole i neupravljanje posebnim kategorijama otpada kažnjavaju se za pravno lice s **10.000–20.000 KM** [@fbih-zakon-o-upravljanju-otpadom#53].\n\nPaljenje piljevine i pilanskog otpada u šumi i do 100 m od njenog ruba zabranjeno je [@usk-pravilnik-sumski-red#2].",
+    "reviewed": false
+  },
+  {
+    "id": "zastara-potrazivanja",
+    "topic": "Poslovanje preduzeća",
+    "q": "Kada zastarijeva dug kupca ili naknada štete?",
+    "alt": [
+      "zastarjelost potraživanja",
+      "zastara duga",
+      "zastara štete",
+      "rok za tužbu dug",
+      "kad zastarijeva račun"
+    ],
+    "answer": "| Potraživanje | Rok |\n|---|---|\n| Između pravnih lica, promet robe i usluga | **3 godine**, za svaku isporuku posebno [@fbih-zakon-o-obligacionim-odnosima#374] |\n| Zakupnina | **3 godine** [@fbih-zakon-o-obligacionim-odnosima#375] |\n| Naknada štete | **3 godine** od saznanja, najviše **5** od nastanka [@fbih-zakon-o-obligacionim-odnosima#376] |\n| Utvrđeno pravosnažnom odlukom | **10 godina** [@fbih-zakon-o-obligacionim-odnosima#379] |\n| Ostalo, ako zakon ne kaže drugačije | **5 godina** [@fbih-zakon-o-obligacionim-odnosima#371] |\n\nZa štetu od krivičnog djela, npr. šumske krađe, rok može biti duži [@fbih-zakon-o-obligacionim-odnosima#377]. Šteta zbog povrede ugovora zastarijeva kao i sama ugovorna obaveza [@fbih-zakon-o-obligacionim-odnosima#376].\n\n**Prekid:** zastara se prekida kad dužnik prizna dug, i djelimičnom otplatom [@fbih-zakon-o-obligacionim-odnosima#387], ili tužbom [@fbih-zakon-o-obligacionim-odnosima#388]. Sama opomena nije među tim razlozima.\n\nPrije tužbe rok provjerite s pravnikom.",
+    "reviewed": false
+  },
+  {
+    "id": "kasnjenje-placanja",
+    "topic": "Poslovanje preduzeća",
+    "q": "Kolika je zatezna kamata kad kupac kasni s plaćanjem?",
+    "alt": [
+      "zatezna kamata",
+      "stopa zatezne kamate",
+      "kupac kasni s plaćanjem",
+      "kašnjenje s plaćanjem drveta"
+    ],
+    "answer": "**10% godišnje** na iznos duga, od kašnjenja do isplate; za period kraći od godine računa se konformno [@fbih-zakon-o-zateznoj-kamati#3]. Kamata ne može preći glavni dug [@fbih-zakon-o-zateznoj-kamati#4].\n\n- Dužnik kasni čim prođe ugovoreni rok, a ako rok nije određen, kad ga pozovete da plati [@fbih-zakon-o-obligacionim-odnosima#324].\n- Kamata pripada i kad šteta nije pretrpljena; veća šteta se može tražiti do pune naknade [@fbih-zakon-o-obligacionim-odnosima#278].\n- **Ugovorna kazna** ne može se ugovoriti za novčanu obavezu [@fbih-zakon-o-obligacionim-odnosima#270].\n- Bez drugačijeg dogovora ne morate predati robu dok kupac ne plati [@fbih-zakon-o-obligacionim-odnosima#475].\n\nZa poreze i druge javne prihode važi poseban zakon.",
+    "reviewed": false
+  },
+  {
+    "id": "reklamacija-drveta",
+    "topic": "Promet drveta",
+    "q": "U kojem roku kupac može reklamirati drvo?",
+    "alt": [
+      "reklamacija trupaca",
+      "reklamacija drveta",
+      "skriveni nedostatak",
+      "nedostatak robe rok prijave"
+    ],
+    "answer": "- **Vidljivi nedostaci:** kupac pregleda robu čim je moguće i javlja ih u roku od **osam dana**, a kod ugovora u privredi **bez odlaganja** [@fbih-zakon-o-obligacionim-odnosima#481]. Ako su pregledu prisutne obje strane, primjedbe se iznose odmah [@fbih-zakon-o-obligacionim-odnosima#481].\n- **Skriveni nedostaci:** isti rokovi od dana otkrivanja, a prodavac odgovara ako se pokažu u roku od **šest mjeseci** od predaje, osim ako je ugovoren duži rok [@fbih-zakon-o-obligacionim-odnosima#482].\n\nUredno prijavljen nedostatak daje pravo na otklanjanje ili zamjenu, sniženje cijene ili raskid, uz naknadu štete [@fbih-zakon-o-obligacionim-odnosima#488]. Ta prava se gase **godinu dana** od slanja obavještenja [@fbih-zakon-o-obligacionim-odnosima#500].\n\nProdavac ne odgovara za nedostatke koje je kupac znao ili ih je pri uobičajenom pregledu mogao lako opaziti, osim ako je tvrdio da ih nema [@fbih-zakon-o-obligacionim-odnosima#480].\n\nOvo su opća pravila; ugovor ili uslovi prodaje mogu urediti prijem i klasiranje detaljnije.",
+    "reviewed": false
+  },
+  {
+    "id": "upravni-spor-tuzba",
+    "topic": "Kancelarijsko poslovanje",
+    "q": "Kako tužiti sudu protiv konačnog rješenja inspekcije ili drugog organa?",
+    "alt": [
+      "upravni spor",
+      "tužba protiv rješenja",
+      "rok za tužbu upravni spor",
+      "žalba odbijena šta dalje"
+    ],
+    "answer": "1. **Prvo žalba.** Tužba je moguća tek protiv drugostepenog akta, ili prvostepenog ako žalba nije dopuštena [@fbih-zakon-o-upravnim-sporovima#9].\n2. **Rok je 30 dana** od dostavljanja akta [@fbih-zakon-o-upravnim-sporovima#18].\n3. **Sud:** kantonalni, prema sjedištu prvostepenog organa [@fbih-zakon-o-upravnim-sporovima#5].\n4. **Prilog:** osporeni akt i po primjerak tužbe za tuženi organ i zainteresovana lica [@fbih-zakon-o-upravnim-sporovima#21].\n\nTužba **ne odgađa izvršenje**; odgodu treba posebno tražiti [@fbih-zakon-o-upravnim-sporovima#17].\n\nNove činjenice se u pravilu ne mogu iznositi [@fbih-zakon-o-upravnim-sporovima#22], zato sve dokaze predajte već u upravnom postupku.\n\n**Šutnja organa:** ako o žalbi nije odlučeno u 30 dana, tužba je moguća nakon obraćanja upravnoj inspekciji [@fbih-zakon-o-upravnim-sporovima#10][@fbih-zakon-o-upravnim-sporovima#20].",
+    "reviewed": false
+  },
+  {
+    "id": "fuk-obaveze",
+    "topic": "Poslovanje preduzeća",
+    "q": "Šta je FUK i mora li ga ŠPD imati?",
+    "alt": [
+      "finansijsko upravljanje i kontrola",
+      "FUK izvještaj",
+      "interne kontrole",
+      "razdvajanje dužnosti",
+      "prijava nepravilnosti"
+    ],
+    "answer": "**Da.** Zakon važi i za pravna lica u većinskom vlasništvu kantona [@fbih-zakon-o-finansijskom-upravljanju-i-kontroli#2].\n\nFUK je sistem pisanih procedura i podijeljenih odgovornosti za prihode, rashode, nabavke, ugovore i imovinu [@fbih-zakon-o-finansijskom-upravljanju-i-kontroli#4]. Preduzeće mora imati:\n- interne propise o FUK-u i revizorski trag za sve transakcije [@fbih-zakon-o-finansijskom-upravljanju-i-kontroli#11]\n- kontrole kao što su razdvajanje dužnosti i dvostruki potpis [@fbih-zakon-o-finansijskom-upravljanju-i-kontroli#8]\n- **godišnji izvještaj** nadležnom resornom ministarstvu [@fbih-zakon-o-finansijskom-upravljanju-i-kontroli#14]\n\nOdgovoran je rukovodilac [@fbih-zakon-o-finansijskom-upravljanju-i-kontroli#12], i kad ovlaštenja prenese na druge [@fbih-zakon-o-finansijskom-upravljanju-i-kontroli#13].\n\nZaposleni su dužni prijaviti značajnu nepravilnost i ne smiju zbog toga trpjeti posljedice [@fbih-zakon-o-finansijskom-upravljanju-i-kontroli#17].",
+    "reviewed": false
+  },
+  {
+    "id": "reprezentativni-sindikat",
+    "topic": "Radni odnosi",
+    "q": "Kada je sindikat kod poslodavca reprezentativan?",
+    "alt": [
+      "reprezentativnost sindikata",
+      "reprezentativni sindikat",
+      "20% članova sindikat",
+      "ko pregovara kolektivni ugovor"
+    ],
+    "answer": "Kad je registrovan najmanje **12 mjeseci**, finansira se pretežno iz članarina i vlastitih izvora [@fbih-zakon-o-reprezentativnosti#5] i ima najmanje **20% zaposlenih** kao članove [@fbih-zakon-o-reprezentativnosti#6]. Ako to niko ne ispunjava, reprezentativan je sindikat s najviše članova [@fbih-zakon-o-reprezentativnosti#10].\n\n1. Sindikat podnosi zahtjev **poslodavcu**.\n2. Poslodavac odlučuje rješenjem u roku od **30 dana**.\n3. Ako ne odluči, sindikat se obraća ministarstvu nadležnom za rad [@fbih-zakon-o-reprezentativnosti#20].\n\nReprezentativni sindikat kolektivno pregovara i zaključuje kolektivne ugovore [@fbih-zakon-o-reprezentativnosti#22]. Pred poslodavcem svoje članove mogu zastupati svi sindikati [@fbih-zakon-o-reprezentativnosti#4].",
+    "reviewed": false
   }
 ]

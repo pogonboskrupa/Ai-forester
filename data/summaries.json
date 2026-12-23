@@ -725,7 +725,7 @@
    "Ako ga plan zaštite od požara općine to obavezuje, pravno lice mora osnovati vatrogasnu jedinicu ili na drugi način osigurati zaštitu od požara; neosnivanje je prekršaj (čl. 25, 34 st. 1 t. 5).",
    "Neizvršavanje zadataka iz plana zaštite od požara kažnjava se sa 5.000 do 15.000 KM za pravno lice (čl. 34 st. 1 t. 2)."
   ],
-  "caution": "Zakon je kratak i uglavnom upućuje na Federalni zakon o zaštiti od požara i vatrogastvu (Sl. novine FBiH 64/09) koji nije u tekstu; konkretne tehničke mjere (uređaji, kategorije ugroženosti) ovdje nisu navedene. U čl. 37 naveden je raspon kazne za pojedinca (100 do 800 KM), ali tekst ne navodi radnje."
+  "caution": "Zakon je kratak i uglavnom upućuje na Federalni zakon o zaštiti od požara i vatrogastvu (Sl. novine FBiH 64/09), koji je sada također u bazi: tamo su sadržaj općeg akta, obuka, dežurstvo i naknade. U čl. 37 naveden je raspon kazne za pojedinca (100 do 800 KM), ali tekst ne navodi radnje."
  },
  "fbih-zakon-o-zastiti-prirode": {
   "overview": "Zakon FBiH o zaštiti prirode uređuje očuvanje biološke i pejzažne raznolikosti, ekološku mrežu, zaštićena područja, upravljanje njima, inspekciju i kazne. Sadrži posebne odredbe o šumama i upravljanju šumama (čl. 37 do 40) i o zahvatima u zaštićenim područjima.",
@@ -1633,5 +1633,147 @@
    "Prodaja drveta pilanama i drugim firmama je transakcija između poduzetnika: duži rok od 60 dana traži pisani ugovor i bankarsku garanciju ili avaliranu mjenicu, a ako kupac kasni, ŠPD ima pravo na kamatu i 100 KM naknade. Kod otplate na rate to važi za svaku ratu posebno (čl. 11, 13, 14, 16).",
    "Pravila ovog zakona ne odnose se na promet s potrošačima u maloprodaji, npr. ako se ogrjev na taj način prodaje građanima (čl. 10)."
   ]
+ },
+ "fbih-zakon-o-zastiti-od-pozara": {
+  "overview": "Osnovni zakon FBiH o zaštiti od požara: obaveze pravnih lica i vlasnika, planovi, opći akt, obuka, dežurstvo, gašenje, naknade učesnicima, nadzor i kazne. Kantonalni zakon USK na njega se oslanja za sve što sam ne uređuje.",
+  "points": [
+   "Pravno lice općim aktom uređuje zaštitu od požara: mjere, dužnosti zaposlenih, zadužena osoba, vlastiti plan, unutrašnja kontrola, mjesta zabrane otvorene vatre i ponašanje u požaru. S aktom mora upoznati sve zaposlene (čl. 24).",
+   "Vlasnici i korisnici građevina i prostora provode opće mjere, među kojima su prilazni putevi, voda, održavanje instalacija i obuka u upotrebi aparata (čl. 27).",
+   "Obuka i provjera znanja svih zaposlenih obavezna je najmanje jednom u dvije godine. Osoba zadužena za zaštitu od požara mora imati najmanje srednju stručnu spremu i položen ispit (čl. 128).",
+   "Aparati za početno gašenje ispituju se po uputstvu proizvođača, a ako ga nema, najmanje jednom u šest mjeseci, uz zapisnik. Aparat bez evidencije o ispravnosti smatra se neispravnim (čl. 39). Ugrađeni sistemi za dojavu i gašenje ispituju se najmanje dva puta godišnje (čl. 48).",
+   "Ko primijeti požar, gasi ga ako to može bez opasnosti, inače ga odmah prijavljuje vatrogascima, civilnoj zaštiti ili policiji. Pravno lice gasi požar i istovremeno ga prijavljuje (čl. 89). O požarima na svojoj imovini vodi evidenciju (čl. 54).",
+   "Štab civilne zaštite može narediti pravnim licima da daju alat, vozila i opremu te učestvuju u gašenju (čl. 95). Za oštećena ili uništena sredstva pripada naknada stvarne štete (čl. 122).",
+   "Kazna 5.000 do 15.000 KM za pravno lice i 1.000 do 2.500 KM za odgovorno lice, između ostalog ako nema općeg akta, ne provodi opće mjere ili zaštitu u šumama (čl. 166).",
+   "Kazna 3.000 do 10.000 KM za pravno lice i 600 do 1.500 KM za odgovorno lice, npr. za neorganizovano dežurstvo, neispitane aparate, neprovedenu obuku ili neprijavljen požar (čl. 167)."
+  ],
+  "forestry": [
+   "Za zaštitu od požara u šumama odgovaraju vlasnici i korisnici šuma i nadležni organi. Vrijede propisi o šumama, a uz njih i obaveza iz čl. 27 st. 1 t. 5 (čl. 44).",
+   "Ta obaveza znači: osmatračko-dojavna služba, izrada i održavanje protivpožarnih prosjeka i puteva te oprema za gašenje šumskih požara (čl. 27).",
+   "U šumama I i II stepena ugroženosti vlasnik ili korisnik organizuje vatrogasno dežurstvo kao osmatračko-dojavnu službu, dok traje povećana opasnost. Dežurati mogu vatrogasci ili osposobljena lica (čl. 46).",
+   "Radnik koji gasi požar po naredbi štaba civilne zaštite ima pravo na naknadu u visini prosječne plaće. Isplaćuje je poslodavac, koji zatim traži povrat od civilne zaštite (čl. 120).",
+   "Nadzor u šumama i na šumskom zemljištu vrše šumarski inspektori (čl. 157)."
+  ],
+  "wood": [
+   "Za industrijske građevine obavezan je elaborat zaštite od požara kao dio projekta (čl. 31), a bez njega se ne izdaje odobrenje za građenje (čl. 38).",
+   "Zavarivanje, rezanje i lemljenje na mjestima koja za to nisu predviđena traži vatrogasno dežurstvo, koje organizuje izvođač tih radova (čl. 46).",
+   "Plan zaštite od požara općine, grada ili kantona određuje koja pravna lica moraju osnovati vatrogasnu jedinicu; ostala o tome odlučuju prema svojoj procjeni ugroženosti (čl. 88)."
+  ],
+  "caution": "Tekst je spojen za ovu aplikaciju: čl. 112 i 114 su iz izmjene proglašene 6. 10. 2025, čiji broj glasila nije potvrđen. Tekst na stranici Vlade nema oznake stavova, a numeracija tačaka u čl. 27 i 46 dodana je radi snalaženja."
+ },
+ "fbih-zakon-o-upravljanju-otpadom": {
+  "overview": "Zakon FBiH uređuje sve vrste otpada osim radioaktivnog: ko za njega odgovara, kako se skuplja, prevozi, tretira i odlaže, kada treba dozvola i kolike su kazne. Važi za svakog proizvođača i vlasnika otpada.",
+  "points": [
+   "Troškove prevencije, tretmana i odlaganja snosi proizvođač ili vlasnik otpada, kao i štetu koju otpad prouzrokuje (čl. 5).",
+   "Zabranjeno je napuštati, gomilati, odlagati ili tretirati otpad bez nadzora i miješati različite vrste otpada, osim radi povrata sirovina ili odlaganja (čl. 15).",
+   "Proizvođač i vlasnik otpada brinu se o njegovom skupljanju, reciklaži ili odlaganju, a do tada ga skladište na okolinski prihvatljiv način (čl. 24).",
+   "Za upravljanje otpadom i odlaganje treba dozvola. Ne treba za kretanje otpada unutar vlastite lokacije, između vlastitih lokacija (osim opasnog otpada) i za vlastiti prevoz do 100 kg po vožnji (osim opasnog otpada) (čl. 12). Dozvola važi pet godina (čl. 13).",
+   "Posebne kategorije su, između ostalog, otpadna ulja, gume, baterije i akumulatori, vozila, ambalaža, elektronski, građevinski i azbestni otpad (čl. 18a).",
+   "Otpad nepoznatog sadržaja ili onaj kojeg nema na listi smatra se opasnim dok se ne utvrdi suprotno (čl. 36).",
+   "Proizvođači otpada vode evidenciju, a negativan uticaj na okoliš prijavljuju odmah, najkasnije 12 sati nakon pojave (čl. 48).",
+   "Kazna npr. za rad bez dozvole ili neupravljanje posebnim kategorijama: za pravno lice 10.000 do 20.000 KM, u ponovljenom prekršaju 15.000 do 25.000 KM; za odgovorno lice 2.000 do 4.000 KM; za fizičko lice 500 do 2.000 KM (čl. 53)."
+  ],
+  "forestry": [
+   "Otpadno ulje, akumulatori, gume i dotrajala mehanizacija iz šumarija i radionica spadaju u posebne kategorije otpada (čl. 18a). Neupravljanje tim otpadom kažnjava se kao i rad bez dozvole (čl. 53).",
+   "Čišćenje i sanaciju nakon zagađenja pri prevozu otpada vrši prevoznik (čl. 32).",
+   "Ako se počinilac ne može utvrditi, a potrebna je hitna akcija, za hitne mjere i čišćenje odgovorna je Federacija (čl. 54)."
+  ],
+  "wood": [
+   "Ostaci koji se vraćaju u proizvodnju postaju otpad tek kad izađu iz proizvodnog ciklusa (čl. 16). To je bitno za okorke, piljevinu i krajeve koji se dalje koriste.",
+   "Pogon za koji treba okolinska dozvola izrađuje plan upravljanja otpadom, prilaže ga zahtjevu za dozvolu i ažurira svakih pet godina ili nakon promjene u radu (čl. 19). Mora odrediti i osobu odgovornu za otpad (čl. 20).",
+   "Otpad sličan kućnom predaje se komunalnom preduzeću, osim ako pogon svoj otpad propisno predaje ovlaštenom operatoru (čl. 25)."
+  ],
+  "caution": "Prečišćeni tekst je sastavljen za ovu aplikaciju iz osnovnog zakona i izmjena 72/09, 92/17 i 72/24, jer službeni nije objavljen. Lista otpada i pravila za pojedine kategorije su u podzakonskim aktima koji nisu u bazi. Zakon ne spominje izričito šumske ostatke; za njih vrijede propisi o šumskom redu."
+ },
+ "fbih-zakon-o-upravnim-sporovima": {
+  "overview": "Zakon FBiH uređuje tužbu sudu protiv konačnog upravnog akta: ko može tužiti, kome, u kojem roku i šta sud može odlučiti. To je korak nakon žalbe u upravnom postupku.",
+  "points": [
+   "Upravni spor vodi se samo protiv upravnog akta (čl. 8), i to drugostepenog, ili prvostepenog ako žalba nije dopuštena (čl. 9).",
+   "Tužba se podnosi u roku od 30 dana od dostavljanja akta (čl. 18), kantonalnom sudu prema sjedištu prvostepenog organa (čl. 5).",
+   "Uz tužbu se prilaže osporeni akt, a u njoj se navode stranke, broj i datum akta, razlog i prijedlog (čl. 21).",
+   "Tužba po pravilu ne odgađa izvršenje. Odgoda se može tražiti od organa nadležnog za izvršenje, koji odlučuje u roku od tri dana, ili od suda ako od organa nije tražena (čl. 17).",
+   "Ako drugostepeni organ ne odluči o žalbi u 30 dana, tužba je moguća kao da je žalba odbijena, ali tek nakon obraćanja upravnoj inspekciji (čl. 10, 20).",
+   "Nove činjenice i dokazi se u pravilu ne mogu iznositi (čl. 22), pa sve što je važno treba iznijeti već u upravnom postupku.",
+   "Žalba protiv sudske odluke nije dopuštena (čl. 40). Moguć je zahtjev za vanredno preispitivanje u roku od 30 dana (čl. 41, 42).",
+   "Nakon poništenja akta organ donosi novi najkasnije 15 dana od dostavljanja presude i vezan je shvatanjem suda (čl. 57)."
+  ],
+  "forestry": [
+   "Ovim putem se, nakon žalbe, osporavaju konačna rješenja organa uprave, npr. šumarske inspekcije ili Uprave za šumarstvo (čl. 4, 9).",
+   "Ako preduzeće u vršenju javnih ovlaštenja rješava u upravnim stvarima, može biti i tužena strana (čl. 1, 4, 16). Tada u roku koji sud odredi, najviše 20 dana, dostavlja odgovor i sve spise (čl. 27)."
+  ],
+  "caution": "Ne važi za ugovorne sporove, radne sporove ni prekršajne naloge, za koje je sudska zaštita uređena drugačije (čl. 11). Rok od 30 dana za tužbu propisuje zakon; ne oslanjaj se na produženje."
+ },
+ "fbih-zakon-o-finansijskom-upravljanju-i-kontroli": {
+  "overview": "Zakon FBiH traži od javnog sektora uspostavu finansijskog upravljanja i kontrole (FUK): pisane procedure, upravljanje rizicima i jasne odgovornosti za trošenje sredstava. Obuhvata i firme u kojima kanton ima većinski udio.",
+  "points": [
+   "Primjenjuje se na budžetske korisnike i na pravna lica u kojima Federacija ili kanton imaju većinski vlasnički udio (čl. 2), najmanje 50% plus jedna dionica (čl. 3).",
+   "FUK ima pet komponenti: kontrolno okruženje, upravljanje rizicima, kontrolne aktivnosti, informacije i komunikacija, praćenje i procjena (čl. 5).",
+   "Obuhvata sve poslovne transakcije, posebno prihode, rashode, nabavke, ugovaranje, imovinu i obaveze (čl. 4).",
+   "Kontrole uključuju razdvajanje dužnosti, dvostruki potpis, zaštitu imovine i dokumentovanje odluka. Naknadnu kontrolu ne smije raditi osoba koja je učestvovala u prethodnoj (čl. 8).",
+   "FUK se uspostavlja internim propisima i mora osigurati revizorski trag za sve transakcije (čl. 11).",
+   "Odgovoran je rukovodilac (čl. 12). Ovlaštenja može prenijeti, ali time ne prestaje njegova odgovornost (čl. 13).",
+   "Zaposleni su dužni prijaviti značajnu nepravilnost ili sumnju na prevaru, a prijava ne smije uticati na njihov radni status (čl. 17)."
+  ],
+  "forestry": [
+   "ŠPD kao preduzeće u većinskom vlasništvu kantona izrađuje godišnji izvještaj o FUK-u i dostavlja ga nadležnom resornom ministarstvu (čl. 2, 14).",
+   "FUK se provodi u svim organizacionim jedinicama (čl. 4), dakle i u šumarijama: zaprimanje i otprema drveta, blagajna, gorivo i nabavke trebaju pisanu proceduru i razdvojene dužnosti (čl. 8)."
+  ],
+  "caution": "Zakon ne sadrži kaznene odredbe. Obrasci, rokovi izvještavanja i standardi interne kontrole su u podzakonskim aktima Federalnog ministarstva finansija, koji nisu u bazi (čl. 14, 18)."
+ },
+ "fbih-zakon-o-obligacionim-odnosima": {
+  "overview": "Temeljni zakon o ugovorima, naknadi štete i dugovima (ZOO). U FBiH se primjenjuje kao preuzeti zakon bivše SFRJ. Na njega se oslanjaju prodaja drveta, ugovori s izvođačima, naplata i odgovornost za štetu.",
+  "points": [
+   "Ako jedna strana ne ispuni ugovor, druga može tražiti ispunjenje ili raskinuti ugovor, a uvijek ima pravo na naknadu štete (čl. 124). Kad rok nije bitan sastojak, prije raskida treba ostaviti primjeren naknadni rok (čl. 126).",
+   "Ko prouzrokuje štetu, naknađuje je, osim ako dokaže da nije kriv. Za opasne stvari i djelatnosti odgovara se bez obzira na krivicu (čl. 154).",
+   "Naknada obuhvata običnu štetu i izmaklu korist (čl. 189), a umanjuje se ako je oštećeni doprinio šteti (čl. 192).",
+   "Opći rok zastare je pet godina (čl. 371). Potraživanja između pravnih lica iz prometa robe i usluga zastarijevaju za tri godine, posebno za svaku isporuku (čl. 374), a zakupnina također za tri godine (čl. 375).",
+   "Naknada štete zastarijeva za tri godine od saznanja za štetu i počinioca, najkasnije pet godina od nastanka (čl. 376). Kad je šteta nastala krivičnim djelom, može važiti duži rok (čl. 377).",
+   "Zastara se prekida priznanjem duga (čl. 387) ili tužbom i drugom radnjom pred sudom ili nadležnim organom (čl. 388). Sud na zastaru pazi samo ako se dužnik na nju pozove (čl. 360).",
+   "Ugovorna kazna može se ugovoriti za neispunjenje ili kašnjenje, ali ne za novčane obaveze (čl. 270). Za kašnjenje u plaćanju teče zatezna kamata (čl. 277), i kad šteta nije pretrpljena (čl. 278).",
+   "Bankarska garancija mora biti pisana (čl. 1083). Kod klauzule „na prvi poziv“ banka ne može isticati prigovore iz osnovnog posla (čl. 1087)."
+  ],
+  "forestry": [
+   "Za štetu koju radnik u radu nanese trećem odgovara preduzeće, osim ako dokaže da je radnik postupao kako treba (čl. 170). Od radnika može tražiti povrat samo kod namjere ili krajnje nepažnje, u roku od šest mjeseci od isplate (čl. 171).",
+   "Ugovor s izvođačem sječe ili izvlačenja je po pravilu ugovor o djelu (čl. 600). Rad treba pregledati čim je moguće i nedostatke javiti bez odlaganja (čl. 614), a prije pregleda i odobrenja naknada se ne mora isplatiti ako nije drugačije ugovoreno (čl. 623).",
+   "Za štetu trećem licu od radova na nekretnini naručilac i izvođač odgovaraju solidarno (čl. 207).",
+   "Ugovor o građenju, npr. šumskog puta, mora biti pisan (čl. 630), a za odstupanje od projekta treba pisana saglasnost naručioca (čl. 633)."
+  ],
+  "wood": [
+   "Kupac trupaca ili građe pregleda robu čim je moguće. Vidljive nedostatke javlja u roku od osam dana, a kod ugovora u privredi bez odlaganja, inače gubi pravo (čl. 481).",
+   "Skriveni nedostatak javlja se od otkrivanja u istim rokovima, a prodavac ne odgovara ako se pokaže nakon šest mjeseci od predaje, osim ako je ugovoren duži rok (čl. 482).",
+   "Uredno obaviješten prodavac duguje popravku ili zamjenu, sniženje cijene ili trpi raskid, uz naknadu štete (čl. 488). Prava se gase godinu dana od slanja obavještenja (čl. 500).",
+   "Rizik propasti robe prelazi na kupca predajom (čl. 456). Bez drugačijeg dogovora prodavac ne mora predati robu dok ne dobije cijenu (čl. 475)."
+  ],
+  "caution": "Dug i star tekst: u naslovima i odredbama ostali su izrazi iz SFRJ. Članovi od 1099. do 1105. brisani su u FBiH. U čl. 170 izvor je u prvom stavu ispustio riječ „odgovara“. Rokovi zastare zavise od vrste potraživanja, pa ih prije tužbe provjeri s pravnikom. Prodaju drveta iz državnih šuma uređuju i posebni šumarski propisi."
+ },
+ "fbih-zakon-o-zateznoj-kamati": {
+  "overview": "Kratak zakon FBiH koji određuje kolika se kamata plaća kad dužnik kasni s novčanom obavezom.",
+  "points": [
+   "Stopa zatezne kamate je 10% godišnje na iznos duga, do isplate (čl. 3).",
+   "Za period kraći od godinu dana primjenjuje se konformni obračun (čl. 3).",
+   "Obračunata kamata ne može biti veća od glavnog duga (čl. 4).",
+   "Zakon se primjenjuje kad zatezna kamata nije propisana posebnim zakonom (čl. 2)."
+  ],
+  "wood": [
+   "Kupac koji kasni s plaćanjem drveta duguje ovu kamatu uz glavnicu (čl. 3)."
+  ],
+  "caution": "Ne važi za poreze, doprinose i druge javne prihode, za koje postoji poseban zakon koji nije u bazi. Za zakašnjenja nastala prije ovog zakona računa se po ranijim propisima (čl. 5)."
+ },
+ "fbih-zakon-o-reprezentativnosti": {
+  "overview": "Zakon FBiH određuje kada je sindikat ili udruženje poslodavaca reprezentativno, ko to utvrđuje i koja prava iz toga slijede. Zamijenio je čl. 122–136 Zakona o radu.",
+  "points": [
+   "Sindikat mora biti registrovan najmanje 12 mjeseci, finansirati se pretežno iz članarina i vlastitih izvora i imati propisan procenat članova (čl. 5).",
+   "Kod poslodavca je reprezentativan sindikat s najmanje 20% članova među zaposlenima (čl. 6). Ako to niko ne ispunjava, reprezentativan je sindikat s najviše članova (čl. 10).",
+   "Može biti i više reprezentativnih sindikata, svi s istim pravima (čl. 12).",
+   "Reprezentativnost kod poslodavca utvrđuje poslodavac rješenjem u roku od 30 dana od zahtjeva. Ako to ne uradi, sindikat se može obratiti ministarstvu nadležnom za rad (čl. 20).",
+   "Potvrdu o broju zaposlenih poslodavac izdaje u roku od pet dana (čl. 11).",
+   "Reprezentativni sindikat kolektivno pregovara, zaključuje kolektivne ugovore i zastupa članove (čl. 22). Svoje članove pred poslodavcem mogu zastupati i ostali sindikati (čl. 4).",
+   "Preispitivanje se može tražiti po isteku 30 dana od dostave rješenja (čl. 23). Poslodavac zahtjev prosljeđuje sindikatu u roku od osam dana (čl. 24).",
+   "Kazna za poslodavca je 500 do 2.000 KM ako ne dostavi podatke ili ne provede postupak (čl. 33)."
+  ],
+  "forestry": [
+   "U ŠPD-u zahtjev sindikata rješava samo preduzeće kao poslodavac (čl. 20). Ako ne odluči, nadležno je kantonalno ministarstvo za rad (čl. 20).",
+   "S oko 650 zaposlenih prag od 20% znači oko 130 članova (čl. 6)."
+  ],
+  "caution": "Reprezentativnost utvrđena prije ovog zakona ostaje na snazi (čl. 35)."
  }
 }
