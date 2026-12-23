@@ -2,7 +2,7 @@
 
 Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `scripts/import-law.py`), vladausk.ba (Službeni glasnik USK), fmpvs.gov.ba (Službene novine FBiH), faolex.fao.org. Raw tekst: `data/raw/`, metapodaci: `data/registry.json`. Izdvajanje iz PDF-a: `scripts/extract_acts.py`.
 
-## Učitano (72 propisa)
+## Učitano (77 propisa)
 | Tema | Nivo | Akt | Glasnik |
 |---|---|---|---|
 | Šumarstvo | USK | Zakon o šumama USK | Sl. glasnik USK 22/12, 16/16, 12/17, 25/17, 4/19, 23/23, 8/26 (neslužbeni prečišćeni tekst) |
@@ -46,6 +46,10 @@ Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `script
 | Šumarstvo | FBiH | Uredba o izmjenama i dopunama Uredbe o šumama (FBiH) | Sl. novine FBiH 26/10 |
 | Šumarstvo | FBiH | Uredba o izmjenama Uredbe o šumama (FBiH) | Sl. novine FBiH 60/11 |
 | Okoliš | FBiH | Zakon o zaštiti okoliša FBiH | Sl. novine FBiH 15/21 (neslužbeni prečišćeni tekst) |
+| Okoliš | FBiH | Uredba o projektima za koje je obavezna procjena uticaja na okoliš (FBiH) | Sl. novine FBiH 51/21, 33/22, 104/22 (neslužbeni prečišćeni tekst) |
+| Okoliš | FBiH | Prilozi Uredbe o procjeni uticaja na okoliš: popis projekata i pragovi (FBiH) | Sl. novine FBiH 51/21, 33/22, 104/22 (neslužbeni prečišćeni tekst) |
+| Okoliš | FBiH | Uredba o pogonima i postrojenjima koja moraju imati okolinsku dozvolu (FBiH) | Sl. novine FBiH 51/21, 74/22 (neslužbeni prečišćeni tekst) |
+| Okoliš | FBiH | Prilozi Uredbe o okolinskoj dozvoli: popis pogona i pragovi (FBiH) | Sl. novine FBiH 74/22 |
 | Vode | FBiH | Zakon o vodama (FBiH) | Sl. novine FBiH 70/06 |
 | Požari | USK | Zakon o zaštiti od požara i vatrogastvu USK | Sl. glasnik USK 4/13 |
 | Radni odnosi | FBiH | Zakon o radu FBiH | Sl. novine FBiH 26/16, 89/18, 23/20, 49/21, 103/21, 44/22, 39/24 (neslužbeni prečišćeni tekst) |
@@ -74,6 +78,7 @@ Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `script
 | Radni odnosi | FBiH | Zakon o penzijskom i invalidskom osiguranju FBiH | Sl. novine FBiH 13/18, 93/19, 90/21, 19/22, 42/23, 47/24, 19/25, 6/26 (neslužbeni prečišćeni tekst) |
 | Radni odnosi | FBiH | Zakon o vijeću zaposlenika FBiH | Sl. novine FBiH 38/04 (neslužbeni prečišćeni tekst) |
 | Radni odnosi | FBiH | Zakon o štrajku FBiH | Sl. novine FBiH 14/00 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | FBiH | Zakon o mirnom rješavanju radnih sporova FBiH | Sl. novine FBiH 49/21 |
 | Radni odnosi | BiH | Zakon o zabrani diskriminacije BiH | Sl. glasnik BiH 59/09, 66/16 (neslužbeni prečišćeni tekst) |
 | Poslovanje preduzeća | FBiH | Zakon o finansijskom poslovanju FBiH | Sl. novine FBiH 48/16 (neslužbeni prečišćeni tekst) |
 | Kancelarijsko poslovanje | FBiH | Zakon o arhivskoj građi FBiH | Sl. novine FBiH 45/02 (neslužbeni prečišćeni tekst) |
@@ -87,8 +92,8 @@ Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `script
 ## Nedostaje
 - Novi pravilnici USK čiji tekst nije javno dostupan (Službeni glasnik USK, pretplata): šumski red (13/25), uredsko poslovanje (96/19), pravilnik o izvođačima radova u šumarstvu
 - Uredba o kancelarijskom poslovanju FBiH (20/98)
-- Zakon USK o arhivskoj građi, Zakon o mirnom rješavanju radnih sporova FBiH (49/21)
-- Propis Vlade FBiH s popisom projekata i pogona za procjenu uticaja i okolinsku dozvolu
+- Zakon USK o arhivskoj građi
+- Obrasci (prilozi III–VI) uz uredbe o procjeni uticaja i okolinskoj dozvoli
 - Zakon o zaštiti od požara FBiH (64/09)
 - Pravilnik o registrima sjemena (28/06): izvorni PDF je nepotpun (članovi 26-31 nedostaju)
 - Odluka o visini naknade (USK): skenirani PDF, treba OCR; Uputstvo o naknadama (USK): link ne radi

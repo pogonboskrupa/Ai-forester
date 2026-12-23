@@ -86,9 +86,13 @@ export function parseArticles(raw: string, law: LawMeta): Article[] {
 
 const CHUNK = 1500;
 
+/** Spaja prelomljene redove pasusa; red uvučen tabom je zasebna stavka (npr. popis u prilogu) i ostaje u svom redu. */
+const joinLines = (para: string): string =>
+  para.split(/\n(?=\t)/).map((l) => l.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n');
+
 /** Akti bez "Član N." (npr. naputci, odluke s numerisanim tačkama): dijelimo po paragrafima na ~1500 znakova. */
 function chunkUnnumbered(raw: string, law: LawMeta): Article[] {
-  const paras = raw.replace(/\r/g, '').split(/\n\s*\n/).map((p) => p.replace(/\s+/g, ' ').trim()).filter(Boolean);
+  const paras = raw.replace(/\r/g, '').split(/\n\s*\n/).map(joinLines).filter(Boolean);
   const chunks: string[] = [];
   for (const p of paras) {
     const last = chunks.length - 1;

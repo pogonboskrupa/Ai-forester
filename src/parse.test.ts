@@ -68,4 +68,8 @@ describe('amendedArticleNumbers', () => {
     expect(amendedArticleNumbers('Član 50. mijenja se i glasi:')).toEqual(['50']);
     expect(amendedArticleNumbers('(1) U članu 65. stav (1) riječi')).toEqual(['65']);
   });
+  it('akt bez članova: red uvučen tabom ostaje zaseban red (stavke priloga)', () => {
+    const a = parseArticles('Prilog II, 1. Šumarstvo\n\t(a) krčenje preko\n5 ha;\n\t(b) ribnjaci', { id: 'p', title: 'P', level: 'FBiH', gazette: 'g' } as LawMeta);
+    expect(a[0]?.text).toBe('Prilog II, 1. Šumarstvo\n(a) krčenje preko 5 ha;\n(b) ribnjaci');
+  });
 });

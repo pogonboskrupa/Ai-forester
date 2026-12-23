@@ -39,4 +39,10 @@ describe('članovi za temu, bez obzira ko pita', () => {
     expect(orgAnchors('kada je bespravna sječa krivično djelo')).toEqual(['fbih-krivicni-zakon#316', 'fbih-krivicni-zakon#315']);
     expect(orgAnchors('starosna penzija')).toEqual([]);
   });
+  it('pragovi iz priloga okolišnih uredbi idu uz pitanja o krčenju i pogonima', () => {
+    expect(orgAnchors('Treba li procjena uticaja na okoliš za krčenje šume?')).toContain('fbih-uredba-procjena-uticaja-prilozi#5');
+    expect(orgAnchors('treba li studija uticaja za šumski put')).toContain('fbih-uredba-procjena-uticaja-prilozi#12');
+    expect(orgAnchors('okolinska dozvola za pilanu')).toContain('fbih-uredba-okolinska-dozvola-prilozi#10');
+    expect(orgAnchors('Kako se vrši doznaka stabala?')).toEqual([]);
+  });
 });

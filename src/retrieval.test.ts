@@ -134,7 +134,9 @@ describe.skipIf(!existsSync(file))('opći propisi (rad, poslovanje) i šumarski 
       ['najava štrajka', 'fbih-zakon-o-strajku'],
       ['odobrenje za građenje', 'usk-zakon-o-prostornom-uredjenju'],
       ['zaštitni pojas ceste', 'fbih-zakon-o-cestama'],
-      ['okolinska dozvola za pilanu', 'fbih-zakon-o-zastiti-okolisa'],
+      ['okolinska dozvola za pilanu', 'fbih-uredba-okolinska-dozvola'],
+      ['procjena uticaja na okoliš za krčenje šume', 'fbih-uredba-procjena-uticaja'],
+      ['mirno rješavanje radnog spora miritelj', 'fbih-zakon-o-mirnom-rjesavanju-radnih-sporova'],
       ['žalba na rješenje inspektora', 'usk-zakon-o-inspekcijama'],
     ];
     for (const [q, law] of cases) expect(ids(q), q).toContain(law);
