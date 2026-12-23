@@ -3,6 +3,8 @@ import type { Article, LawMeta } from './types';
 const BREAK_BEFORE = /^(\(?\d{1,3}[.)]|\(\d{1,3}\)|[a-zčćšžđ]\)|[-–•*]\s|[IVX]+\.\s|"\(|„\()/;
 // Kontrolni znakovi (npr. BEL iza broja stavke) zaostaju iz PDF ekstrakcije; \t i \n se čuvaju.
 const CONTROL = /[\u0000-\u0008\u000b-\u001f\u007f]/g;
+// Redovi bez ijednog slova ili broja: ostaci formula i tačke nabrajanja odvojene od teksta.
+const EMPTY_MARKS = /^[,•\s]+$|^0$/;
 const ENDS_BLOCK = /[.:;!?]["“”]?$/;
 
 /** PDF lomi redove usred rečenice; spajamo ih, a čuvamo prelome za stavove, tačke i alineje. */
@@ -12,7 +14,8 @@ const NOISE = /^(S?L?U?Ž?B?E?N?I? ?GLAS(N|NI|NIK)?\b.*|S?NIK US KANTONA|I? ?GLA
 export function reflow(text: string): string {
   const out: string[] = [];
   for (const raw of text.split('\n')) {
-    const line = raw.replace(CONTROL, '').trim();
+    const line = raw.replace(CONTROL, '').replace(/\uf0b7/g, '•').trim();
+    if (line && EMPTY_MARKS.test(line)) continue;
     if (line && NOISE.test(line) && !/^[a-zčćšžđ]\)$/.test(line)) continue;
     const prev = out[out.length - 1];
     if (!line) {

@@ -12,7 +12,7 @@ export function SourcePanel() {
       <header>
         <div>
           <span class={`badge lvl-${a.level}`}>{a.level}</span>
-          <h3>Član {a.number}{a.heading ? ` – ${a.heading}` : ''}</h3>
+          <h3>{a.heading ? '' : 'Član '}<span class="plate">{a.number}</span>{a.heading}</h3>
           <p class="muted small">{a.lawTitle}</p>
           <p class="muted xs">{a.gazette}</p>
         </div>

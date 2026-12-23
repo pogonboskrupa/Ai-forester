@@ -33,8 +33,8 @@ export default defineConfig({
         display: 'standalone',
         display_override: ['standalone', 'minimal-ui'],
         orientation: 'any',
-        background_color: '#f6f5f1',
-        theme_color: '#2d6a43',
+        background_color: '#143526',
+        theme_color: '#143526',
         categories: ['productivity', 'reference', 'education'],
         // Android traži PNG 192 i 512; "maskable" popunjava oblik ikone na početnom ekranu.
         icons: [
@@ -50,7 +50,7 @@ export default defineConfig({
       },
       // pdf.js (uvoz PDF-a) se ne kešira unaprijed: koristi se rijetko, a velik je.
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,json}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
         globIgnores: ['**/pdf-*.js', '**/pdf.worker*', 'version.json'], // version.json uvijek s mreže
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallbackDenylist: [/\.apk$/], // APK mora ići na mrežu, ne na keširani index.html

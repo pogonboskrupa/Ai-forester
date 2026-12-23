@@ -6,7 +6,7 @@ const config: CapacitorConfig = {
   appName: 'Forester',
   webDir: 'dist',
   android: {
-    backgroundColor: '#f6f5f1',
+    backgroundColor: '#143526',
     // Lokalni AI model (npr. llama.cpp/Ollama na telefonu) je običan http://localhost server.
     allowMixedContent: true,
   },

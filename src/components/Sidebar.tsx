@@ -74,7 +74,7 @@ export function Sidebar() {
         )}
       </nav>
 
-      <button class="btn primary block" onClick={() => newConversation(f === 'all' ? null : f)}>
+      <button class="btn mark block" onClick={() => newConversation(f === 'all' ? null : f)}>
         <Icon name="plus" /> Novi razgovor <kbd>Ctrl K</kbd>
       </button>
 

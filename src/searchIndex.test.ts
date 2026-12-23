@@ -33,3 +33,31 @@ describe('searchIndex', () => {
     expect(s.isBuilt()).toBe(true);
   });
 });
+
+describe('građenje u komadima', () => {
+  const many = Array.from({ length: 300 }, (_, i) => ({ id: `z#${i}`, lawId: 'z', lawTitle: 'Zakon', level: 'USK', gazette: 'g', number: String(i), heading: '', text: i === 299 ? 'doznaka stabala' : 'promet drveta' })) as unknown as Article[];
+  it('warm ne blokira: poslije poziva indeks još nije gotov, a na kraju jeste', async () => {
+    const s = createSearchIndex({ budgetMs: 0 });
+    s.setArticles(many);
+    const done = s.warm();
+    expect(s.isBuilt()).toBe(false);
+    await done;
+    expect(s.isBuilt()).toBe(true);
+  });
+  it('pretraga usred građenja dovrši ostatak i nađe zadnji dokument, bez duplikata', async () => {
+    const s = createSearchIndex({ budgetMs: 0 });
+    s.setArticles(many);
+    const done = s.warm();
+    expect(s.search('doznaka', 5).map((a) => a.id)).toEqual(['z#299']);
+    await done;
+    expect(s.search('doznaka', 5)).toHaveLength(1);
+  });
+  it('promjena korpusa prekida staro građenje', async () => {
+    const s = createSearchIndex({ budgetMs: 0 });
+    s.setArticles(many);
+    const old = s.warm();
+    s.setArticles(many.slice(0, 5));
+    await Promise.all([old, s.warm()]);
+    expect(s.search('doznaka', 5)).toEqual([]);
+  });
+});

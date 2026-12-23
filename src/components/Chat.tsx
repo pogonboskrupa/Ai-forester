@@ -1,14 +1,12 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { ORG } from '../org';
-import { procedure } from '../procedure';
-import { PROVIDER_NAMES, configuredProviders, isConfigured, modelOf, settings, updateSettings } from '../settings';
 import {
-  activeConv, articles, busy, conversationToMarkdown, draft, drawerOpen, faq, filterProjectId, laws, moveConversation, projectOf, settingsTab,
-  projects, renameConversation, sendMessage, stopGeneration, streaming, toast, view,
+  activeConv, busy, conversationToMarkdown, draft, drawerOpen, moveConversation, projects, renameConversation, sendMessage,
+  stopGeneration, streaming, toast,
 } from '../store';
 import type { Conversation } from '../types';
-import { Icon, type IconName } from './Icon';
+import { Icon } from './Icon';
 import { Home } from './Home';
+import { ModeBar } from './ModeBar';
 import { AssistantMessage, UserMessage } from './Message';
 
 function download(c: Conversation): void {
@@ -17,31 +15,6 @@ function download(c: Conversation): void {
   a.click();
   URL.revokeObjectURL(url);
   toast('Razgovor izvezen');
-}
-
-/** Prekidač AI / Bez AI i izbor AI-ja (među povezanim) direktno ispod polja za pitanje. */
-function ModeBar() {
-  const s = settings.value;
-  const providers = configuredProviders(s);
-  const aiOn = s.mode === 'ai' && providers.length > 0;
-  return (
-    <div class="modebar">
-      <div class="segmented xs" role="radiogroup" aria-label="Način odgovaranja">
-        <button role="radio" aria-checked={aiOn} class={aiOn ? 'on' : ''} onClick={() => (providers.length ? updateSettings({ mode: 'ai' }) : ((settingsTab.value = 'ai'), (view.value = 'settings')))}>
-          <Icon name="sparkle" size={14} /> AI
-        </button>
-        <button role="radio" aria-checked={!aiOn} class={!aiOn ? 'on' : ''} onClick={() => updateSettings({ mode: 'search' })}>
-          <Icon name="search" size={14} /> Bez AI
-        </button>
-      </div>
-      {aiOn && (
-        <select class="select xs" aria-label="AI model" value={providers.includes(s.provider) ? s.provider : providers[0]} onChange={(e) => updateSettings({ provider: e.currentTarget.value as typeof s.provider })}>
-          {providers.map((p) => <option key={p} value={p}>{PROVIDER_NAMES[p]} · {modelOf(p, s)}</option>)}
-        </select>
-      )}
-      <span class="muted xs grow right">Informativno, nije pravni savjet.</span>
-    </div>
-  );
 }
 
 function Composer() {
@@ -136,42 +109,32 @@ export function Chat() {
     return () => ro.disconnect();
   }, [c?.id, hasLog]);
 
-  const project = projectOf(c?.projectId ?? null);
   const empty = !c || c.messages.length === 0;
   const lastUser = c ? c.messages.map((m) => m.role).lastIndexOf('user') : -1;
   const lastAi = c ? c.messages.map((m) => m.role).lastIndexOf('assistant') : -1;
-  void settings.value; // re-render na promjenu modela
+
+  if (empty) return <Home />;
 
   return (
     <section class="chat">
       <header class="topbar">
         <button class="icon-btn only-mobile" aria-label="Meni" onClick={() => (drawerOpen.value = true)}><Icon name="menu" /></button>
-        {c && !empty ? (
-          <>
-            <input key={c.id} class="title-edit" defaultValue={c.title} aria-label="Naslov razgovora" onChange={(e) => renameConversation(c.id, e.currentTarget.value)} />
-            <select class="select sm" title="Projekat (određuje izvore)" value={c.projectId ?? ''} onChange={(e) => moveConversation(c.id, e.currentTarget.value || null)}>
-              <option value="">Svi propisi</option>
-              {projects.value.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
-            </select>
-            <button class="icon-btn" title="Izvezi kao Markdown" onClick={() => download(c)}><Icon name="download" /></button>
-          </>
-        ) : (
-          <span class="topbar-title">{project?.name ?? (c ? 'Novi razgovor' : 'Forester')}</span>
-        )}
+        <input key={c.id} class="title-edit" defaultValue={c.title} aria-label="Naslov razgovora" onChange={(e) => renameConversation(c.id, e.currentTarget.value)} />
+        <select class="select sm" title="Projekat (određuje izvore)" value={c.projectId ?? ''} onChange={(e) => moveConversation(c.id, e.currentTarget.value || null)}>
+          <option value="">Svi propisi</option>
+          {projects.value.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
+        </select>
+        <button class="icon-btn" title="Izvezi kao Markdown" onClick={() => download(c)}><Icon name="download" /></button>
       </header>
 
       <div class="log" ref={logRef} onScroll={onScroll}>
         <div class="log-inner">
-          {empty ? (
-            <Home />
-          ) : (
-            c!.messages.map((m, i) =>
-              m.role === 'user' ? (
-                <UserMessage key={m.id} m={m} last={i === lastUser && !live} />
-              ) : (
-                <AssistantMessage key={m.id} m={m} question={c!.messages[i - 1]?.role === 'user' ? c!.messages[i - 1]!.text : ''} last={i === lastAi && !live && lastAi > lastUser} />
-              ),
-            )
+          {c.messages.map((m, i) =>
+            m.role === 'user' ? (
+              <UserMessage key={m.id} m={m} last={i === lastUser && !live} />
+            ) : (
+              <AssistantMessage key={m.id} m={m} question={c.messages[i - 1]?.role === 'user' ? c.messages[i - 1]!.text : ''} last={i === lastAi && !live && lastAi > lastUser} />
+            ),
           )}
           {live && <AssistantMessage m={null} last streamingText={live.text} />}
           <div ref={end} />
