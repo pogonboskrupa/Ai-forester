@@ -586,11 +586,90 @@
    "Ako se šteta nanesena okolišu ne može sanirati, odgovorno lice nadoknađuje vrijednost uništenog dobra, približno njegovoj ekonomskoj i ekološkoj vrijednosti (čl. 121)."
   ],
   "wood": [
-   "Pilana ili drugi pogon za preradu drveta treba okolinsku dozvolu samo ako je obuhvaćen propisom Vlade FBiH; zakon ne navodi vrste ni pragove za drvnu industriju (čl. 83). I kad dozvola nije potrebna, nadležni organ pri izdavanju drugih dozvola uzima u obzir opšte obaveze o sprječavanju zagađenja, otpadu i efikasnoj upotrebi resursa (čl. 84).",
+   "Pilana ili drugi pogon za preradu drveta treba okolinsku dozvolu samo ako je obuhvaćen uredbom Vlade FBiH (čl. 83); pragovi su u prilozima Uredbe o okolinskoj dozvoli. I kad dozvola nije potrebna, nadležni organ pri izdavanju drugih dozvola uzima u obzir opšte obaveze o sprječavanju zagađenja, otpadu i efikasnoj upotrebi resursa (čl. 84).",
    "Planiranu promjenu ili proširenje postrojenja s okolinskom dozvolom koje može uticati na okoliš operater pisano prijavljuje organu nadležnom za dozvolu; ako je promjena znatna, podnosi novi zahtjev (čl. 95).",
    "Postrojenja za proizvodnju papira izričito su navedena među onima koja predstavljaju opasnost po okoliš (čl. 116); operater djelatnosti opasne po okoliš mora osiguranjem ili izdvojenim novcem osigurati sredstva za naknadu štete (čl. 119)."
   ],
-  "caution": "Ovaj zakon je zamijenio raniji Zakon o zaštiti okoliša, objavljen u Službenim novinama FBiH br. 33/03 i 38/09 (čl. 148). Popis projekata i pogona s pragovima nije u zakonu nego u propisima Vlade FBiH (čl. 68, 83), pa za konkretan objekat, npr. šumski put ili pilanu, treba provjeriti te propise."
+  "caution": "Ovaj zakon je zamijenio raniji Zakon o zaštiti okoliša, objavljen u Službenim novinama FBiH br. 33/03 i 38/09 (čl. 148). Popis projekata i pogona s pragovima nije u zakonu nego u dvije uredbe Vlade FBiH iz 2021. (čl. 68, 83); obje su u aplikaciji, u istoj temi, zajedno s prilozima."
+ },
+ "fbih-uredba-procjena-uticaja": {
+  "overview": "Uredba Vlade FBiH određuje za koje projekte je procjena uticaja na okoliš obavezna, a za koje o njoj odlučuje Federalno ministarstvo okoliša i turizma, i kako se podnosi zahtjev. Popisi projekata s pragovima su u prilozima, koji su u aplikaciji zaseban zapis.",
+  "points": [
+   "Projekti iz Priloga I uvijek idu na procjenu uticaja; za projekte iz Priloga II o potrebi procjene odlučuje Federalno ministarstvo (čl. 4), za svaki slučaj posebno, na osnovu zahtjeva i kriterija iz Priloga IV (čl. 5).",
+   "Projektom se ne smatraju samo građevinski radovi nego i ostali zahvati u prirodi, uključujući vađenje mineralnih resursa (čl. 3).",
+   "Nosilac projekta podnosi Federalnom ministarstvu zahtjev za prethodnu procjenu na obrascu iz Priloga III, s dokazima (čl. 6).",
+   "Uz zahtjev ide izjava zakonskog zastupnika o tačnosti i potpunosti podataka, data pred općinom ili notarom, pod materijalnom i krivičnom odgovornošću (čl. 6).",
+   "Postupak završava rješenjem da studija nije potrebna ili da je obavezna, uz određen obim i sadržaj studije. I kad studija nije potrebna, rješenje može propisati mjere zaštite okoliša (čl. 7).",
+   "Pravomoćno rješenje prilaže se uz zahtjev za urbanističku saglasnost, a primjerak se dostavlja Federalnoj upravi za inspekcijske poslove (čl. 7)."
+  ],
+  "forestry": [
+   "Za krčenje šume radi prenamjene zemljišta provjeri prag od 5 ha u Prilogu II. Ako je površina veća, prije rješenja o krčenju treba rješenje Federalnog ministarstva o prethodnoj procjeni (čl. 4, 6).",
+   "Zahtjev potpisuje zakonski zastupnik investitora, pa ŠPD odgovara za tačnost podataka samo kad je sam nosilac projekta (čl. 6)."
+  ],
+  "caution": "Prečišćeni tekst je sastavljen za ovu aplikaciju iz osnovne uredbe (51/21) i izmjena 33/22 i 104/22 objavljenih na stranici Federalnog ministarstva okoliša i turizma. Obrasci iz priloga III do VI nisu u bazi; preuzmi ih s te stranice."
+ },
+ "fbih-uredba-procjena-uticaja-prilozi": {
+  "overview": "Popis projekata s pragovima uz Uredbu o procjeni uticaja na okoliš. Prilog I sadrži projekte za koje je procjena obavezna, a Prilog II projekte za koje Federalno ministarstvo odlučuje da li je potrebna.",
+  "points": [
+   "Obavezna procjena (Prilog I) obuhvata, između ostalog, autoputeve i brze ceste te nove ceste s četiri ili više traka u dužini od 10 km i više (dio 3).",
+   "Kamenolomi i površinski kopovi na površini iznad 25 ha idu na obaveznu procjenu (dio 4). Za ostale, bez donjeg praga, odlučuje ministarstvo (dio 6).",
+   "Za magistralne i regionalne ceste dužine 10 km i više odlučuje ministarstvo (dio 12).",
+   "Skijaške staze, žičare, turistička naselja i kampovi izvan urbanih područja površine 5 ha i više također su u Prilogu II (dio 14).",
+   "Izmjena ili proširenje postojećeg projekta koje prelazi neki od pragova iz priloga ide u isti postupak (dio 14)."
+  ],
+  "forestry": [
+   "Krčenje ili sječa šume radi prenamjene zemljišta: ministarstvo odlučuje o potrebi procjene kad je površina veća od 5 ha. Prije izmjena iz 2022. prag je bio samo 0,01 ha (dio 5).",
+   "Pošumljavanje je na popisu samo kad mijenja namjenu zemljišta, i to od 50 ha naviše; obnova šume na šumskom zemljištu nije navedena (dio 5).",
+   "Šumski putevi i vlake nisu izričito navedeni; popis poznaje samo magistralne i regionalne ceste (dio 12).",
+   "Pozajmište kamena za šumske puteve moglo bi spadati pod kamenolome i površinske kopove, za koje prag nije određen; prije otvaranja pitaj Federalno ministarstvo (dio 6)."
+  ],
+  "wood": [
+   "Od drvne industrije navedeni su proizvodnja papira i kartona i prerada celuloze; pilane nisu na popisu (dio 10).",
+   "Proizvodnja celuloze ili papira i kartona iznad 200 t dnevno ide na obaveznu procjenu (dio 4).",
+   "Kotlovnica snage veće od 10 MWth, bez obzira na gorivo, pa i na drvni ostatak, je u Prilogu II (dio 7).",
+   "Izgradnja industrijskog kompleksa površine 5 ha i više je u Prilogu II, bez obzira na djelatnost (dio 12)."
+  ],
+  "caution": "Uračunate su izmjene 33/22 (novi Prilog II) i 104/22 (brisan prag za vjetroagregate). Obrasci iz priloga III do VI nisu u bazi. I kad projekat nije na popisu, posebni propisi o šumama, vodama i zaštiti prirode važe i dalje."
+ },
+ "fbih-uredba-okolinska-dozvola": {
+  "overview": "Uredba Vlade FBiH određuje koji pogoni i postrojenja moraju imati okolinsku dozvolu, ko je izdaje i kako se zahtjev podnosi. Popisi pogona s pragovima su u prilozima, koji su u aplikaciji zaseban zapis.",
+  "points": [
+   "Dozvolu za pogone iz Priloga I izdaje Federalno ministarstvo okoliša i turizma, a za pogone iz Priloga II kantonalno ministarstvo (čl. 4).",
+   "Kapaciteti u prilozima odnose se na najveći projektovani kapacitet, a ne na stvarnu proizvodnju (čl. 5).",
+   "Zahtjev se podnosi pisano, na obrascu iz Priloga III, koji izrađuje ovlašteni nosilac izrade studije. Uz njega idu ovjerena izjava o tačnosti podataka i ovjerena kopija pravomoćnog odobrenja za građenje (čl. 6).",
+   "Planiranu promjenu ili proširenje koje može uticati na okoliš operater pisano prijavljuje organu koji je izdao dozvolu; ako je promjena značajna, podnosi novi zahtjev (čl. 7).",
+   "Operateri pogona iz priloga unose podatke u registar o zagađivačima i zagađenjima (čl. 9), a skladišta opasnih supstanci iznad propisanih količina i u poseban registar (čl. 10).",
+   "Dozvole izdate prije ove uredbe važe do isteka; obnavljaju se samo za djelatnosti koje su u prilozima (čl. 12)."
+  ],
+  "forestry": [
+   "Za objekte koji nisu u prilozima, npr. manja skladišta ili radionice, dozvola se ne traži, ali organ koji izdaje druge dozvole provjerava da li su ispunjeni zahtjevi zaštite okoliša (čl. 4)."
+  ],
+  "wood": [
+   "Pilana ili peletara treba okolinsku dozvolu samo ako neki njen dio, npr. kotlovnica ili hemijska zaštita drveta, prelazi prag iz priloga (čl. 4, 5).",
+   "Ako više operatera čini jednu tehnološku cjelinu ili jedan zahtjev obuhvata više pogona na istoj lokaciji, nadležno je Federalno ministarstvo (čl. 4)."
+  ],
+  "caution": "Prečišćeni tekst je sastavljen za ovu aplikaciju iz osnovne uredbe (51/21) i izmjena 74/22. Izmjenom je u čl. 6 umetnut novi stav, pa se pozivanje na „član 6. stav (7)“ u čl. 7 odnosi na sadašnji stav (8). Obrasci iz priloga III do VI nisu u bazi."
+ },
+ "fbih-uredba-okolinska-dozvola-prilozi": {
+  "overview": "Popis pogona i postrojenja s pragovima uz Uredbu o okolinskoj dozvoli, prema izmjenama iz 2022. Za pogone iz Priloga I dozvolu izdaje Federalno ministarstvo, a za manje pogone iz Priloga II kantonalno ministarstvo.",
+  "points": [
+   "Postrojenja za sagorijevanje goriva: preko 100 MWth dozvolu izdaje Federacija (dio 1), a od 10 do 100 MWth kanton (dio 7).",
+   "Odlagališta neinertnog otpada: preko 100 t dnevno Federacija (dio 5), od 10 do 100 t dnevno kanton (dio 9).",
+   "Zbrinjavanje opasnog otpada iznad 10 t dnevno i privremeno skladištenje opasnog otpada iznad 50 t su u nadležnosti kantona; izuzeto je privremeno skladištenje na mjestu nastanka (dio 9).",
+   "Površinska obrada organskim otapalima: preko 300 kg na sat ili 400 t godišnje Federacija (dio 6), od 150 do 300 kg na sat ili od 200 do 400 t godišnje kanton (dio 10)."
+  ],
+  "forestry": [
+   "Gospodarenje šumama, sječa i šumski putevi nisu na popisu, pa za njih ne treba okolinska dozvola po ovoj uredbi (dio 6, 10).",
+   "Otpadna ulja i filteri koji čekaju odvoz na mjestu gdje su nastali, npr. u radionici ŠPD-a, izuzeti su od obaveze dozvole za privremeno skladištenje (dio 9)."
+  ],
+  "wood": [
+   "Pilane nisu na popisu. Dozvola može biti potrebna zbog kotlovnice, hemijske zaštite drveta ili proizvodnje ploča (dio 7, 10).",
+   "Hemijska zaštita drveta: od 75 do 150 m³ dnevno dozvolu izdaje kanton (dio 10), a preko 150 m³ dnevno Federacija (dio 6). Zaštita samo od modrenja je izuzeta.",
+   "Ploče od iverice, OSB i lesonit: od 600 do 1000 m³ dnevno kanton (dio 10), preko 1000 m³ dnevno Federacija (dio 6).",
+   "Kotlovnica na drvni ostatak od 10 do 100 MWth traži dozvolu kantona (dio 7).",
+   "Proizvodnja celuloze traži federalnu dozvolu bez obzira na kapacitet (dio 6)."
+  ],
+  "caution": "Popis je prema izmjenama 74/22, koje su u cijelosti zamijenile priloge I i II iz 2021. U popisu su zadržane greške u numeraciji iz službenih novina. I bez okolinske dozvole pogon treba druge akte, npr. vodni akt i odobrenje za građenje."
  },
  "fbih-zakon-o-vodama": {
   "overview": "Zakon FBiH o vodama uređuje upravljanje vodama, vodno dobro, zaštitu voda i zaštitu od štetnog djelovanja voda (poplave, erozija, bujice), vodne akte te kazne. Za šumarstvo su ključne zabrane na poplavnom i erozivnom području i vodna saglasnost za radove uz vodotoke.",
@@ -1490,7 +1569,25 @@
    "Uprava ne smije onemogućiti rad na dogovorenim poslovima koji se ne prekidaju ni dovesti nove radnike umjesto štrajkača; oboje je prekršaj (čl. 8, 14).",
    "Za štrajk upozorenja do dva sata pravila ovog zakona ne važe, osim obaveze sindikata da objavi sporazum o poslovima koji se ne prekidaju (čl. 2, 5)."
   ],
-  "caution": "Zakon upućuje na mirenje iz starog Zakona o radu (Sl. novine FBiH 43/99) (čl. 6). Odredbe o mirenju u važećem Zakonu o radu prestale su važiti; zamijenio ih je Zakon o mirnom rješavanju radnih sporova FBiH (Sl. novine FBiH 49/21), pa postupak i rokove mirenja provjeri tamo."
+  "caution": "Zakon upućuje na mirenje iz starog Zakona o radu (Sl. novine FBiH 43/99) (čl. 6). Odredbe o mirenju u važećem Zakonu o radu prestale su važiti; zamijenio ih je Zakon o mirnom rješavanju radnih sporova FBiH (49/21), koji je također u aplikaciji. Ondje mirenje može trajati do 30 dana, a ovdje je navedeno pet, pa prije najave štrajka provjeri koji rok važi."
+ },
+ "fbih-zakon-o-mirnom-rjesavanju-radnih-sporova": {
+  "overview": "Zakon FBiH uređuje mirenje i arbitražu u individualnim i kolektivnim radnim sporovima, kao put prije suda ili umjesto suda. Primjenjuje se na radnike, poslodavce, sindikate i vijeća zaposlenika.",
+  "points": [
+   "Individualni spor obuhvata prestanak ugovora o radu, izmijenjeni ugovor, neisplaćene plaće i naknade, otpremninu i naknadu štete; kolektivni spor obuhvata kolektivni ugovor, pravilnik o radu i sindikalna prava (čl. 2).",
+   "Mirenje je u pravilu dobrovoljno (čl. 3). Kod individualnog spora radnik i poslodavac mogu se o njemu dogovoriti prije tužbe (čl. 7), a kod kolektivnog spora mirenje se provodi ako strane nisu dogovorile drugi način (čl. 6).",
+   "Postupak mirenja može trajati najviše 30 dana. Ako ne uspije, strane mogu tužiti u rokovima koji teku od okončanja mirenja (čl. 6, 7).",
+   "Prijedlog se podnosi Federalnom ministarstvu rada i socijalne politike, zajednički ili pojedinačno; druga strana ima pet dana da se izjasni (čl. 11). Miritelj se bira s Liste u roku od tri dana, inače ga određuje federalni ministar (čl. 12).",
+   "Potpisan sporazum iz mirenja obavezuje obje strane i ima snagu izvršne isprave; ako se ne postigne 15 dana od rasprave, mirenje je neuspjelo (čl. 17).",
+   "Nakon neuspjelog mirenja spor se može sporazumno povjeriti arbitražnom vijeću od tri člana (čl. 18). Odluka se donosi u roku od 30 dana od otvaranja rasprave, konačna je i izvršna (čl. 20).",
+   "Svaka strana snosi svoje troškove, a troškove miritelja, odnosno arbitra s Liste snosi Federalno ministarstvo (čl. 5).",
+   "Kazna za odbijanje dostave podataka ili dostavu netačnih: 500 do 3.000 KM za pravno lice, 50 do 500 KM za odgovorno lice i za fizičko lice (čl. 31)."
+  ],
+  "forestry": [
+   "Za sporove ŠPD-a sa sjedištem u USK nadležno je mirovno vijeće za područje kantona (čl. 8). Dok kanton ne donese svoj propis, na to vijeće se primjenjuje ovaj zakon (čl. 10, 33).",
+   "Šumarstvo nije među djelatnostima u kojima strane u kolektivnom sporu moraju pokrenuti mirenje u roku od tri dana; navedene su, između ostalih, djelatnosti zaštite od požara (čl. 15)."
+  ],
+  "caution": "Zakon je zamijenio čl. 150–155 Zakona o radu (čl. 32). Dogovor o mirenju ne oslobađa radnika obaveze da prvo podnese zahtjev poslodavcu i pazi na rokove iz Zakona o radu. Taj zakon za mirenje i dalje navodi 60 dana, a ovaj 30, pa računaj s kraćim rokom."
  },
  "bih-zakon-o-zabrani-diskriminacije": {
   "overview": "Okvirni zakon BiH o jednakom postupanju: određuje šta je diskriminacija, uključujući uznemiravanje, mobing i viktimizaciju, te kako se štiti pred Ombudsmenom i sudom. Obavezuje sve javne organe i sva pravna i fizička lica, u javnom i privatnom sektoru (čl. 1, 2, 4, 18).",

@@ -25,6 +25,10 @@ Ove činjenice o preduzeću nisu izvor: tvrdnje o propisima potkrepljuj samo izv
 const ANCHORS: { when: RegExp; ids: string[]; always?: boolean }[] = [
   // always: tema je dovoljna; opći zakon bi inače nadglasali šumarski propisi koji ga samo spominju
   { when: /eksproprij/, ids: ['fbih-zakon-o-eksproprijaciji#51', 'fbih-zakon-o-eksproprijaciji#52'], always: true },
+  // pragovi su samo u prilozima, a članovi zakona i uredbi ih nadglasaju
+  { when: /(procjen\w* uticaja|studij\w* uticaja|okolisn\w* saglasnost).*(krcenj|prenamjen|promjen\w* namjen)|krcenj.*(procjen\w* uticaja|studij\w* uticaja|okolisn\w* saglasnost)/, ids: ['fbih-uredba-procjena-uticaja-prilozi#5', 'fbih-uredba-procjena-uticaja#6'], always: true },
+  { when: /(procjen|studij)\w* uticaja.*(put|cest|vlak)|(put|cest|vlak).*(procjen|studij)\w* uticaja/, ids: ['fbih-uredba-procjena-uticaja-prilozi#12', 'fbih-uredba-procjena-uticaja-prilozi#3'], always: true },
+  { when: /okoli(nsk|sn)\w* dozvol.*(pilan|drv|kotlov|pelet|iveric)|(pilan|drv|kotlov|pelet|iveric).*okoli(nsk|sn)\w* dozvol/, ids: ['fbih-uredba-okolinska-dozvola-prilozi#10', 'fbih-uredba-okolinska-dozvola-prilozi#7', 'fbih-uredba-okolinska-dozvola-prilozi#6'], always: true },
   { when: /sumsk\w* krad|krad\w* (drv|sum|stab)|(sjec|sum|drv)\w*.*krivicn|krivicn\w*.*(sjec|sum|drv)/, ids: ['fbih-krivicni-zakon#316', 'fbih-krivicni-zakon#315'], always: true },
   { when: /\bradni[ck]|radni odnos|radno vrijeme|zaposl|uposl|sindikat|vijece zaposlenika|pravilnik o radu|otkaz|visak radnika/, ids: ['fbih-zakon-o-radu#118', 'fbih-zakon-o-radu#119', 'fbih-zakon-o-radu#109'] },
   { when: /nadzorn\w* odbor|uprav\w* (drustva|preduzeca)|direktor|skupstin|javn\w* preduze|odbor za revizij|interna revizij|sukob interes|statut/, ids: ['fbih-zakon-o-javnim-preduzecima#5', 'fbih-zakon-o-javnim-preduzecima#12'] },

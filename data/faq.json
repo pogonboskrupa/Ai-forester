@@ -673,5 +673,48 @@
     ],
     "answer": "Kontrolor podataka je dužan nosiocu podataka pružiti informacije o preduzetim radnjama **bez nepotrebnog odgađanja, a najkasnije u roku od 30 dana** od zaprimanja zahtjeva [@bih-zakon-o-zastiti-licnih-podataka#14].\n\n- Rok se može **produžiti za 60 dana** zbog složenosti i broja zahtjeva; o produženju se nosilac obavještava u roku od 30 dana, uz razloge [@bih-zakon-o-zastiti-licnih-podataka#14].\n- Ako se po zahtjevu ne postupi, nosilac se obavještava u roku od 30 dana o razlozima i o pravu na prigovor Agenciji ili tužbu sudu [@bih-zakon-o-zastiti-licnih-podataka#14].\n- Informacije i radnje se pružaju bez naknade, osim kad su zahtjevi očito neosnovani ili pretjerani [@bih-zakon-o-zastiti-licnih-podataka#14].",
     "reviewed": false
+  },
+  {
+    "id": "procjena-uticaja-suma",
+    "topic": "Zemljište i gradnja",
+    "q": "Treba li procjena uticaja na okoliš za krčenje šume ili šumski put?",
+    "alt": [
+      "procjena uticaja krčenje šume",
+      "studija uticaja na okoliš šuma",
+      "okolišna saglasnost krčenje",
+      "procjena uticaja šumski put",
+      "krčenje 5 ha"
+    ],
+    "answer": "**Krčenje radi prenamjene zemljišta:** ako je površina **veća od 5 ha**, Federalno ministarstvo okoliša i turizma odlučuje da li je procjena potrebna [@fbih-uredba-procjena-uticaja-prilozi#5]. Nosilac projekta podnosi mu zahtjev za prethodnu procjenu na propisanom obrascu [@fbih-uredba-procjena-uticaja#6].\n\n**Šumski putevi** nisu izričito navedeni; na popisu su magistralne i regionalne ceste dužine 10 km i više [@fbih-uredba-procjena-uticaja-prilozi#12].\n\n**Kamenolomi i površinski kopovi** su na popisu bez donjeg praga [@fbih-uredba-procjena-uticaja-prilozi#6], pa za pozajmište kamena prije otvaranja pitaj Federalno ministarstvo.\n\nNezavisno od ovoga, krčenje je u pravilu **zabranjeno**, a zahtjev Ministarstvu mora sadržavati i okolišnu saglasnost [@usk-zakon-o-sumama#59].",
+    "reviewed": false
+  },
+  {
+    "id": "okolinska-dozvola-pilana",
+    "topic": "Zemljište i gradnja",
+    "q": "Da li pilana mora imati okolinsku dozvolu?",
+    "alt": [
+      "okolinska dozvola pilana",
+      "okolišna dozvola za pilanu",
+      "peletara okolinska dozvola",
+      "kotlovnica na drvni ostatak dozvola",
+      "prerada drveta okolinska dozvola"
+    ],
+    "answer": "**Sama pilana nije na popisu** pogona za koje je okolinska dozvola obavezna. Dozvola je potrebna ako neki dio pogona prelazi prag:\n\n- **kotlovnica** od 10 do 100 MWth: izdaje kanton [@fbih-uredba-okolinska-dozvola-prilozi#7]\n- **hemijska zaštita drveta** od 75 do 150 m³ dnevno: izdaje kanton [@fbih-uredba-okolinska-dozvola-prilozi#10]; preko 150 m³ dnevno: Federacija [@fbih-uredba-okolinska-dozvola-prilozi#6]. Zaštita samo od modrenja je izuzeta.\n- **iverica, OSB i lesonit** od 600 do 1000 m³ dnevno: kanton [@fbih-uredba-okolinska-dozvola-prilozi#10]; preko 1000 m³: Federacija [@fbih-uredba-okolinska-dozvola-prilozi#6]\n\nRačuna se **najveći projektovani kapacitet**, a ne stvarna proizvodnja [@fbih-uredba-okolinska-dozvola#5]. I kad dozvola nije potrebna, organ pri izdavanju drugih dozvola provjerava zahtjeve zaštite okoliša [@fbih-uredba-okolinska-dozvola#4].",
+    "reviewed": false
+  },
+  {
+    "id": "mirenje-radni-spor",
+    "topic": "Radni odnosi",
+    "q": "Kako se radni spor rješava mirenjem, bez suda?",
+    "alt": [
+      "mirenje radni spor",
+      "mirenje u radnom sporu",
+      "mirno rješavanje radnog spora",
+      "arbitraža radni spor",
+      "miritelj",
+      "spor s poslodavcem bez suda"
+    ],
+    "answer": "Radnik i poslodavac mogu se **prije tužbe dogovoriti** o mirnom rješavanju spora [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#7].\n\n1. **Prijedlog** se podnosi Federalnom ministarstvu rada i socijalne politike, zajednički ili pojedinačno; druga strana ima **pet dana** da se izjasni [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#11].\n2. **Miritelj** se bira s Liste u roku od tri dana, inače ga određuje federalni ministar [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#12].\n3. **Sporazum** je obavezujući i ima snagu izvršne isprave [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#17].\n\nMirenje može trajati **najviše 30 dana**; ako ne uspije, može se podnijeti tužba [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#7]. Spor se može sporazumno povjeriti i arbitraži [@fbih-zakon-o-mirnom-rjesavanju-radnih-sporova#18].\n\n**Važno:** radnik prvo mora poslodavcu podnijeti zahtjev za zaštitu prava u roku od **30 dana**, osim kod novčanih potraživanja [@fbih-zakon-o-radu#114].",
+    "reviewed": false
   }
 ]

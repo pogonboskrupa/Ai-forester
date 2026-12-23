@@ -1,0 +1,110 @@
+UREDBA KOJOM SE UTVRĐUJU POGONI I POSTROJENJA KOJA MORAJU IMATI OKOLINSKU DOZVOLU
+(Službene novine Federacije BiH, br. 51/21 i 74/22)
+
+Član 1.
+(Predmet Uredbe)
+(1) Ovom uredbom utvrđuju se pogoni i postrojenja koja moraju imati okolinsku dozvolu izdatu od strane Federalnog ministarstva okoliša i turizma (u daljem tekstu: Federalno ministarstvo) ili nadležnog kantonalnog ministarstva za okoliš (u daljem tekstu: kantonalno ministarstvo).
+(2) Odredbe ove uredbe ne primjenjuju se na istraživačke aktivnosti, razvojne aktivnosti ili testiranje novih proizvoda i procesa za koje se, u smislu člana 82. stav (3) Zakona o zaštiti okoliša ("Službene novine Federacije BiH", broj: 15/21), (u daljem tekstu: Zakon) ne izdaje okolinska dozvola.
+(3) Ovom uredbom uređuju se i druga pitanja koja se odnose na izdavanje okolinske dozvole.
+
+Član 2.
+(Pozivanje na direktivu Evropske unije)
+Ovom uredbom preuzimaju se odredbe Direktive 2010/75/EU EVROPSKOG PARLAMENTA I VIJEĆA od 24. novembra 2010. o industrijskim emisijama (integralno sprečavanje i kontrola zagađenja) (preinačeno) (Tekst značajan za EGP) (SL L 334, 17.12.2010. str. 17) koju je ispravio: Ispravak, SL L 158, 19.6.2012., str. 25 (2010/75 / EU).
+
+Član 3.
+(Definicije)
+Izrazi upotrijebljeni u ovoj uredbi imaju sljedeće značenje:
+a) "biomasa" predstavlja proizvode koji sadrže bilo kakve biljne supstance iz poljoprivrede ili šumarstva koje se mogu iskoristiti kao gorivo u smislu ponovne upotrebe u korisne svrhe njihovog energetskog sadržaja, kao i sljedeće vrste otpada: biljni otpad iz poljoprivrede i šumarstva; biljni otpad iz prehrambene industrije, ako se koristi za dobivanje toplotne energije; vlaknasti biljni otpad iz proizvodnje primarne celuloze i iz proizvodnje papira iz celuloze, ako je suspaljen na mjestu proizvodnje i ako se koristi za proizvodnju toplotne energije; otpad od pluta; drveni otpad (osim drvenog otpada koji može sadržavati halogenirane organske spojeve ili teške metale kao posljedicu obrade sredstvima za zaštitu drveta ili premazima, što posebno obuhvaća drveni otpad koji potječe iz otpada nastaloga gradnjom ili rušenjem);
+b) "dimnjak" predstavlja okomitu konstrukciju na građevinama koja sadrži jednu ili više cijevi kroz koje prolaze otpadni gasovi i ispuštaju se u zrak;
+c) "dizelski motor" je motor s unutrašnjim sagorijevanjem koji radi prema dizelskom ciklusu s kompresijskim paljenjem;
+d) "dioksini i furani" su svi poliklorirani dibenzo-pdioksini i dibenzofurani navedeni u dijelu Priloga IV. ove uredbe koji je sastavni dio ove uredbe;
+e) "domaće čvrsto gorivo" je prirodno čvrsto gorivo nastalo i izvađeno na lokalnom području koje sagorijeva u uređaju za loženje koji je posebno dizajniran za to gorivo;
+f) "emisija" znači direktno ili indirektno ispuštanje supstanci, jedinjenja, organizama ili mikroorganizama koji su posljedica ljudskih aktivnosti i, kao i vibracija, toplote, mirisa, buke ili svjetlosti koje proizvodi jedan ili više (pojedinačnih ili difuznih) izvora u postrojenju i ispušta u zrak, vodu, tlo;
+g) "goriva" su svi čvrsti, tekući ili plinoviti zapaljivi materijali;
+h) "granična vrijednost emisije" znači masa izražena u obliku određenih specifičnih parametara, koncentracija i/ili nivoa emisije koja se ne smije prekoračiti tokom jednog ili više vremenskih perioda;
+i) "hlapljivi organski spojevi" su svi organski spojevi kao i frakcije kreozota, koji pri 293,15 K imaju tlak pare od 0,01 kPA ili više, ili imaju odgovarajuću hlapljivost u određenim uvjetima korištenja;
+j) "ložište s mješanim gorivom" je svako ložište koje može koristiti, istodobno ili kao alternativu, dvije ili više vrsta goriva;
+k) "mali izolirani sistem" je sistem sa potrošnjom manjom od 3 000 GWh, pri čemu se manje od 5 % godišnje potrošnje dobiva kroz međusobno povezivanje s drugim sistemima;
+l) "miješani komunalni otpad" je otpad iz domaćinstava kao i komercijalni, industrijski i institucionalni otpad koji je zbog svoje prirode i sastava sličan otpadu iz domaćinstava;
+m) "nazivni kapacitet" je zbroj kapaciteta spaljivanja peći od kojih se sastoji postrojenje za spaljivanje otpada ili postrojenje za suspaljivanje otpada kako je to naveo proizvođač, a potvrdio operater, vodeći računa o kaloričnoj vrijednosti otpada izraženoj u količini spaljenog otpada po satu;
+n) "nivoi emisije povezane s najboljim raspoloživim tehnikama" predstavljaju nivoe emisija koje su postignute u normalnim uslovima rada pri korištenju najbolje raspoložive tehnike ili kombinacije najboljih raspoloživih tehnika, kako je opisano u zaključcima o NRT-u, izraženo kao prosjek tokom zadanog vremenskog razdoblja, pod posebnim referentnim uslovima;
+o) "ograničavajuće gorivo" je gorivo koje, među svim gorivima koja se koriste u uređaju za loženje koji koristi više vrsta goriva i koji koristi destilacijske i preradbene ostatke od rafiniranja sirove nafte za vlastite potrebe, (same ili s drugim gorivima), koje ima najvišu graničnu vrijednost emisija, (u skladu sa odredbama relevantnih zakonskih propisa) ili, u slučaju kad nekoliko goriva ima istu graničnu vrijednost emisije, to je gorivo koje ima najveću ulaznu toplotnu snagu među tim gorivima;
+p) "opća obavezujuća pravila" su pravila koja sadrže granične vrijednosti emisije ili druge mjere i tehnike na nivou djelatnosti, i koja su donesena kako bi se pomoću njih direktno utvrdili uslovi (mjere i tehnike) dozvole;
+r) "operater" je pravno ili fizičko lice koje u skladu sa posebnim propisom obavlja ili nadzire privrednu aktivnost na osnovu dozvole, drugog odobrenja, upisa u registar ili u drugu javnu evidenciju, uključujući upravljanje radom ili nadzor postrojenja ili na koje je preneseno ovlaštenje donošenja ekonomskih odluka o tehničkom funkcionisanju postrojenja.
+s) "organski spojevi" su svi spojevi koji sadrže barem ugljik i jedan ili više od sljedećih elemenata: vodik, halogene, kisik, sumpor, fosfor, silicij ili dušik, osim ugljikovih oksida i anorganskih karbonata i bikarbonata;
+t) "organsko otapalo" je svaki hlapljivi organski spoj koji se koristi: sam ili u kombinaciji sa drugim supstancama, i bez podvrgavanja kemijskoj promjeni, za otapanje sirovina, proizvoda ili otpadnih materijala; kao agens za čišćenje za otapanje onečišćenja; kao otapalo; za raspršivanje; za podešavanje viskoznosti; za podešavanje površinske napetosti; kao plastifikator; kao konzervator;
+u) "perad" su udomaćene ptice kao što su: živina, purani, patke, guske, prepelice, golubovi, fazani i jarebice uzgajani ili držani u zatočeništvu za uzgoj, proizvodnju mesa ili jaja za konzumaciju ili za obnavljanje zaliha divljači;
+v) "plinska turbina" je svaki rotirajući stroj koji pretvara toplotne energiju u mehanički rad i koji se sastoji uglavnom od kompresora, toplotnih uređaja u kojem gorivo oksidira kako bi grijalo radnu tekućinu, i turbine;
+z) "plinski motor" znači motor s unutarnjim sagorijevanjem koji radi prema Otto ciklusu i za paljenje goriva koristi iskru (svjećicu) ili, u slučaju motora s više vrsta goriva, s paljenjem na kompresiju;
+aa) "premaz" je svaki pripravak, uključujući sva organska otapala ili pripravke koji sadrže organska otapala potrebna za njegovu pravilnu primjenu, koji se koristi za dobivanje filma koji ima dekorativni, zaštitni ili drugi funkcionalni učinak na površinu;
+bb) "postrojenja za spaljivanje otpada" su sve nepokretne ili pokretne tehničke jedinice i oprema namijenjena termičkoj obradi otpada, s ponovnom upotrebom u korisne svrhe toplote ili bez nje, proizvedene sagorijevanjem, putem oksidacijskog spaljivanja otpada kao i ostalim postupcima toplotne obrade kao što su piroliza, uplinjavanje ili plazma postupak (ako se supstance nastale obradom kasnije spaljuju);
+cc) "referentni dokument o najbolje raspoloživim tehnikama (u daljem tekstu: NRT)" je dokument koji je nastao kao rezultat razmjene podataka o NRT koji posebno opisuje primijenjene tehnike, sadašnje nivoe emisija i potrošnje, tehnike koje su razmatrane kod određivanja najboljih raspoloživih tehnika, kao i zaključke o NRT-u i bilo koje tehnike u nastajanju, vodeći posebno računa o kriterijima koji su navedeni u tački 9. Priloga III. ove uredbe;
+dd) "radni sati" je vrijeme, izraženo u satima, tokom kojeg uređaj (za loženje) u cijelosti ili djelomično radi i ispušta emisije/zagađujuće supstance u zrak, osim razdoblja uključivanja i isključivanja;
+ee) "stopa odsumporavanja" je omjer, tokom zadanog vremenskog razdoblja, količine sumpora koju uređaj za loženje ne emitira u zrak u odnosu na količinu sumpora koja je sadržana u čvrstom gorivu koje se unosi u uređaj za loženje i koje je korišteno u postrojenju u istom vremenskom razdoblju;
+ff) "uređaj za loženje" je svaka tehnička naprava u kojoj goriva oksidiraju kako bi se iskoristila na taj način dobijena toplota;
+gg) "zaključci o NRT-u" je dokument koji sadrži dijelove referentnog dokumenta o NRT-u kojim se propisuju zaključci o najboljim raspoloživim tehnikama, njihov opis, podaci za procjenu njihove primjenjivosti, nivoa emisije povezane s najboljim raspoloživim tehnikama, povezano praćenje, povezani nivoi potrošnje i prema potrebi odgovarajuće mjere za oporavak lokacije;
+hh) "zagađenje" znači direktno ili indirektno, ljudskom djelatnošću izazvano ispuštanje zagađenja, vibracija, toplote ili buke u zrak, vodu ili zemlju, koje može biti štetno za zdravlje ljudi ili kvalitetu okoliša, dovodi do štete po materijalnu imovinu, remeti komponente okoliša ili utiče na druge adekvatne oblike korištenja okoliša;
+ii) "znatna/značajna promjena" znači promjena vezana za način funkcionisanja, proširenje postrojenja ili uređaja za loženje, postrojenja za spaljivanje otpada ili suspaljivanje otpada, koje može imati značajne negativne uticaje na zdravlje ljudi ili na okoliš.
+
+Član 4.
+(Nadležnost)
+(1) Federalno ministarstvo izdaje okolinsku dozvolu za pogone i postrojenja utvrđene u Prilogu I. koji čini sastavni dio ove uredbe.
+(2) Kantonalna ministarstva izdaju okolinsku dozvolu za pogone i postrojenja utvrđena u Prilogu II. koji čini sastavni dio ove uredbe.
+(3) Za pogone i postrojenja iz stava (1) i stava (2) ovog člana za koje nije potrebna okolinska dozvola, nadležni organ će pri izdavanju drugih potrebnih dozvola (vodni akti, urbanistička saglasnost, građevinska dozvola i dr.) utvrditi da li su ispunjeni zahtjevi zaštite okoliša, koji predstavljaju opšte obaveze operatera i koji se trebaju ispuniti tokom izgradnje, rada, održavanja i prestanka rada pogona i postrojenja, a u skladu sa članom 84. Zakona.
+(4) Ukoliko se jedan zahtjev za izdavanje okolinske dozvole dostavlja za više pogona i postrojenja na istoj lokaciji kada njima upravlja isti operater ili ukoliko zahtjev za izdavanje okolinske dozvole podnosi više operatera za pogone i postrojenja koja čine tehnološku cjelinu, za postupanje po takvim zahtjevima nadležno je Federalno ministarstvo u skladu sa članom 85. Zakona.
+
+Član 5.
+(Pogoni i postrojenja)
+(1) Okolinska dozvola se izdaje za pogone i postrojenja u kojima se obavljaju djelatnosti koje mogu uzrokovati emisije kojima se zagađuje zrak, voda i tlo, emituje buka i u kojima nastaje ili se upravlja otpadom, a koji su utvrđeni u Prilogu I. i Prilogu II. ove uredbe.
+(2) Ukoliko su za pogone i postrojenja u Prilogu I. i Prilogu II. ove uredbe navedeni kapaciteti, isti se odnose na maksimalni projektovani, odnosno proizvodni kapacitet.
+
+Član 6.
+(Postupak izdavanja okolinske dozvole)
+(1) Postupak za izdavanje okolinske dozvole, za pogone i postrojenja utvrđena u Prilogu I. i Prilogu II. ove uredbe, pokreće se pisanim zahtjevom za izdavanje okolinske dozvole, a kako je utvrđeno u članu 86. Zakona.
+(2) Sadržaj zahtjeva za izdavanje okolinske dozvole u skladu sa odredbama člana 86. stava (2) tačke a) i b) i stava (3) tačke od a) do h) Zakona, izrađuje se na obrascu za izradu zahtjeva za izdavanje okolinske dozvole iz Priloga III. ove uredbe koji čini sastavni dio ove uredbe.
+(3) Obrazac iz stava (2) ovog člana se koristi i za pripremu zahtjeva za obnovu okolinske dozvole.
+(4) Organ nadležan za izdavanje okolinske dozvole u rješenju o izdavanju okolinske dozvole propisuje granične vrijednosti za zagađujuće supstance u skladu sa članom 89. stav (2) tačka a) Zakona i obavezno granične vrijednosti za zagađujuće supstance sadržane u Prilogu IV. ove uredbe kao relevantne, ukoliko pogon i postrojenje takve supstance emituje.
+(5) Uz zahtjev se dostavlja ovjerena kopija pravomoćnog rješenja o odobrenju za građenje.
+(6) Uz zahtjev za izdavanje okolinske dozvole prilaže se i potpisana i ovjerena Izjava o tačnosti, istinitosti i potpunosti podataka koji su sadržani u zahtjevu, a koju zakonski zastupnik privrednog subjekta koji podnosi zahtjev, pod moralnom, materijalnom i krivičnom odgovornošću daje pred nadležnim organom (općina ili notar). Obrazac Izjave nalazi se u Prilogu V. koji je sastavni dio ove uredbe.
+(7) U postupku rješavanja zahtjeva za izdavanje okolinske dozvole, postupa se prema odredbama čl. 82. do 101. Zakona, odredbama ove uredbe kao i odredbama ostalih relevantnih propisa koji se odnose na izdavanje okolinske dozvole.
+(8) Obrasce iz stava (2) i (3) ovog člana izrađuje ovlašteni nosilac izrade studije, a u skladu sa propisom koji je naveden u članu 73. stav (2) Zakona.
+
+Član 7.
+(Promjena u radu)
+(1) Ukoliko operater pogona i postrojenja tokom trajanja važenja izdate okolinske dozvole planira promjenu prirode ili funkcionisanja postrojenja ili proširenje postrojenja koje može uticati na okoliš, dužan je da o tome u pisanoj formi obavijesti nadležni organ za izdavanje okolinske dozvole u skladu sa članom 95. Zakona.
+(2) Uz pisano obavještenje iz stava (1) ovog člana operater je u obavezi da dostavi podatke na obrascu iz priloga VI. ove uredbe, idejni projekat i drugu relevantnu dokumentaciju vezanu za promjene u radu.
+(3) Obrazac iz stava (2) ovog člana operater može popuniti samostalno ili u njegovo ime to može učiniti ovlašteni nosilac iz člana 6. stav (7) ove uredbe.
+(4) Ukoliko se promjena iz stava (1) ovog člana, na osnovu podataka iz stava (2) ovog člana identifikuje kao značajna, nadležni organ će o tome obavijestiti operatera i pozvati ga da podnese novi zahtjev za izdavanje okolinske dozvole koji će sadržavati objedinjene podatke o postojećem i planiranom dijelu pogona i postrojenja.
+
+Član 8.
+(Unos podataka u registar izdatih okolinskih dozvola)
+Federalno ministarstvo okoliša je dužno unositi podatke o izdatim okolinskim dozvolama u registar izdatih okolinskih dozvola iz Priloga I. i Priloga II.ove uredbe, u skladu sa propisom koji je naveden u članu 101. stav (3) Zakona.
+
+Član 9.
+(Registar o zagađivačima i zagađenjima)
+(1) Operateri su dužni unijeti podatke u registar o zagađivačima i zagađenjima za djelatnosti navedene u Prilogu I i Prilogu II. ove uredbe.
+(2) Registar iz stava (1) ovog člana vodi Federalno ministarstvo prema posebnom propisu kojim se utvrđuje vrsta podataka, način i rokovi za njihovo dostavljanje i izvještavanje, u skladu sa članom 34. stav (4) Zakona.
+
+Član 10.
+(Registar o skladištenju opasnih supstanci)
+(1) Operateri su dužni unijeti podatke u Registar pogona i postrojenja i skladišta/objekata u kojima se skladište opasne supstance, samo ukoliko pogon i postrojenje skladišti opasne supstance koje su po vrsti i količini navedene u propisu iz člana 102. stav (1) Zakona.
+(2) Registar iz stava (1) ovog člana vodi Federalno ministarstvo u skladu sa posebnim propisom koji je naveden u članu 34. stav (4) Zakona.
+
+Član 11.
+(Okončanje postupaka započetih prije stupanja na snagu Zakona)
+Postupci koji predstavljaju predmet ove uredbe, a koji su započeti u Federalnom ministarstvu i kantonalnim ministarstvima ili nisu pravomoćno okončani prije stupanja na snagu Zakona, biće okončani u skladu sa Pravilnikom o pogonima i postrojenjima za koje je obavezna procjena uticaja na okoliš i pogonima i postrojenjima koji mogu biti izgrađeni i pušteni u rad samo ako imaju okolinsku dozvolu ("Službene novine Federacije BiH", broj: 19/04 i 1/21), u skladu sa odredbom člana 146. stav (6) Zakona.
+
+Član 12.
+(Postupanje po izdatim okolinskim dozvolama prije stupanja na snagu Zakona)
+(1) Okolinske dozvole izdate do dana stupanja na snagu ove uredbe za izgrađene pogone i postrojenja ili pogone i postrojenja u radu, vrijede do dana isteka važenja istih.
+(2) Nakon isteka roka važenja dozvola iz stave (1) ovog člana, zahtjev za obnovu okolinske dozvole podnosi se samo za pogone i postrojenja koji obavljaju djelatnosti koje su navedene u Prilogu I. ili Prilogu II. ove uredbe.
+(3) U slučaju da realizacija projekta nije počela, a izdata je okolinska dozvola prije stupanja na snagu ove uredbe, te do dana podnošenja zahtjeva za obnovu okolinske dozvole nije pribavljena građevinska dozvola, postupak se provodi u skladu sa odredbama podzakonskog propisa iz člana 68. stav (1) Zakona.
+(4) Ukoliko je za projekat iz stava (3) ovog člana pribavljena građevinska dozvola, postupak obnove okolinske dozvole se provodi samo ako se radi o pogonima i postrojenjima čija djelatnost je navedena u Prilogu I. ili Prilogu II. ove uredbe.
+
+Član 13.
+(Rodna ravnopravnost)
+Gramatički izrazi upotrijebljeni u ovoj uredbi za označavanje muškog ili ženskog roda podrazumijevaju oba spola, osim kada je svrha ove uredbe drugačija.
+
+Član 14.
+(Stupanje na snagu)
+Ova uredba stupa na snagu osmog dana od dana objavljivanja u "Službenim novinama Federacije BiH".

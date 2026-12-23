@@ -20,7 +20,7 @@ export function refNumbers(text: string): string[] {
 
 /** Id člana na koji se referenca odnosi: prvo u samom propisu, zatim u propisu koji on mijenja. */
 export const resolveRef = (law: { id: string; amends?: string }, num: string, exists: (id: string) => boolean): string | null =>
-  [law.id, law.amends].filter((x): x is string => !!x).map((l) => `${l}#${num}`).find(exists) ?? null;
+  [law.id, law.amends].filter((x): x is string => !!x).map((l) => `${l}#${num.replace(/^dio /, '')}`).find(exists) ?? null;
 
 export type Piece = string | { label: string; id: string };
 

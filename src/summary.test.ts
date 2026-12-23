@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { findSummaryLaw, linkRefs, refNumbers, summaryMarkdown } from './summary';
+import { findSummaryLaw, linkRefs, refNumbers, resolveRef, summaryMarkdown } from './summary';
 import type { LawInfo, LawSummary } from './types';
 
 const S: LawSummary = { overview: 'Uređuje rad (čl. 1).', points: ['Probni rad najviše šest mjeseci (čl. 21).', 'Otkaz (čl. 96, 97 i 105).'], forestry: ['Sezonski rad (čl. 22–23).'], wood: [], caution: 'Neslužbeni tekst.' };
@@ -64,5 +64,10 @@ describe('naglašavanje', () => {
   });
   it('ne naglašava obične riječi i brojeve članova', () => {
     expect(emphasize('Zakon u članu 12 uređuje obavezu.').every((x) => !x.kind)).toBe(true);
+  });
+  it('"dio N" vodi na dio akta bez numerisanih članova', () => {
+    const exists = (id: string) => id === 'prilozi#5';
+    expect(resolveRef({ id: 'prilozi' }, 'dio 5', exists)).toBe('prilozi#5');
+    expect(linkRefs('prag od 5 ha (dio 5)', { id: 'prilozi' }, exists)).toContainEqual({ label: '5', id: 'prilozi#5' });
   });
 });

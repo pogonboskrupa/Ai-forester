@@ -418,6 +418,46 @@
   "topic": "Okoliš"
  },
  {
+  "id": "fbih-uredba-procjena-uticaja",
+  "file": "fbih-uredba-procjena-uticaja.txt",
+  "title": "Uredba o projektima za koje je obavezna procjena uticaja na okoliš (FBiH)",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 51/21, 33/22, 104/22 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://fmoit.gov.ba/dokument/uredba-o-projektima-za-koje-je-obavezna-procjena-uticaja-na-okolis-i-projektima-za-koje-se-odlucuje-o-potrebi-procjene-uticaja-na-okolis/",
+  "topic": "Okoliš"
+ },
+ {
+  "id": "fbih-uredba-procjena-uticaja-prilozi",
+  "file": "fbih-uredba-procjena-uticaja-prilozi.txt",
+  "title": "Prilozi Uredbe o procjeni uticaja na okoliš: popis projekata i pragovi (FBiH)",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 51/21, 33/22, 104/22 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://fmoit.gov.ba/dokument/uredba-o-projektima-za-koje-je-obavezna-procjena-uticaja-na-okolis-i-projektima-za-koje-se-odlucuje-o-potrebi-procjene-uticaja-na-okolis/",
+  "topic": "Okoliš"
+ },
+ {
+  "id": "fbih-uredba-okolinska-dozvola",
+  "file": "fbih-uredba-okolinska-dozvola.txt",
+  "title": "Uredba o pogonima i postrojenjima koja moraju imati okolinsku dozvolu (FBiH)",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 51/21, 74/22 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://fmoit.gov.ba/dokument/uredba-kojom-se-utvrdjuju-pogoni-i-postrojenja-koja-moraju-imati-okolisnu-dozvolu/",
+  "topic": "Okoliš"
+ },
+ {
+  "id": "fbih-uredba-okolinska-dozvola-prilozi",
+  "file": "fbih-uredba-okolinska-dozvola-prilozi.txt",
+  "title": "Prilozi Uredbe o okolinskoj dozvoli: popis pogona i pragovi (FBiH)",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 74/22",
+  "inForce": true,
+  "sourceUrl": "https://fmoit.gov.ba/dokument/uredba-kojom-se-utvrdjuju-pogoni-i-postrojenja-koja-moraju-imati-okolisnu-dozvolu/",
+  "topic": "Okoliš"
+ },
+ {
   "id": "fbih-zakon-o-vodama",
   "file": "fbih-zakon-o-vodama.txt",
   "title": "Zakon o vodama (FBiH)",
@@ -698,6 +738,16 @@
   "gazette": "Sl. novine FBiH 14/00 (neslužbeni prečišćeni tekst)",
   "inForce": true,
   "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-strajku-Federacije-BiH.html",
+  "topic": "Radni odnosi"
+ },
+ {
+  "id": "fbih-zakon-o-mirnom-rjesavanju-radnih-sporova",
+  "file": "fbih-zakon-o-mirnom-rjesavanju-radnih-sporova.txt",
+  "title": "Zakon o mirnom rješavanju radnih sporova FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 49/21",
+  "inForce": true,
+  "sourceUrl": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20mirnom%20rjesavanju%20radnih%20sporova%20bos.pdf",
   "topic": "Radni odnosi"
  },
  {
