@@ -19,7 +19,7 @@ function Chip({ a, n, extra }: { a: Article; n: number; extra: Article[] }) {
         <span class="ellipsis">{a.lawTitle.replace(/\s*\((USK|FBiH|BiH)\)$/, '')}</span>
         <span class="plate">{a.number}</span>
         {amenders.length > 0 && <span class="pill warn xs">zastarjelo</span>}
-        {!amenders.length && notice && <span class="pill xs" title={notice}>provjeri izmjene</span>}
+        {!amenders.length && notice && <span class="pill xs" title={notice}>vidi napomenu</span>}
       </button>
       {extra.map((m) => (
         <button key={m.id} class={`source-chip current ${openSourceId.value === m.id ? 'on' : ''}`} onClick={() => (openSourceId.value = m.id)} title={`${m.lawTitle} (${m.gazette}) – važeći tekst`}>

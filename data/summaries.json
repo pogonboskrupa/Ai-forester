@@ -567,33 +567,30 @@
   "caution": "Pravilnik iz 2012. (br. 74/12) poziva se na zakon br. 4/06 i 8/10; fajl ima obrnut raspored čl. 1 i 2."
  },
  "fbih-zakon-o-zastiti-okolisa": {
-  "overview": "Okvirni zakon FBiH o zaštiti okoliša: načela, procjena utjecaja na okoliš, okolišno dopuštenje za pogone i postrojenja, obaveze operatora, nadzor i kazne. Svako postrojenje mora raditi tako da ne ugrožava zdravlje ljudi i okoliš, a nadležno ministarstvo i inspektori zaštite okoliša kontrolišu poštivanje uvjeta.",
+  "overview": "Zakon FBiH o zaštiti okoliša uređuje načela i planiranje zaštite okoliša, stratešku procjenu, procjenu uticaja na okoliš, okolinsku dozvolu, odgovornost za štetu, nadzor i kazne. Obavezuje sva pravna i fizička lica čije aktivnosti koriste ili opterećuju okoliš, a najviše investitore i operatere pogona i postrojenja.",
   "points": [
-   "Pogoni i postrojenja koja mogu ugroziti okoliš podliježu posebnom režimu nadzora: provjera uvjeta iz okolišnog dopuštenja, vođenje upisnika o zagađenosti, redovni inspekcijski nadzor i naloženje sanacijskih mjera (čl. 66).",
-   "Pogoni i postrojenja moraju raditi tako da ne ugrožavaju zdravlje ljudi i ne stvaraju pretjeranu smetnju okolini emisijama, bukom, mirisima, vibracijama, toplinom ili prometom; otpad se izbjegava, svodi na minimum ili reciklira, a resursi se učinkovito koriste (čl. 67).",
-   "Pogoni i postrojenja koje odredi provedbeni propis mogu se izgraditi i pustiti u rad samo s okolišnim dopuštenjem; dopuštenje je potrebno i kod značajne promjene rada, a izdaje ga nadležno ministarstvo na pet godina (čl. 68).",
-   "Nadležno ministarstvo izdaje dopuštenje najduže u roku od 120 dana od zahtjeva, a ako je potrebna procjena utjecaja, u roku od 60 dana od dostave Studije o utjecaju na okoliš; dopuštenje sadrži granične vrijednosti emisija, mjere za upravljanje otpadom i samomonitoring (čl. 71).",
-   "Znatna izmjena pogona (pa time i nova procjena utjecaja) je svaka modifikacija ili rast veći od 25% u proizvodnji, uporabi energije, korištenju vode ili prostora, emisijama ili proizvodnji otpada (čl. 56). Bez okolišnog dopuštenja uz zahtjev ne izdaje se urbanistička suglasnost za projekte kojima je procjena potrebna (čl. 54).",
-   "Operator je dužan provoditi samomonitoring emisija, osigurati provjeru usklađenosti stručnih institucija svake tri godine (ako nije drugačije određeno), odmah sanirati nedostatke i u slučaju nesreće s prekoračenjem emisija odmah sanirati, a po potrebi smanjiti ili privremeno obustaviti rad (čl. 89).",
-   "Operator redovito obavještava ministarstvo o rezultatima monitoringa emisija i bez odlaganja prijavljuje svaku izvanrednu situaciju koja značajno utječe na okoliš (čl. 73).",
-   "Inspektor zaštite okoliša ima pristup svim prostorijama i postrojenjima, može uzimati uzorke i vršiti mjerenja, a rješenjem nalaže rok za otklanjanje nepravilnosti, mjere do zatvaranja pogona i sanaciju; kod ponovljenog kršenja traži poništenje okolišnog dopuštenja (čl. 90, 92).",
-   "Novčana kazna za pravnu osobu 1.000 do 10.000 KM (odgovorna osoba 500 do 2.000 KM), između ostalog za rad bez okolišnog dopuštenja ili suprotno njemu i za kršenje zahtjeva iz čl. 67 (čl. 116)."
+   "Zagađivač plaća troškove nadzora i prevencije zagađenja i nadoknadu štete učinjene okolišu (čl. 11).",
+   "Za projekte koji zbog prirode, veličine ili lokacije mogu imati znatan uticaj na okoliš potrebni su procjena uticaja i rješenje o odobravanju studije (čl. 66). Propis s popisom takvih projekata donosi Vlada FBiH; procjena je potrebna i kad proizvodnja, potrošnja energije ili vode, korištenje prostora, emisije ili otpad porastu više od 25% od prvobitno utvrđenih vrijednosti (čl. 68).",
+   "Postupak procjene uticaja vodi Federalno ministarstvo okoliša i turizma (čl. 23, 65). Rješenje o odobravanju studije prestaje važiti ako se odobrenje za građenje ne pribavi u roku od 3 godine od prijema rješenja (čl. 79).",
+   "Pogoni i postrojenja određeni propisom Vlade FBiH smiju se graditi i pustiti u rad samo s okolinskom dozvolom; iznad propisanih pragova izdaje je Federalno, a ispod njih kantonalno ministarstvo (čl. 83).",
+   "Rješenje o okolinskoj dozvoli donosi se u roku od 90 dana od prijema urednog zahtjeva (čl. 89). Dozvola se obnavlja svakih pet godina, a zahtjev za obnovu podnosi se 90 dana prije isteka (čl. 93).",
+   "Operater s dozvolom prati emisije, dostavlja izvještaje o mjerenjima i godišnji izvještaj o otpadu te bez odlaganja otklanja nedostatke utvrđene nadzorom (čl. 91). Dozvola prestaje važiti, između ostalog, ako ne ispunjava njene uslove, ne dostavlja izvještaje o mjerenjima na vrijeme ili ne postupi po nalogu inspektora (čl. 97).",
+   "Javnost ima pravo na informacije o okolišu; organi i pravna lica s javnim ovlaštenjima daju ih najkasnije za 15 dana, uz moguće produženje do jednog mjeseca (čl. 38).",
+   "Kazne za pravna lica: 20.000 do 200.000 KM za kršenje obaveza operatera, npr. obaveza nakon pribavljene dozvole (čl. 141); 5.000 do 15.000 KM za rad bez okolinske dozvole ili izazvanu opasnost, odnosno zagađivanje, bez hitnih mjera (čl. 142); 3.000 do 15.000 KM za onemogućavanje inspekcijskog pregleda (čl. 143)."
   ],
   "forestry": [
-   "Zakon propisuje opće zaštitne zahtjeve za sastavnice okoliša: očuvanje tla (produktivnost, ustroj, ravnoteža vode i zraka), zaštitu riječnih korita i obalnih područja te očuvanje biosfere i staništa; korištenje biosfere ne smije narušavati prirodne procese i biodiverzitet (čl. 13, 14, 16).",
-   "Nakon završetka djelatnosti koje uključuju korištenje tla korisnik osigurava obnovu područja prema utvrđenom planu (čl. 13).",
-   "Procjena utjecaja na okoliš obuhvaća utjecaj na biljni i životinjski svijet, tlo, vodu, zrak i krajolik (čl. 53); konkretne vrste projekata (npr. šumske ceste, objekti) određuje provedbeni propis, a ne sam zakon (čl. 56).",
-   "Opasne supstance (zapaljive, toksične i sl.), uključujući skladištenje i transport, zahtijevaju zaštitne i sigurnosne mjere kojima se rizik za okoliš svodi na najniži stepen (čl. 18)."
+   "Strateška procjena obavezna je za strategije, planove i programe u šumarstvu i lovstvu kojima se uspostavlja okvir za odobravanje budućih razvojnih projekata (čl. 48). Mišljenje o njenom obimu i sadržaju mora prije početka postupka pribaviti organ koji priprema dokument (čl. 51).",
+   "Prije i tokom projekata kao što su izgradnja ili eksploatacija ruda mora se osigurati razdvajanje, deponovanje i zaštita površinskog sloja tla te zaštita i korištenje šumskog zemljišta; po završetku djelatnosti korisnik obnavlja područje prema projektu rekultivacije (čl. 13).",
+   "Biosfera se ne smije koristiti tako da se narušavaju prirodni procesi i uslovi bioraznolikosti; za zaštitu se primjenjuje i poseban propis o zaštiti prirode (čl. 16).",
+   "Svako pravno lice, pa i ŠPD, dužno je u svojoj djelatnosti održivo koristiti prirodne resurse, preduzimati mjere prevencije ili otklanjanja štete i voditi evidenciju o potrošnji sirovina i energije te o otpadu (čl. 115).",
+   "Ako se šteta nanesena okolišu ne može sanirati, odgovorno lice nadoknađuje vrijednost uništenog dobra, približno njegovoj ekonomskoj i ekološkoj vrijednosti (čl. 121)."
   ],
   "wood": [
-   "Pilana/prerada drveta kao postrojenje podliježe okolišnom dopuštenju samo ako je tako određeno provedbenim propisom (čl. 68); zakon sam ne navodi prerađivačku industriju, pa to treba provjeriti u provedbenom propisu.",
-   "Dopuštenje određuje granične vrijednosti emisija, uvjete za zaštitu zraka, tla i voda, mjere za upravljanje otpadom pogona i sistem samomonitoringa; u slučaju strožih standarda kvalitete okoliša mogu se uvesti dodatne mjere, npr. ograničenje radnih sati (čl. 71).",
-   "Imatelj otpada (npr. piljevina, kora, ostaci drveta) dužan je poduzeti mjere sprječavanja nastanka otpada, recikliranja, ponovne uporabe, iskorištavanja energije i sigurnog odlaganja (čl. 19; vidi i čl. 67).",
-   "Buka i vibracije: primjenjuju se tehničke i organizacijske mjere za smanjenje emisija na izvoru, sprječavanje povećanja opterećenja i naknadna zaštita (čl. 20); operator ne smije stvarati pretjeranu smetnju bukom, mirisom ili prometom (čl. 67).",
-   "Nakon prestanka rada postrojenja operator poduzima mjere za izbjegavanje rizika od zagađenja i povrat lokacije u zadovoljavajuće stanje, osobito u pogledu zemljišta i vode (čl. 67).",
-   "Postrojenja s dopuštenjem izdatim prije zakona trebala su pribaviti okolišno dopuštenje najkasnije do 2008. godine (čl. 72)."
+   "Pilana ili drugi pogon za preradu drveta treba okolinsku dozvolu samo ako je obuhvaćen propisom Vlade FBiH; zakon ne navodi vrste ni pragove za drvnu industriju (čl. 83). I kad dozvola nije potrebna, nadležni organ pri izdavanju drugih dozvola uzima u obzir opšte obaveze o sprječavanju zagađenja, otpadu i efikasnoj upotrebi resursa (čl. 84).",
+   "Planiranu promjenu ili proširenje postrojenja s okolinskom dozvolom koje može uticati na okoliš operater pisano prijavljuje organu nadležnom za dozvolu; ako je promjena znatna, podnosi novi zahtjev (čl. 95).",
+   "Postrojenja za proizvodnju papira izričito su navedena među onima koja predstavljaju opasnost po okoliš (čl. 116); operater djelatnosti opasne po okoliš mora osiguranjem ili izdvojenim novcem osigurati sredstva za naknadu štete (čl. 119)."
   ],
-  "caution": "U ovom fajlu članovi su označeni kao „Članak N.” (ne „Član N”). Koja se postrojenja (npr. pilane) i projekti (npr. šumske ceste) uopće podvrgavaju procjeni utjecaja ili dopuštenju određuje provedbeni propis (čl. 56, 68), koji nije u tekstu. Tekst je iz 2003. godine; rokovi iz prelaznih odredbi (npr. čl. 72) su istekli."
+  "caution": "Ovaj zakon je zamijenio raniji Zakon o zaštiti okoliša, objavljen u Službenim novinama FBiH br. 33/03 i 38/09 (čl. 148). Popis projekata i pogona s pragovima nije u zakonu nego u propisima Vlade FBiH (čl. 68, 83), pa za konkretan objekat, npr. šumski put ili pilanu, treba provjeriti te propise."
  },
  "fbih-zakon-o-vodama": {
   "overview": "Zakon FBiH o vodama uređuje upravljanje vodama, vodno dobro, zaštitu voda i zaštitu od štetnog djelovanja voda (poplave, erozija, bujice), vodne akte te kazne. Za šumarstvo su ključne zabrane na poplavnom i erozivnom području i vodna saglasnost za radove uz vodotoke.",
@@ -963,80 +960,42 @@
   "caution": "Fajl ne navodi izričito da su javna preduzeća obuhvaćena; zaključak da ŠPD potpada pod pojam javnog organa temelji se na čl. 3 tač. 2 (pravno lice u vlasništvu ili pod kontrolom kantona) i treba ga potvrditi. Tekst upućuje na Zakon o upravnom postupku iz 1998/1999 (čl. 25), čija važeća verzija nije u fajlu."
  },
  "usk-zakon-o-sumama": {
-  "overview": "Osnovni zakon o šumama Unsko-sanskog kantona (Sl. glasnik USK 22/12) uređuje planiranje i gospodarenje državnim i privatnim šumama, doznaku, sječu, promet drveta, zaštitu šuma, naknade, čuvarsku službu i inspekcijski nadzor. Odnosi se na korisnika državnih šuma (ŠPD „Unsko-sanske šume“), vlasnike privatnih šuma, kantonalno ministarstvo, Upravu za šumarstvo i sva lica koja sijeku ili stavljaju drvo u promet.",
+  "overview": "Osnovni zakon o šumama Unsko-sanskog kantona (Sl. glasnik USK 22/12, sa izmjenama zaključno sa 8/26) uređuje planiranje i gospodarenje državnim i privatnim šumama, doznaku, sječu, promet drveta, zaštitu šuma, naknade, čuvarsku službu i inspekcijski nadzor. Odnosi se na korisnika državnih šuma (ŠPD „Unsko-sanske šume“), vlasnike privatnih šuma, kantonalno ministarstvo, Upravu za šumarstvo i sva lica koja sijeku ili stavljaju drvo u promet.",
   "points": [
-   "Šumama se gospodari po šumskoprivrednoj osnovi (izrađuje se za 10 godina), godišnjem planu realizacije i projektu za izvođenje; odredbe osnove su obavezne, a ukupan obim sječa za uređajni period ne smije se prekoračiti (čl. 9). Bez osnove se najduže četiri godine može gospodariti po godišnjem planu gospodarenja (čl. 9).",
+   "Šumama se gospodari po šumskogospodarskoj osnovi (izrađuje se za 10 godina), godišnjem planu realizacije i projektu za izvođenje; odredbe osnove su obavezne, a ukupan obim sječa za uređajni period ne smije se prekoračiti (čl. 9). Ako nova osnova nije mogla biti izrađena na vrijeme, najduže dvije godine može gospodariti po godišnjem planu gospodarenja (čl. 9).",
    "Korisnik šuma dostavlja Ministarstvu godišnji plan realizacije najkasnije do 01.12. tekuće za narednu godinu; Ministarstvo ga donosi u roku od 30 dana, a radovi se ne mogu započeti prije toga (čl. 12). Usvojeni plan se u roku od 15 dana dostavlja Federalnoj upravi, kantonalnoj šumarskoj inspekciji i općini (čl. 12).",
    "Na području Kantona posluje jedno ŠPD, „Unsko-sanske šume“ d.o.o. Bosanska Krupa (korisnik šuma), kojem Ministarstvo ugovorom prenosi gospodarenje državnim šumama. Korisnik ne može prava iz ugovora prenositi na treća lica (čl. 51).",
    "Čiste sječe i pustošenje šuma nisu dozvoljene, osim u posebnim slučajevima (čl. 20). Površine nastale čistom sječom i paljevinom moraju se pošumiti u roku od dvije godine (čl. 21).",
-   "Naknada za korištenje državnih šuma iznosi 9% prihoda od sječe (po cijeni na panju) i prodaje nedrvnih proizvoda (čl. 53). Uplaćuje se tromjesečno, u roku od 30 dana po isteku tromjesečja: 4% Budžetu Kantona i 5% jedinici lokalne samouprave (čl. 67).",
-   "Krčenje šume i promjena namjene zemljišta su zabranjeni; dozvoljeni su samo za objekte iz prostornog plana, uz rješenje Ministarstva i prethodnu uplatu naknade. Dozvola važi dvije godine (čl. 59). Davanje šuma u zakup je zabranjeno, uz izuzetke (čl. 61).",
-   "Zabranjeno je pomjerati drvo od panja prije žigosanja, obrojčavanja, premjeravanja i evidentiranja, te stavljati ga u promet bez otpremnog iskaza (čl. 26). Čuvari šuma su ovlaštene službene osobe s pravom pregleda prevoza, legitimisanja i privremenog oduzimanja drveta (čl. 65).",
-   "Prekršajne kazne za korisnika šuma i pravna lica kreću se od 3.000 do 10.000 KM, za odgovorna lica od 500 do 2.000 KM, a za fizička lica od 200 do 1.500 KM (čl. 78, 79, 80, 81). Šumarski inspektor može privremeno obustaviti sječu i zabraniti rad pravnom licu (čl. 74)."
+   "Naknada za korištenje državnih šuma iznosi 8% prihoda od sječe (po cijeni na panju) i prodaje nedrvnih proizvoda (čl. 53). Uplaćuje se tromjesečno, u roku od 30 dana po isteku tromjesečja: 3% Budžetu Kantona i 5% jedinici lokalne samouprave (čl. 67). Naknada za općekorisne funkcije šuma je 0,04% ukupnog prihoda pravnih lica; korisnici državnih šuma su izuzeti (čl. 68).",
+   "Krčenje i promjena namjene su zabranjeni. Vlasniku šume mogu se dozvoliti za objekte iz prostornog plana, uz rješenje Ministarstva i prethodnu uplatu naknade; dozvola važi dvije godine. Krčenje državnih šuma dozvoljeno je samo u slučajevima izuzetim po Zakonu o privremenoj zabrani raspolaganja državnom imovinom (čl. 59). Davanje državnih šuma i šumskog zemljišta u zakup je zabranjeno bez izuzetaka (čl. 61).",
+   "Zabranjeno je pomjerati drvo od panja prije žigosanja, obrojčavanja, premjeravanja i evidentiranja, te stavljati ga u promet bez otpremnog iskaza, uz četiri izuzetka za pomjeranje kod panja (čl. 26). Čuvari šuma su ovlaštene službene osobe s pravom pregleda prevoza, legitimisanja i privremenog oduzimanja drveta (čl. 65).",
+   "Prekršajne kazne za korisnika šuma i pravna lica kreću se od 3.000 do 10.000 KM, za odgovorna lica od 500 do 2.000 KM, a za fizička lica od 200 do 1.500 KM (čl. 78, 79, 80, 81). Šumarski inspektor može privremeno obustaviti sječu i zabraniti rad pravnom licu (čl. 74).",
+   "Kantonalna uprava za šumarstvo je samostalna uprava (čl. 63). Vodi Registar šuma i šumskog zemljišta u elektronskom obliku (čl. 54), provodi kolaudacije i nadzire doznaku i radove u šumama (čl. 64)."
   ],
   "forestry": [
-   "Doznaku u državnim šumama vrši dipl. inžinjer/master šumarstva sa stručnim ispitom kojeg odredi korisnik šuma; za sanitarnu sječu i izdanačke šume može i bačelor ili šumarski tehničar s najmanje pet godina iskustva. Doznaka i sječa nisu dozvoljene gdje imovinsko-pravni odnosi nisu riješeni, a granice nisu vidno obilježene (čl. 14).",
+   "Doznaku u državnim šumama vrši dipl. inžinjer ili master/bachelor šumarstva sa 240 ECTS i stručnim ispitom, kojeg odredi korisnik šuma; za sanitarnu sječu i izdanačke šume može i bachelor sa 180 ECTS ili šumarski tehničar s najmanje pet godina iskustva. Doznaka i sječa nisu dozvoljene gdje imovinsko-pravni odnosi nisu riješeni, a granice nisu vidno obilježene (čl. 14).",
    "Stabla se smiju sjeći tek nakon doznake i donošenja projekta za izvođenje, uz obavještenje Upravi za šumarstvo. Šteta na zemljištu mora se sanirati odmah po završetku izvlačenja, a inspektor zabranjuje radove koji nisu u skladu s osnovom (čl. 15).",
-   "Projekat za izvođenje izrađuje se po odjelu; radovi se moraju izvršiti u roku od dvije godine, a projekat donosi korisnik šuma. Realizator projekta je dipl. inžinjer/bačelor šumarstva sa stručnim ispitom, a vodi se i registar projekata (čl. 13).",
+   "Projekat za izvođenje izrađuje se po odjelu; radovi se moraju izvršiti u roku od dvije godine, a projekat donosi korisnik šuma. Realizator projekta je dipl. inžinjer ili master/bachelor šumarstva sa 240 ECTS i stručnim ispitom, a vodi se i registar projekata (čl. 13).",
    "Tehnički prijem radova obavlja se najkasnije u roku od 30 dana od okončanja radova, a zahtjev se podnosi u roku od pet dana od završetka. Prijem pošumljavanja (kolaudacija) vrši se nakon dvije godine (čl. 17).",
-   "Korisnik šuma obezbjeđuje sanitarne sječe, mjere zaštite (feromonske klopke, lovna stabla, guljenje kore) i uspostavljanje šumskog reda (čl. 24). Dužan je izvršavati biološku reprodukciju najmanje u obimu iz osnove (čl. 16) i izraditi plan obnove nakon nepogode (čl. 25).",
-   "Evidencije o izvršenim radovima korisnik šuma dostavlja Upravi za šumarstvo do 28. februara za prethodnu godinu (čl. 52). Podatke o prikupljenim nedrvnim proizvodima dostavlja do 28. februara (čl. 37). Osnovni cjenovnik sortimenata donosi do 31. decembra za narednu godinu (čl. 12).",
+   "Korisnik šuma obezbjeđuje sanitarne sječe, mjere zaštite (feromonske klopke, lovna stabla, guljenje kore) i uspostavljanje šumskog reda. Uprava mu rješenjem može naložiti i mjere zaštite u privatnoj šumi čiji vlasnik to ne može; žalba je u roku od 15 dana i ne odlaže izvršenje (čl. 24). Dužan je izvršavati biološku reprodukciju najmanje u obimu iz osnove (čl. 16) i izraditi plan obnove nakon nepogode (čl. 25).",
+   "Evidencije o izvršenim radovima korisnik šuma dostavlja Upravi za šumarstvo do 28. februara za prethodnu godinu (čl. 52). Podatke o prikupljenim nedrvnim proizvodima dostavlja do 28. februara (čl. 37). Jedinstveni minimalni cjenovnik o prodaji roba i usluga donosi do 31. decembra za narednu godinu (čl. 12).",
    "Zabranjeno je loženje otvorene vatre u šumi i do 150 m od šume (čl. 33). Pašarenje je zabranjeno, osim uz dozvolu na površinama iz osnove i pod nadzorom čuvara stoke (čl. 35). Zabrana saobraćaja vozila u šumi ima izuzetke za gospodarenje šumama (čl. 41).",
-   "Izmjene iz 2016. i 2017. prebacile su dio nadležnosti na korisnika šuma: čuvanje šuma, naknadu štete od bespravne sječe i izradu osnova za državne šume (vidi rezimee tih izmjena)."
+   "Korisnik šuma izrađuje i finansira osnove za državne šume (čl. 10), organizuje čuvarsku službu po reonima (čl. 65) i obilježava i održava granice državnih šuma (čl. 49). Upravi dostavlja sve podatke o šumama kojima gospodari (čl. 51).",
+   "Fizičke osobe mogu za vlastite potrebe izrađivati ogrjevno drvo iz posječenih stabala do 20 m³ u državnoj šumi, uz dozvolu i nadzor korisnika šuma, potpisanu izjavu i uspostavljen šumski red (čl. 18).",
+   "U privatnim šumama vlasnik ugovorom prenosi stručne poslove Upravi ili registrovanom pravnom licu, uz naknadu do 10% cijene na panju (čl. 50)."
   ],
   "wood": [
    "Zabranjeno je pomjerati drvo od panja dok se ne žigoše, obrojči, premjeri i evidentira, i stavljati ga u promet bez otpremnog iskaza. Odnosi se i na drvo izvan šume: poljoprivredno zemljište, međe, pojedinačna stabla (čl. 26).",
-   "Žigosanje, obrojčavanje, premjeravanje, evidentiranje i izdavanje otpremnog iskaza za drvo iz državnih šuma vrši korisnik šuma. Za drvo iz privatnih šuma i izvan šume to vrši Uprava za šumarstvo ili pravno lice za stručne poslove u privatnim šumama (čl. 26).",
-   "Promet obuhvata prevoz, kupovinu, prodaju, poklon, skladištenje i primanje drveta u prerađivačke kapacitete, pa se obaveze iz čl. 26 odnose i na prerađivače (čl. 26 stav 4).",
-   "Od 1. aprila do 1. novembra drvo četinara i brijesta ne smije se sa korom stavljati u promet i skladištiti. Izuzetak je kad period od sječe do otpreme traje kraće od ciklusa razvoja insekta, najduže 21 dan (čl. 26 st. 8 i 9).",
-   "Čuvari šuma pregledaju porijeklo drveta u pogonima za preradu i na svim mjestima gdje se drvo skladišti, te zaustavljaju prevoz i pregledaju dokumentaciju. Svako lice mora na zahtjev pokazati lične isprave i isprave za drvo (čl. 65 st. 6 i 8).",
-   "Drvo i nedrvni proizvodi stavljeni u promet suprotno čl. 26 privremeno se oduzimaju (čuvari, policija, inspektori). Pokvarljivu robu prodaje Uprava za šumarstvo licitacijom (čl. 26 stav 6).",
-   "Sortimente iz državnih šuma prodaje se po Uredbi Vlade kantona o načinu prodaje (čl. 51 stav 8). Osnovni cjenovnik služi kao početna cijena za javnu ponudu (čl. 12 stav 4).",
-   "Kazne za promet drva bez žigosanja i otpremnog iskaza: pravno lice 3.000–6.000 KM, odgovorno lice 500–1.000 KM, fizičko lice 200–1.500 KM. Neevidentiranje i promet suprotno pravilniku iz čl. 26 st. 10 kažnjava se 6.000–8.000 KM (čl. 79, 80, 81)."
+   "Žigosanje, obrojčavanje, premjeravanje, evidentiranje i izdavanje otpremnog iskaza za drvo iz državnih šuma vrši korisnik šuma. Za drvo iz privatnih šuma i izvan šume to vrši Uprava za šumarstvo ili pravno lice za stručne poslove u šumarstvu (čl. 26).",
+   "Promet obuhvata prevoz, kupovinu, prodaju, poklon, skladištenje i primanje drveta u prerađivačke kapacitete, pa se obaveze iz čl. 26 odnose i na prerađivače (čl. 26 stav 5).",
+   "Od 1. aprila do 1. novembra drvo četinara i brijesta ne smije se sa korom stavljati u promet i skladištiti. Izuzetak je kad period od sječe do otpreme traje kraće od ciklusa razvoja insekta, najduže 21 dan (čl. 26 st. 9 i 10).",
+   "Čuvari šuma pregledaju porijeklo drveta u pogonima za preradu i na svim mjestima gdje se drvo skladišti, uz asistenciju nadležnih organa, te zaustavljaju prevoz i pregledaju dokumentaciju. Svako lice mora na zahtjev pokazati lične isprave i isprave za drvo (čl. 65 st. 6 i 8).",
+   "Drvo i nedrvni proizvodi stavljeni u promet suprotno čl. 26 privremeno se oduzimaju (čuvari, policija, inspektori). Robu kojoj može pasti vrijednost korisnik šuma ili upravitelj zaštićenog područja prodaje licitacijom (čl. 26 stav 8).",
+   "Sortimente iz državnih šuma prodaje se po Uredbi Vlade kantona o načinu prodaje (čl. 51 stav 8). Jedinstveni minimalni cjenovnik služi kao početna cijena za javnu ponudu (čl. 12 stav 5).",
+   "Kazne za promet drva bez žigosanja i otpremnog iskaza: pravno lice 3.000–6.000 KM, odgovorno lice 500–1.000 KM, fizičko lice 200–1.500 KM. Neevidentiranje i promet suprotno pravilniku iz čl. 26 st. 10 kažnjava se 6.000–8.000 KM (čl. 79, 80, 81).",
+   "Ko nanese štetu šumi nadoknađuje je po odštetnom cjenovniku: za državne šume na račun korisnika šuma ili upravitelja zaštićenog područja, za privatne vlasniku (čl. 26 st. 12 i 13)."
   ],
-  "caution": "Zakon je izmijenjen 2016. i 2017. (zasebni fajlovi u bazi), a prema napomeni i 2023. i 2026., čiji tekstovi nisu u bazi. Izmijenjeni su među ostalim čl. 10, 26, 50, 64, 65, 66, 69 i dodan novi član 91a, pa ovaj osnovni tekst ne daje važeće stanje. Izmjene iz 2016. mijenjaju, između ostalog, nadležnost za čuvanje šuma i naknadu štete, dok se čl. 65 u ovom tekstu odnosi na Upravu za šumarstvo."
- },
- "usk-zakon-izmjene-dopune-2016": {
-  "overview": "Zakon o izmjenama i dopunama Zakona o šumama (Skupština USK, 13.10.2016.) mijenja 11 članova osnovnog zakona i dodaje novi član 91a. Najvažnije je prebacivanje poslova čuvanja šuma i naknade štete s Uprave za šumarstvo na korisnika šuma te novi režim za privatne šume.",
-  "points": [
-   "Čl. 26 osnovnog zakona: umjesto „Uprava za šumarstvo“ stavlja se „korisnik šuma“, a umjesto „Budžeta kantona“ „korisnika šuma“ (stav 6). Prihod od prodaje zaplijenjene robe sada ide na račun korisnika šuma (stav 11) (čl. 1).",
-   "Čl. 27 st. 9: poslije „Uprave za šumarstvo“ dodaje se „korisnika šuma“ (čl. 2). Čl. 41 st. 3: brišu se riječi „širima od dva metra“ (čl. 3).",
-   "Čl. 44 st. 2: državnim šumama i šumskim zemljištima upravljaju kantonalno ministarstvo i jedinice lokalne samouprave (čl. 4). Čl. 49 st. 4: umjesto „Uprava za šumarstvo“ stavlja se „korisnik šuma“ (čl. 5).",
-   "Čl. 50 (privatne šume) je u cjelini izmijenjen: vlasnik ugovorom, uz naknadu, prenosi stručne poslove upravi za šumarstvo ili pravnom licu registrovanom za šumarstvo. Naknada iznosi najviše 10% cijene na panju posječenih sortimenata, a visinu utvrđuje ministarstvo (čl. 6).",
-   "Čl. 64 st. 1 tačka a) se briše (čl. 7), čl. 66 st. 2 tač. j) i k) se brišu (čl. 9) i čl. 69 st. 1 tačka a) se briše (čl. 10). Čl. 70 je zamijenjen: jedinice lokalne samouprave koriste sredstva iz čl. 67 st. 1 tač. b) u skladu sa svojim potrebama (čl. 11).",
-   "Čl. 65: obaveza čuvanja šuma prelazi sa Ministarstva/Uprave na korisnika šuma (stav 1), a u stavu 2 „Uprave za šumarstvo“ zamjenjuje se „šumskoprivrednog društva“ (čl. 8).",
-   "Novi novi član 91a: zaposleni u kantonalnoj upravi za šumarstvo na poslovima neposredne zaštite šuma preuzimaju se i raspoređuju u šumskoprivredna društva bez javnog poziva. Ministarstvo mora u roku od šest mjeseci uskladiti provedbene propise, a zakon o organizaciji kantonalnih organa u istom roku (čl. 12).",
-   "Zakon stupa na snagu osmog dana od dana objavljivanja u Službenom glasniku USK (čl. 13)."
-  ],
-  "forestry": [
-   "Korisnik šuma (ŠPD) dužan je nadoknaditi štetu nastalu nezakonitom sječom na području koje mu je dato na gospodarenje, bez obzira na počinioca i količinu posječene mase (novi čl. 65 st. 3, čl. 8).",
-   "Rješenje o naknadi štete donosi šumarski inspektor prema odštetnom cjenovniku iz čl. 26 st. 13, a šteta se uplaćuje na račun Budžeta Kantona (novi čl. 65 st. 4, čl. 8).",
-   "Čuvanje državnih šuma i radnici čuvarske službe prelaze na ŠPD: zaposleni na poslovima neposredne zaštite šuma preuzimaju se bez javnog poziva prema stručnoj spremi i radnom iskustvu (novi član 91a st. 1, čl. 12). Rok je kasnije produžen izmjenom iz 2017.",
-   "Za privatne šume stručni poslovi obuhvataju doznaku, žigosanje šumskim čekićem, premjeravanje, evidentiranje, izdavanje otpremnog iskaza, planiranje uzgojnih radova, stručni nadzor, savjetodavne poslove i zaštitu šuma (čl. 50 st. 6, čl. 6).",
-   "Uprava za šumarstvo i pravno lice registrovano za šumarstvo vode evidencije o izvršenim radovima, upisane za prethodnu godinu do 01. februara. Pravno lice evidencije dostavlja ministarstvu do 28. februara (čl. 50 st. 8, čl. 6).",
-   "Projekat za izvođenje u privatnim šumama donosi Uprava za šumarstvo ili pravno lice na koje su preneseni stručni poslovi (čl. 50 st. 9, čl. 6). Ministar donosi pravilnik o registru evidencija za privatne šume (čl. 50 st. 10, čl. 6)."
-  ],
-  "wood": [
-   "Za privatne šume otpremni iskaz i žigosanje spadaju u stručne poslove koje vlasnik prenosi ugovorom uz naknadu do 10% cijene na panju sortimenata (čl. 50 st. 4–6, čl. 6).",
-   "Naknada za stručne poslove u privatnim šumama uplaćuje se kao namjenski prihod kantona ili pravnom licu s kojim je sklopljen ugovor (čl. 50 st. 7, čl. 6).",
-   "Izmjena čl. 26 st. 6 i 11: sredstva od licitacione prodaje zaplijenjene robe i naknade štete u državnim šumama idu na račun korisnika šuma, a ne na račun Budžeta kantona (čl. 1)."
-  ],
-  "caution": "Izmjena mijenja osnovni zakon, pa se čita zajedno s njim i s izmjenom iz 2017., koja je promijenila novi član 91a (rok od šest na dvanaest mjeseci). Zakon je mijenjan i 2023. i 2026., a ti tekstovi nisu u bazi. Izmjene se pozivaju na brojeve članova iz izvornog zakona 22/12."
- },
- "usk-zakon-izmjena-2017": {
-  "overview": "Kratki zakon o izmjeni Zakona o šumama (Skupština USK, 19.06.2017., skraćeni postupak) mijenja način izrade šumskoprivrednih osnova (čl. 10 st. 1) i produžava rok iz novi član 91a. Odnosi se na korisnika šuma i pravna lica koja izrađuju osnove.",
-  "points": [
-   "Čl. 10 st. 1 osnovnog zakona zamjenjuje se novim tekstom: osnove za državne šume izrađuje korisnik šuma koji posjeduje certifikat ili saglasnost nadležnog organa (čl. 1).",
-   "Za privatne šume osnove izrađuje pravno lice registrovano po Zakonu o registraciji privrednih subjekata, s certifikatom nadležne institucije, izabrano po Zakonu o javnim nabavkama (čl. 1).",
-   "Ako se pojedine usluge izrade osnove za državne šume pribavljaju od drugog pravnog lica, to se radi u postupku javne nabavke (čl. 1).",
-   "U novi član 91a riječi „šest mjeseci“ zamjenjuju se riječima „dvanaest mjeseci“ (čl. 2).",
-   "Zakon stupa na snagu osmog dana od dana objavljivanja u Službenom glasniku USK (čl. 3)."
-  ],
-  "forestry": [
-   "ŠPD kao korisnik šuma izrađuje osnove za državne šume ako posjeduje certifikat ili saglasnost nadležnog organa. Usluge drugog pravnog lica pribavljaju se javnom nabavkom (čl. 1).",
-   "Rok od 12 mjeseci iz novi član 91a odnosi se na preuzimanje zaposlenika kantonalne uprave na poslovima neposredne zaštite šuma u ŠPD, bez javnog poziva (čl. 2)."
-  ],
-  "caution": "Pozivanje na novi član 91a vrijedi tek uz izmjenu iz 2016. koja taj član dodaje. Zakon je mijenjan i 2023. i 2026., a ti tekstovi nisu u bazi."
+  "caution": "Tekst je neslužbeni prečišćeni tekst; mjerodavan je Službeni glasnik USK. Kaznene odredbe (čl. 78, 79, 80, 81) upućuju na stare brojeve stavova, pa kod izricanja provjerite stav na koji se misli. Obaveze korisnika šuma da nadoknadi štetu od nezakonite sječe bez obzira na počinioca (izmjena iz 2016.) u ovom tekstu više nema. Pravilnici iz 2012. nisu još usklađeni sa izmjenama iz 2026."
  },
  "usk-pravilnik-doznaka": {
   "overview": "Pravilnik kantonalnog ministra (08.10.2012.) propisuje odabiranje, doznaku i sječu stabala ili površina za sječu u šumama USK. Odnosi se na doznačare, korisnika šuma i izvođače sječe.",
@@ -1258,5 +1217,324 @@
    "Kupac ima pravo pristupa, ispravke i brisanja podataka, uz rok od 30 dana (čl. 14, 17, 18, 19)."
   ],
   "caution": "Zakon se primjenjuje nakon isteka 210 dana od stupanja na snagu (čl. 120); obrade se usklađuju u roku od dvije godine od stupanja na snagu (čl. 116 st. 2), podzakonski akti trebaju biti doneseni u roku od 210 dana (čl. 117), a do tada nisu u bazi. Pravila o zaposlenju (čl. 55) i JMB (čl. 54) upućuju na posebne zakone, kojih u bazi nema. Datum u fajlu je 30. januar 2025."
+ },
+ "usk-zakon-o-vodama": {
+  "overview": "Zakon o vodama Unsko-sanskog kantona uređuje upravljanje vodama, vodnim dobrima i vodnim objektima koji su po federalnom Zakonu o vodama u nadležnosti Kantona. Obavezuje Kanton, općine, vlasnike i korisnike zemljišta te sve kojima treba vodni akt.",
+  "points": [
+   "Vode I kategorije na području Kantona su Una, Unac, Sana, Sanica i Klokot; sve ostale su vode II kategorije, na koje se odnosi ovaj zakon (čl. 5).",
+   "Javno vodno dobro uz površinske vode II kategorije vlasništvo je općine na čijoj se teritoriji nalazi (čl. 7), a općina njime i upravlja (čl. 11).",
+   "Vodni akti su prethodna vodna saglasnost, vodna saglasnost i vodna dozvola; izdaju se u formi rješenja (čl. 39).",
+   "Kantonalno ministarstvo izdaje vodne akte za hidroelektrane do 5 MW na vodama II kategorije, akumulacije na tim vodama i regionalne saobraćajnice; općinski organ, između ostalog, za zahvatanje do 10 litara u sekundi i septičke jame pojedinačnih objekata; za ostale aktivnosti nadležna je Agencija za vodno područje rijeke Save (čl. 40).",
+   "Zone sanitarne zaštite izvorišta vode za piće i zaštitne mjere utvrđuje općinski organ nadležan za vode; odluku o zaštiti donosi općinsko vijeće, a kad se zone prostiru na više općina, Vlada Kantona (čl. 19).",
+   "Žalba na vodni akt izjavljuje se Federalnom ministarstvu poljoprivrede, vodoprivrede i šumarstva (čl. 41).",
+   "Vodni inspektor može obustaviti gradnju ili zahvat bez vodne saglasnosti ili suprotno njoj i zabraniti upotrebu objekta bez vodne dozvole (čl. 56). Nadzor vrše kantonalna i općinska vodna inspekcija, svaka za poslove iz nadležnosti svog nivoa (čl. 55)."
+  ],
+  "forestry": [
+   "Za izgradnju šumskih puteva vodne akte izdaje općinski organ uprave nadležan za vode; zakon ih izričito svrstava uz lokalne saobraćajnice (čl. 40).",
+   "Isti općinski organ nadležan je za vodne akte za mostove, prelaze, propuste i druge objekte iznad ili u vodama II kategorije te za vađenje materijala iz tih voda, što je bitno kad šumski put ili vlaka prelazi potok (čl. 40).",
+   "Vlasnik, odnosno posjednik zemljišta uz javno vodno dobro održava priobalni pojas u širini svog zemljišta i uklanja komunalni otpad; to važi i za ŠPD tamo gdje je posjednik takvog zemljišta (čl. 31).",
+   "Vlasnik ili korisnik zemljišta ne smije na štetu susjednih zemljišta mijenjati pravac ili količinu vode koja prirodno otiče, a ako to učini, o svom trošku vraća prijašnje stanje (čl. 43).",
+   "Za neodržavanje priobalnog pojasa ili štetnu promjenu toka vode pravno lice plaća 3.000 do 10.000 KM, a odgovorno lice 500 KM (čl. 59)."
+  ],
+  "caution": "Zakon se u velikoj mjeri oslanja na federalni Zakon o vodama: definicije (čl. 4), postupak izdavanja vodnih akata (čl. 39) i ograničenja prava vlasnika i korisnika zemljišta (čl. 42) treba čitati uz federalni zakon."
+ },
+ "usk-zakon-o-koncesijama": {
+  "overview": "Zakon o koncesijama Unsko-sanskog kantona uređuje predmet, postupak i uslove dodjele koncesija iz nadležnosti Kantona, rad Komisije za koncesije, sadržaj i prestanak ugovora te kazne. Obavezuje organe Kantona i općina, ponuđače i koncesionare.",
+  "points": [
+   "Vlada Kantona odlučuje o koncesijama za, između ostalog, korištenje voda, hidroenergetske objekte do 5 MW, mineralne sirovine, vjetroelektrane i solarne elektrane do 5 MW, lovstvo i ribolov, poljoprivredno zemljište i turističke objekte (čl. 3).",
+   "Odluku o pristupanju dodjeli donosi Vlada Kantona na prijedlog resornog ministra, uz prethodnu saglasnost općinskog vijeća na čijem je području koncesiono dobro (čl. 5).",
+   "Prije javnog poziva koncesor izrađuje studiju ekonomske opravdanosti, a Komisija u roku od mjesec dana od prijema obavještava da li je projekat odobren (čl. 22). Koncesiju najpovoljnijem ponuđaču dodjeljuje Vlada Kantona na prijedlog Komisije (čl. 25).",
+   "Koncesija se može tražiti i samoinicijativnom ponudom, bez raspisanog tendera; ministarstvo tada može zaključiti ugovor samo uz ovlaštenje Komisije (čl. 27).",
+   "Ugovor se zaključuje na najviše 30 godina, izuzetno do 50; obnova ne može biti duža od polovine prvobitnog roka (čl. 28).",
+   "Koncesiona naknada dijeli se 60% općinama i 40% Budžetu Kantona (čl. 29).",
+   "Ugovor prestaje istekom roka, otvaranjem stečaja nad koncesionarom, nestankom predmeta koncesije ili raskidom (čl. 30); ugovor zaključen suprotno zakonu je ništavan (čl. 39).",
+   "Protiv odluke Komisije nema žalbe, ali se može pokrenuti upravni spor kod nadležnog suda u Kantonu (čl. 19)."
+  ],
+  "forestry": [
+   "Korištenje šuma i šumskog zemljišta nije navedeno među predmetima koncesije, a lovstvo i ribolov jesu (čl. 3).",
+   "Za ŠPD je zakon bitan posredno, ako se koncesija, npr. za mineralne sirovine, vode ili vjetroelektrane, planira na području kojim gazduje: ugovor mora sadržavati uslove i način korištenja, obaveze zaštite okoliša te obavezu revitalizacije, odnosno rekultivacije prirodnog bogatstva (čl. 28).",
+   "Pravna lica bez ugovora o koncesiji koja su po materijalnim propisima stekla pravo korištenja prirodnih bogatstava te u vlasništvu imaju izgrađene objekte i koriste ta bogatstva ili dobra u općoj upotrebi, dužna su samoinicijativnom ponudom podnijeti zahtjev i zaključiti ugovor (čl. 27).",
+   "Ko tu obavezu ne ispuni, kažnjava se s 5.000 do 10.000 KM kao pravno lice, a odgovorno lice s 500 do 1.000 KM (čl. 35a). Da li obaveza pogađa ŠPD zavisi od toga koristi li dobro koje je predmet koncesije (čl. 3)."
+  ],
+  "caution": "Zakon ne uređuje prava ŠPD na gazdovanje šumama niti saglasnosti za korištenje šumskog zemljišta; za to treba gledati šumarske propise. Predmeti koncesije nabrojani su u zakonu (čl. 3)."
+ },
+ "fbih-zakon-o-arhivskoj-gradji": {
+  "overview": "Zakon FBiH o arhivskoj građi uređuje evidentiranje, čuvanje, zaštitu, odabiranje, predaju i korištenje registraturne i arhivske građe. Neposredno obavezuje federalne organe, ustanove i lica organizovana na nivou Federacije, a za kantonalne institucije i pravna lica upućuje na zakon kantona.",
+  "points": [
+   "Registraturna građa je sav pisani, crtani, štampani, fotografisani ili drugačije zabilježen dokumentarni materijal nastao u radu stvaraoca, dok se iz njega ne odabere arhivska građa (čl. 2); arhivska je onaj dio koji je od značaja za upravu, historiju, kulturu, nauku i druge društvene oblasti (čl. 3).",
+   "Građa je zaštićena bez obzira na to u čijem je vlasništvu ili posjedu (čl. 6).",
+   "Stvaraoci i imaoci čuvaju registraturnu građu sređenu i neoštećenu, vode evidenciju predmeta i akata, arhivsku knjigu i Listu kategorija s rokovima čuvanja te svake godine odabiru arhivsku građu; na Listu saglasnost daje Arhiv Federacije (čl. 11).",
+   "Bezvrijedna građa smije se uništiti ili predati za otkup papira samo na osnovu rješenja Arhiva Federacije, koje se donosi u roku od 30 dana od podnošenja zahtjeva (čl. 12).",
+   "Moraju se osigurati odgovarajući prostor, oprema, kadar i druge mjere zaštite građe (čl. 16).",
+   "Arhivska građa u vlasništvu Federacije predaje se Arhivu Federacije najkasnije 30 godina od nastanka (čl. 19), popisana i sređena (čl. 18).",
+   "Kad stvaralac prestane s radom, organ koji je donio akt o prestanku predaje njegovu građu Arhivu Federacije u roku od 60 dana (čl. 17).",
+   "Prekršajne kazne za odgovorno lice kreću se od 800 do 2.000 KM, zavisno od prekršaja (čl. 43); pravno lice kažnjava se s 3.000 do 10.000 KM (čl. 44)."
+  ],
+  "forestry": [
+   "Za građu kantonalnih institucija i pravnih osoba osnovanih na nivou kantona mjerodavan je zakon kantona, pa ovaj zakon za ŠPD kao kantonalno preduzeće važi prvenstveno posredno: kantonalni zakon mora osigurati njegove principe, među njima one o čuvanju, odabiranju i uništavanju građe (čl. 10).",
+   "Ako kantonalni zakon te principe preuzima, sječna, otpremna i druga poslovna dokumentacija ŠPD čuva se po listi kategorija s rokovima čuvanja i vodi se kroz arhivsku knjigu (čl. 11).",
+   "Prema istim principima stara dokumentacija ne smije se uništiti po vlastitoj odluci, nego tek nakon odabiranja arhivske građe i uz rješenje arhiva (čl. 12)."
+  ],
+  "caution": "Za ŠPD treba provjeriti važeći zakon Unsko-sanskog kantona o arhivskoj građi: on određuje nadležni arhiv, rokove i kazne (čl. 10). Rokovi i iznosi navedeni gore odnose se na stvaraoce s nivoa Federacije."
+ },
+ "usk-zakon-o-inspekcijama": {
+  "overview": "Zakon USK-a uređuje rad Kantonalne uprave za inspekcijske poslove: koje inspekcije ima, kako teče nadzor, koje mjere inspektor može naložiti i kako se na njih žali. Obavezuje kantonalne inspektore i sve subjekte nadzora, tj. pravna lica, fizička lica koja obavljaju djelatnost i građane.",
+  "points": [
+   "Inspektor vrši nadzor na osnovu pismenog naloga koji izdaje glavni kantonalni inspektor, direktor Kantonalne uprave ili lice koje direktor ovlasti; u hitnim slučajevima nalog može biti usmen, a pismeni se potpisuje u roku od 24 sata (čl. 93). Nalog se subjektu nadzora samo predočava na njegov zahtjev i na nalog nema žalbe (čl. 94).",
+   "Inspektor se prije početka predstavlja uz značku i službenu iskaznicu (čl. 97). Nadzor može vršiti bez najave u toku radnog vremena subjekta, danju ili noću, a izuzetno i izvan radnog vremena ako je to opravdano i navedeno u nalogu (čl. 101).",
+   "Subjekt nadzora mora omogućiti nadzor i dati na uvid poslovne knjige i dokumentaciju odmah ili u roku koji inspektor odredi (čl. 75), te odrediti lice koje će učestvovati u inspekcijskim radnjama (čl. 98). Na poziv inspektora treba se odazvati ili izostanak opravdati u roku od 24 sata (čl. 115).",
+   "O svakom pregledu sačinjava se zapisnik (čl. 118), koji ima dokaznu snagu javne isprave (čl. 121). Primjedbe se stavljaju pri sačinjavanju zapisnika, a kad je zapisnik završen u prostorijama Uprave ili predat licu zatečenom na nadzoru, u roku od tri dana od prijema; ko ih ne stavi, smatra se da ih nema (čl. 120).",
+   "Inspektor rješenjem može narediti otklanjanje nedostataka u roku, privremeno zabraniti rad, privremeno oduzeti robu, isključiti vozilo iz saobraćaja i odrediti druge mjere (čl. 125). Ako utvrdi više od dva prekršaja kod istog subjekta, izriče zabranu rada od sedam dana, u ponovljenom slučaju 30, a u svakom narednom 60 dana (čl. 128).",
+   "Žalba na rješenje podnosi se u roku od osam dana od prijema i u pravilu odgađa izvršenje; za rješenja po kantonalnim propisima rješava je nadležno kantonalno ministarstvo, ako zakonom nije određen drugi organ (čl. 143). Drugostepeni organ odlučuje u roku od 30 dana (čl. 144). Žalba na privremenu zabranu rada ne odlaže izvršenje (čl. 127, 128).",
+   "O izvršenju naložene mjere inspektor se obavještava pismeno odmah, a najkasnije tri dana nakon izvršnosti rješenja (čl. 146). Rok za izvršenje može se produžiti do 30 dana ako se zahtjev podnese prije isteka roka i ispune se ostali uslovi (čl. 148).",
+   "Za neizvršenje nenovčane mjere inspektor izriče 150 KM uz novi rok i prijetnju kaznom od 300 KM, a u ponovljenoj i svakoj narednoj kontroli do 500 KM (čl. 154). Prekršajne kazne za pravno lice su 4.000 do 15.000 KM, a za odgovorno lice 1.000 do 2.000 KM, npr. za ometanje nadzora, nedostavljanje dokumentacije ili neizvršenu mjeru (čl. 167)."
+  ],
+  "forestry": [
+   "Kantonalna šumarsko-lovna inspekcija nadzire zaštitu i čuvanje šuma, gospodarenje i upravljanje šumama i šumskim zemljištem, zaštitu od bolesti i štetočina, šumske radove i objekte, katastar šuma, sjemenarstvo i sadni materijal, vršenje javnih ovlasti u šumarstvu i lovstvo (čl. 44).",
+   "Šumarsko-lovna inspekcija je u sastavu Kantonalne uprave (čl. 41), a pripada Inspektoratu poljoprivredne, vodne i šumarske inspekcije (čl. 34). Nadzor vrši na cijelom području Kantona (čl. 64).",
+   "Redovni planski pregled šumarske inspekcije nije ograničen brojem dana; ograničenje na 12 dana godišnje odnosi se na tržišnu inspekciju i inspekciju rada (čl. 28).",
+   "ŠPD kao poslodavac mora odmah obavijestiti Kantonalnu upravu o smrtnom slučaju, nesreći koja je zadesila dva ili više radnika, težoj povredi na radu, profesionalnom oboljenju i pojavi koja može ugroziti radnike (čl. 76); propust je prekršaj (čl. 167).",
+   "U mjeri u kojoj vrši javna ovlaštenja, ŠPD mora nadležnoj kantonalnoj inspekciji prijaviti nezakonite radnje za koje sazna u radu, a značajne su za njen rad, i priložiti dokaze kojima raspolaže, npr. zapisnike i fotografije (čl. 90)."
+  ],
+  "wood": [
+   "Pilane i promet drveta i šumskih proizvoda su u nadležnosti šumarsko-lovne inspekcije (čl. 44).",
+   "Inspektor može privremeno oduzeti ili staviti pod nadzor robu i prirodne sirovine koje su protivpravno nastale ili namijenjene nezakonitom prometu, kao i novac od njihove prodaje (čl. 135). O oduzimanju se izdaje potvrda s vrstom, količinom, vrijednošću i podacima o vlasniku (čl. 110).",
+   "Oduzeta roba može se ostaviti na čuvanje kod subjekta nadzora, koji za nju odgovara; troškove čuvanja u pravilu snosi lice od kojeg je oduzeta (čl. 137). Ako se roba prodaje, prodaja ide neposrednom pogodbom, ako posebni propis ne određuje drugačije (čl. 136)."
+  ],
+  "caution": "Ovaj zakon uređuje postupak nadzora; šta je u šumarstvu zabranjeno i koje su kazne za to, određuju posebni propisi. Rok i dejstvo žalbe uvijek provjeri u pouci na samom rješenju, jer poseban zakon može odrediti drugačije (čl. 143)."
+ },
+ "usk-zakon-o-prostornom-uredjenju": {
+  "overview": "Zakon USK-a uređuje prostorno planiranje, uslove i dozvole za građenje, upotrebu i uklanjanje građevina, te urbanističko-građevinsku inspekciju i kazne. Obavezuje Kanton i općine, investitore, projektante, izvođače i nadzor, kao i javna preduzeća koja daju mišljenja u postupku.",
+  "points": [
+   "Građenju, rekonstrukciji i drugim zahvatima u prostoru može se pristupiti samo na osnovu pravosnažnog odobrenja za građenje, osim u propisanim izuzecima (čl. 106). Za izuzetke, npr. održavanje i sanaciju postojeće građevine, izdaje se urbanistička saglasnost koja važi kao odobrenje, a samo za usko nabrojane zahvate ne treba ni ona (čl. 107).",
+   "Prvi korak je lokacijska informacija ako postoji detaljni plan (čl. 63), a urbanistička saglasnost ako ga nema (čl. 70). Urbanistička saglasnost važi godinu dana od pravosnažnosti i može se produžiti za još jednu (čl. 73).",
+   "Odobrenje izdaje općinski organ, a za građevine i zahvate od značaja za Kanton, na području dvije ili više općina ili sa znatnim uticajem na okoliš Kantona izdaje ga kantonalno Ministarstvo (čl. 64, 108). Uz zahtjev se prilaže i dokaz o pravu građenja (čl. 109).",
+   "Rješenje o odobrenju za građenje izdaje se u roku od 10 dana od prijema potpunog zahtjeva (čl. 110). Odobrenje prestaje važiti ako radovi ne počnu u roku od jedne godine od pravosnažnosti; može se produžiti za još jednu godinu, uz zahtjev najmanje 15 dana prije isteka (čl. 116).",
+   "Investitor prijavljuje početak građenja nadležnom organu i inspekciji najkasnije 8 dana prije početka radova (čl. 121). Građevina se može koristiti tek nakon tehničkog pregleda i odobrenja za upotrebu (čl. 129).",
+   "Inspektor može obustaviti građenje i zatvoriti gradilište ako se gradi bez odobrenja ili protivno njemu (čl. 155) i narediti uklanjanje o trošku investitora (čl. 156). Žalba na rješenje općinskog inspektora podnosi se Kantonalnoj upravi za inspekcijske poslove u roku od 8 dana i ne odgađa izvršenje, a protiv rješenja kantonalnog inspektora vodi se upravni spor u roku od 30 dana (čl. 162).",
+   "Investitor koji gradi bez odobrenja ili koristi građevinu bez odobrenja za upotrebu kažnjava se sa 5.000 do 15.000 KM kao pravna osoba, a odgovorna osoba sa 1.500 do 3.000 KM (čl. 169). Izgradnja bez odobrenja je i krivično djelo odgovorne osobe investitora: zatvor od tri mjeseca do jedne godine ili novčana kazna do 3.000 KM (čl. 164)."
+  ],
+  "forestry": [
+   "Šumsko zemljište je jedna od osnovnih namjena površina koja se utvrđuje na osnovu zakona i planskih dokumenata (čl. 8), a štiti se u skladu sa važećim Zakonom o šumama (čl. 18).",
+   "Gradi se u pravilu samo na građevinskom zemljištu; izuzetno je izvan njega moguće građenje koje to po svojoj prirodi traži, između ostalog radi istraživanja, iskorištavanja i uređivanja prostora prirodnih dobara, uključujući šume, i to na osnovu planskih dokumenata (čl. 11). Urbanistička saglasnost za takvo građenje izdaje se prema uslovima iz Prostornog plana Kantona ili općine (čl. 76).",
+   "Građevinom se smatraju i nasipi, iskopi i drugi objekti povezani s tlom kojima se mijenja izgled i način korištenja prostora (čl. 4). Šumski putevi se posebno ne pominju, pa prije gradnje treba kod nadležnog organa provjeriti koji je akt potreban; nema ih ni među zahvatima za koje nije potrebno odobrenje (čl. 107).",
+   "Šumskoprivredne osnove su dio dokumentacije koju nosilac pripreme plana mora dati onome ko plan izrađuje, a stavovi se usaglašavaju i s pravnim osobama nadležnim za šumarstvo; ko na zahtjev za podatke ne odgovori u roku od 30 dana, smatra se da je saglasan (čl. 48).",
+   "Kad organ u postupku izdavanja akta zatraži mišljenje ili uslove od javnog preduzeća, rok za odgovor je 15 dana, a ćutanje znači da posebnih uslova nema (čl. 64, 71). To važi i za ŠPD kad je kao javno preduzeće pozvan da se izjasni: za neodgovaranje u roku kazna je 5.000 do 15.000 KM, a za odgovornu osobu 1.500 do 3.000 KM (čl. 177)."
+  ],
+  "wood": [
+   "Za pogon za preradu drveta koji je na spisku objekata sa značajnim uticajem na okolinu potrebna je i okolinska dozvola; prilaže se uz zahtjev za lokacijsku informaciju ili urbanističku saglasnost (čl. 62).",
+   "Pogon se može staviti u rad, a rješenje za obavljanje djelatnosti izdati, tek nakon odobrenja za upotrebu (čl. 129). Ako tehnološki proces to traži, može se odobriti probni rad do 12 mjeseci, izuzetno produžen za još 12 (čl. 136).",
+   "Reviziji podliježu glavni projekti privrednih objekata, osim onih razvijene bruto površine do 600 m2 (čl. 93)."
+  ],
+  "caution": "Zakon nema posebne odredbe o gradnji šumskih puteva i vlaka niti o promjeni namjene šumskog zemljišta; za zaštitu tog zemljišta upućuje na Zakon o šumama (čl. 18). Osnova je prečišćeni tekst iz broja 8/25 (čl. 195), a prema izvoru su unesene i izmjene iz broja 8/26."
+ },
+ "fbih-zakon-o-eksproprijaciji": {
+  "overview": "Zakon FBiH uređuje uslove, postupak i naknadu za oduzimanje ili ograničenje vlasništva na nekretninama radi objekata i radova od javnog interesa. Obavezuje korisnike eksproprijacije, vlasnike nekretnina, općinske službe za imovinsko-pravne poslove i sudove koji određuju naknadu.",
+  "points": [
+   "Eksproprijacija je oduzimanje ili ograničenje vlasništva uz naknadu prema tržišnoj vrijednosti (čl. 2). Moguća je tek kad je utvrđen javni interes, a radovi moraju biti u skladu s planskim dokumentima (čl. 5).",
+   "Korisnik eksproprijacije mogu biti Federacija, kanton, grad, općina, javna preduzeća, njihova zavisna društva u 100% vlasništvu i javne ustanove (čl. 6).",
+   "Javni interes utvrđuje Vlada Federacije za dva ili više kantona, vlada kantona za dvije ili više općina, a općinsko vijeće za područje općine (čl. 14). O prijedlogu se odlučuje u roku od 60 dana (čl. 16), a prijedlog za eksproprijaciju može se podnijeti u roku od dvije godine od tog akta (čl. 21).",
+   "Prije prijedloga korisnik mora javnim oglasom pozvati vlasnike i pokušati sporazumno steći nekretninu (čl. 23). Sporazum je moguć do pravomoćnosti rješenja i ima snagu izvršne isprave (čl. 26).",
+   "Rješenje donosi općinska služba za upravu na čijoj je teritoriji nekretnina, nakon saslušanja vlasnika (čl. 27); o žalbi odlučuje Federalna uprava za geodetske i imovinsko-pravne poslove (čl. 19, 30).",
+   "Naknada je po pravilu druga odgovarajuća nekretnina (čl. 45), a ako je vlasnik ne prihvati ili je korisnik ne može osigurati, novac u visini tržišne vrijednosti (čl. 46). Ako sporazuma nema u roku od dva mjeseca od pravomoćnosti rješenja, spis ide sudu (čl. 62), koji naknadu određuje u vanparničnom postupku (čl. 64).",
+   "Posjed se u pravilu stiče pravomoćnošću rješenja, uz isplatu naknade ili predaju zamjenske nekretnine; za javnu infrastrukturu Vlada Federacije u hitnim slučajevima može dozvoliti raniji ulazak u posjed (čl. 31).",
+   "Raniji vlasnik može tražiti poništenje pravomoćnog rješenja ako korisnik u roku od tri godine nije izvršio znatnije radove (čl. 34)."
+  ],
+  "forestry": [
+   "Zemljište pod šumom ne procjenjuje se kao šuma: naknada je u visini one za najbliži pašnjak istog položaja (čl. 51). Drvna masa se naknađuje posebno (čl. 52).",
+   "Za zrelu ili približno zrelu šumu naknada je vrijednost drveta na panju, tj. vrijednost sortimenata po odbitku troškova proizvodnje. Za mlade sadnice, kod kojih bi eksploatacija koštala više od vrijednosti drvne mase, priznaju se stvarni troškovi nabavke, sađenja i uzgoja, a za ostala starija stabla koja nisu tehnički zrela vrijednost drveta uvećana za izgubljeni prirast (čl. 52).",
+   "To može pogoditi i državnu šumu kojom gazduje ŠPD: kad se za autocestu, brzu, magistralnu, regionalnu ili lokalnu cestu ekspropriše nekretnina u vlasništvu Federacije, kantona, grada, općine, javnog preduzeća ili ustanove, naknada za nju se ne plaća (čl. 12).",
+   "Eksproprijacijom se može ustanoviti i samo služnost na zemljištu (čl. 8), što može biti slučaj npr. s trasom voda kroz šumu. Tada naknada pokriva umanjenje tržišne vrijednosti nekretnine i nastalu štetu (čl. 56).",
+   "Zemljište se može privremeno zauzeti za pripremne radnje, ali ne duže od jedne godine (čl. 9), ili za radove na drugom zemljištu, najkasnije do završetka radova na glavnom objektu (čl. 36); naknada se određuje kao za zakup, u visini tržišne zakupnine (čl. 57, 58)."
+  ],
+  "wood": [
+   "Za obračun naknade važna je procjena sortimentne strukture, jer se vrijednost drveta na panju računa prema cijenama proizvedenih sortimenata umanjenim za troškove proizvodnje (čl. 52).",
+   "I za voćna stabla koja još nisu počela rađati može se odrediti naknada za tehničko drvo po mjerilima za šumsko drvo, ako raniji vlasnik posječena stabla ne zadrži (čl. 50)."
+  ],
+  "caution": "Zakon ne kaže ko, vlasnik ili korisnik šuma, prima naknadu za drvnu masu u državnoj šumi; to pitanje treba riješiti po propisima o šumama i ugovorima. Nakon pisanog obavještenja o prijedlogu za eksproprijaciju ulaganja u zemljište se ne naknađuju, osim onih neophodnih za korištenje (čl. 48)."
+ },
+ "fbih-zakon-o-poljoprivrednom-zemljistu": {
+  "overview": "Zakon FBiH o poljoprivrednom zemljištu uređuje upravljanje, zaštitu, korištenje, uređenje i raspolaganje poljoprivrednim zemljištem, evidencije, nadzor i kazne. Obavezuje vlasnike i korisnike, investitore koji mijenjaju namjenu te općine, kantone i Federaciju.",
+  "points": [
+   "Poljoprivredno zemljište su oranice, vrtovi, voćnjaci, vinogradi, livade, pašnjaci, ribnjaci, trstici, močvare i drugo zemljište najpogodnije za poljoprivredu; kultura se utvrđuje prema zemljišnoj knjizi, odnosno katastru, dok se ne dokaže suprotno (čl. 4).",
+   "Vlasnik i korisnik moraju zemljište koristiti i obrađivati na propisan način (čl. 37); ako vlasnik to ne može, dužan je osigurati korištenje zakupom ili drukčije, a ako ni to ne može, obavijestiti općinu najkasnije do 31. marta (čl. 42).",
+   "Zemljište od 1. do 4. bonitetne kategorije u planovima se utvrđuje isključivo kao poljoprivredno, od 5. do 6. samo izuzetno za ostale namjene, a od 7. do 8. prema potrebi i za druge; izuzetak za prve četiri kategorije su kapitalni objekti kad opći interes utvrdi vlada kantona i nema druge mogućnosti (čl. 48).",
+   "Promjena namjene traži usaglašenu prostorno-plansku dokumentaciju i poljoprivrednu saglasnost, koja se izdaje rješenjem nakon dokaza o uplati naknade, najkasnije 30 dana od zahtjeva (čl. 50).",
+   "Naknada za trajnu promjenu plaća se jednokratno, najmanje 20% tržišne vrijednosti obradivog zemljišta (5% za individualnu stambenu izgradnju), a za privremenu godišnje, najmanje 5%; plaća se i kad je namjena promijenjena suprotno propisima (čl. 51).",
+   "Ko prodaje poljoprivredno zemljište od 1. do 4. bonitetne kategorije mora ponudu uručiti općini, a ponuda važi 30 dana (čl. 102); općina utvrđuje redoslijed prvenstva kupovine, počevši od suvlasnika (čl. 103).",
+   "Državno poljoprivredno zemljište se ne može prodavati, nego se daje u zakup, koncesiju ili zamjenu (čl. 99); prodaja je moguća samo izuzetno, kad Parlament Federacije utvrdi opći interes (čl. 100).",
+   "Kazne za pravno lice su 10.000 do 15.000 KM, npr. za nepoljoprivredno korištenje bez saglasnosti ili onečišćenje, a za odgovorno lice 1.000 do 2.000 KM (čl. 138); za drugu grupu prekršaja 5.000 do 10.000 KM i 500 do 2.000 KM (čl. 139); za fizičko lice 500 do 1.500 KM (čl. 140)."
+  ],
+  "forestry": [
+   "Zakon ne propisuje kad je krčenje šume dozvoljeno, to treba provjeriti u propisima o šumama; kad se šumsko zemljište privede poljoprivrednoj proizvodnji, smatra se poljoprivrednim i uvrštava u jednu od njegovih kategorija (čl. 5).",
+   "Obrastanje šumskim raslinjem samo po sebi ne čini parcelu šumom: neobrađeno zemljište, zakorovljeno i obraslo samoniklim i šumskim raslinjem, s vegetacijskim ostatkom duže od dvije godine, definisano je kao zapušteno poljoprivredno (čl. 8), a kultura se vodi prema katastru ili zemljišnoj knjizi dok se ne dokaže suprotno (čl. 4).",
+   "Pošumljavanje poljoprivrednog zemljišta je trajna promjena namjene (čl. 8). Naknada se ne plaća za zemljište pod nagibom i male proizvodne sposobnosti ako je pošumljavanje odlukom propisalo kantonalno ministarstvo ili općinski organ, ili ga traži vlasnik (čl. 53).",
+   "Ako ŠPD za put, stovarište ili drugi objekt treba poljoprivrednu parcelu, korištenje ne smije početi prije uplate naknade (čl. 52), a prije radova investitor mora skinuti i deponovati plodni sloj tla (čl. 55); za privremeno zauzimanje treba ovjeren projekt rekultivacije (čl. 56).",
+   "Kod sječe i izvoza drveta uz njive i livade bitno je da se otpad od drveta ostavljen na poljoprivrednoj površini smatra onečišćenjem (čl. 8), koje se mora sanirati u roku od 60 dana od naloga inspekcije (čl. 25).",
+   "Pašnjakom se smatra i zemljište za ispašu koje se nalazi u šumskom kompleksu (čl. 58); državnim pašnjacima upravljaju kantoni (čl. 59), koji im utvrđuju i granice (čl. 61). Na pašnjacima iznad gornje granice šume kanton određuje rokove ispaše (čl. 65)."
+  ],
+  "caution": "Zakon nema postupak za sporne međe između šume i poljoprivrednog zemljišta; međe spominje samo kroz održavanje i krčenje (čl. 35, 82). Za pašnjake se tekst razilazi: obaveza obavještavanja nastaje nakon jedne godine nekorištenja (čl. 66), a kazna je propisana za više od dvije godine (čl. 139)."
+ },
+ "fbih-zakon-o-cestama": {
+  "overview": "Zakon o cestama FBiH uređuje razvrstavanje, upravljanje, gradnju, održavanje, zaštitu i finansiranje javnih cesta te nadzor i kazne. Obavezuje upravitelje cesta, ali i prijevoznike, one koji utovaruju teret, investitore priključaka i vlasnike zemljišta uz cestu.",
+  "points": [
+   "Javne ceste su autoceste, brze, magistralne, regionalne i lokalne te saobraćajnice u naseljima; sve ostale su nerazvrstane (čl. 2).",
+   "Magistralnim cestama upravljaju Ceste FBiH, regionalnim javne kantonalne ustanove za ceste, a lokalnim cestama i gradskim ulicama općinski ili gradski organi (čl. 13).",
+   "Zaštitni pojas mjeri se od vanjskog ruba cestovnog pojasa i u pravilu je sa svake strane širok: autocesta 40 m, brza 30 m, magistralna 20 m, regionalna 10 m, lokalna 5 m; za građenje u njemu treba prethodna saglasnost, odnosno odobrenje upravitelja ceste (čl. 58).",
+   "Vozilo koje, prazno ili s teretom, prelazi dozvoljenu težinu, osovinski pritisak ili dimenzije obavlja vanredni prijevoz i mora imati odobrenje; ono se izdaje samo za nedjeljiv teret koji se ne može prevesti drugim sredstvima (čl. 54). Troškove snosi podnosilac zahtjeva (čl. 55).",
+   "Priključak ili prilaz na javnu cestu, osim autoceste i brze ceste, može se izvesti samo uz odobrenje upravitelja ceste, a trošak snosi investitor (čl. 60). Ako je izgrađen bez odobrenja ili suprotno uvjetima, upravitelj može nedostatke otkloniti o trošku investitora ili izvođača ili prijaviti inspekciji (čl. 62).",
+   "Upravitelj ceste naknađuje štetu od nezgode nastalu zbog nedostatka na cesti korisniku koji se pridržavao saobraćajnih i tehničkih propisa; nedostatak utvrđuje komisija upravitelja, nadležnog MUP-a i preduzeća koje održava cestu (čl. 20).",
+   "Kazne: 1.500 do 15.000 KM za pravno lice, npr. za neplaćanje naknade za prekomjernu upotrebu ceste (čl. 105); 1.000 do 10.000 KM za vanredni prijevoz bez odobrenja, nedozvoljen utovar ili zabranjene radnje na cesti (čl. 106); u oba slučaja 500 do 3.000 KM za odgovorno lice (čl. 105, 106), a 200 do 1.500 KM za fizičko lice (čl. 107)."
+  ],
+  "forestry": [
+   "Šumske ceste zakon izričito ne spominje. Put pristupačan većem broju korisnika može biti nerazvrstana cesta, a njeno korištenje, održavanje i zaštitu uređuje gradski ili općinski propis u skladu s ovim zakonom (čl. 4).",
+   "Ako ŠPD spaja šumski put na javnu cestu, treba odobrenje upravitelja (čl. 60). Kad se nova ili rekonstruisana cesta ukršta ili priključuje na postojeću cestu s makadamskim kolovozom, ta cesta mora od mjesta ukrštanja ili priključenja imati savremeni zastor najmanje 20 m, o trošku investitora (čl. 34).",
+   "Zabranjeno je iznositi blato na cestu, po njoj vući balvane, spuštati drvo niz kosine nasipa i usjeka te deponovati materijal uz cestu ako se time može oštetiti cesta, povećati trošak održavanja ili ugroziti saobraćaj (čl. 67).",
+   "U zaštitnom pojasu nije dopuštena sječa šume ako narušava stabilnost kosina (čl. 67). Za rušenje drveća koje ugrožava saobraćaj upravitelj može dati odobrenje; ono nije potrebno ako je drvo već palo na cestu i neposredno ugrozilo sigurnost (čl. 70).",
+   "Vlasnik, korisnik ili posjednik zemljišta mora na zahtjev upravitelja ukloniti drveće i grmlje koje smanjuje preglednost, inače se to radi o njegovom trošku (čl. 65). Vlasnik drveća od čijeg oštećenja prijeti neposredna opasnost za cestu mora o tome obavijestiti upravitelja i nadležne organe i oštećenje otkloniti u što kraćem roku (čl. 70).",
+   "Vozila guseničari smiju na cestu sa savremenim zastorom samo ako gusjenice imaju obloge s ravnim površinama ili druge odgovarajuće obloge (čl. 53)."
+  ],
+  "wood": [
+   "Dozvoljenih dimenzija, ukupne mase i osovinskog opterećenja mora se pridržavati i onaj kod koga se vozilo utovaruje, dakle i ŠPD ili pilana kad tovare kamion (čl. 54); za nedozvoljen utovar predviđena je kazna 1.000 do 10.000 KM (čl. 106).",
+   "Vozilo s prekoračenjem bez odobrenja isključuje se iz saobraćaja skidanjem tablica i oduzimanjem saobraćajne dozvole; vožnja se nastavlja nakon plaćanja naknade i pribavljenog odobrenja ili usklađivanja mase i osovinskog opterećenja. Isto isključenje slijedi ako vozač odbije kontrolu (čl. 56).",
+   "Ako se utvrdi da redovan prijevoz drveta predstavlja prekomjernu upotrebu javne ceste, onaj zbog čije djelatnosti do nje dolazi plaća naknadu; mjerila uzimaju u obzir djelatnost, učestalost prijevoza i opterećenje ceste (čl. 57)."
+  ],
+  "caution": "Konkretne granice mase, osovinskog opterećenja i dimenzija nisu u ovom zakonu; uvjete i postupak vanrednog prijevoza uređuje pravilnik (čl. 54). Pogledajte i kantonalni propis o cestama, jer su kantoni bili dužni uskladiti svoje zakone s ovim (čl. 112)."
+ },
+ "fbih-krivicni-zakon": {
+  "overview": "Krivični zakon FBiH uređuje opća pravila krivične odgovornosti i krivična djela iz nadležnosti Federacije, uključujući odgovornost pravnih osoba. Važi za svakoga; ovdje su izdvojena djela bitna za šumarsko preduzeće i njegove zaposlenike.",
+  "points": [
+   "Službena osoba je i ovlaštena osoba u privrednom društvu ili drugoj pravnoj osobi kojoj je propisom povjereno obavljanje javnih ovlaštenja; odgovorna osoba je ona kojoj je u pravnoj osobi povjeren krug poslova upravljanja imovinom, rukovođenja ili nadzora (čl. 2).",
+   "Nužna odbrana nije krivično djelo ako je neophodna da se odbije istovremen ili direktno predstojeći protivpravni napad i ako je srazmjerna napadu; prekoračenje se može blaže kazniti, a kod jake razdraženosti ili straha i osloboditi kazne (čl. 26).",
+   "Zloupotreba položaja ili ovlaštenja: 6 mjeseci do 5 godina zatvora; 1 do 10 godina ako korist prelazi 10.000 KM; najmanje 3 godine ako prelazi 50.000 KM (čl. 383). Isti rasponi i pragovi važe za pronevjeru u službi (čl. 384). Nesavjestan rad u službi, uključujući propuštanje nadzora: 3 mjeseca do 5 godina ako je teško povrijeđeno pravo drugog ili šteta prelazi 1.000 KM, a 1 do 10 godina ako šteta prelazi 10.000 KM (čl. 387).",
+   "Primanje dara da se učini nedopušteno ili propusti obavezno: 1 do 10 godina; za radnju koja je ionako dužnost: 6 mjeseci do 5 godina (čl. 380). Davanje: 6 mjeseci do 5 godina, odnosno novčana kazna ili zatvor do 3 godine; ko je mito dao na zahtjev i prijavio prije otkrivanja može biti oslobođen kazne (čl. 381).",
+   "Krivotvorenje isprave: novčana kazna ili zatvor do 3 godine, a za javnu ispravu ili knjigu koja se po zakonu mora voditi 3 mjeseca do 5 godina (čl. 373). Kad službena ili odgovorna osoba unese ili ovjeri neistinit podatak u službenu ili poslovnu ispravu: 6 mjeseci do 5 godina (čl. 389).",
+   "Krađa: novčana kazna ili zatvor do 3 godine, a za stvar male vrijednosti do 6 mjeseci (čl. 286). Teška krađa, npr. obijanjem ili stvari velike vrijednosti: 6 mjeseci do 5 godina; u sastavu grupe ljudi ili s oružjem ili opasnim oruđem ponesenim radi djela: 1 do 8 godina (čl. 287).",
+   "Pravna osoba odgovara za djelo učinjeno u njeno ime, za njen račun ili u njenu korist, između ostalog kad su rukovodeći ili nadzorni organi propustili dužni nadzor nad zakonitošću rada zaposlenika (čl. 128). Opći raspon novčane kazne za pravne osobe je 5.000 do 5.000.000 KM (čl. 136).",
+   "Uskraćivanje prava iz radnog odnosa (plaća, radno vrijeme, odmor i sl.): novčana kazna ili zatvor do 1 godine (čl. 280). Neovlašteno odavanje poslovne tajne: 3 mjeseca do 3 godine (čl. 254). Službena ili odgovorna osoba mora prijaviti krivično djelo za koje sazna u službi ako je za njega moguća kazna zatvora od 5 godina ili teža (čl. 345)."
+  ],
+  "forestry": [
+   "Pustošenje šuma: protivpropisna sječa ili krčenje, podbjeljivanje stabala ili drugo pustošenje kažnjava se zatvorom do 1 godine, a u zaštićenoj šumi, nacionalnom parku ili drugoj šumi posebne namjene do 3 godine (čl. 315). Šumska krađa: obaranje stabala radi krađe preko 2 m³ kažnjava se zatvorom do 3 godine; 1 do 5 godina ako je cilj prodaja, ako je oboreno preko 5 m³ ili je djelo u zaštićenoj šumi, nacionalnom parku ili drugoj šumi posebne namjene (čl. 316).",
+   "Šumski požar sa štetom velikih razmjera ili više požara istovremeno: 1 do 8 godina; požar u zaštićenoj šumi, nacionalnom parku ili drugoj šumi posebne namjene: 2 do 12 godina. Iz nehata: novčana kazna ili zatvor do 2, odnosno do 3 godine (čl. 317). Ko prijavom ili na drugi način ne preduzme mjere da se otkloni požar opasan za ljude ili veću imovinu, a mogao je bez opasnosti za sebe ili drugog: novčana kazna ili zatvor do 1 godine (čl. 331).",
+   "Protuzakoniti lov (npr. u lovostaju na divljač u većem broju ili veće vrijednosti, ili na zaštićenu vrstu): novčana kazna ili zatvor do 1 godine; zabranjenim sredstvima ili masovnim uništavanjem: 3 mjeseca do 3 godine. Divljač i sredstva se oduzimaju (čl. 319).",
+   "Ko silom ili prijetnjom neposredne upotrebe sile spriječi službenu osobu u službenoj radnji: 3 mjeseca do 3 godine; 6 mjeseci do 5 godina ako je osoba uvrijeđena, zlostavljana ili lahko ozlijeđena ili se prijetilo oružjem (čl. 358). Čuvara šuma ovo štiti ako u konkretnom poslu ima svojstvo službene osobe (čl. 2). Posebno djelo napada odnosi se na poslove javne sigurnosti i čuvanja javnog reda (čl. 359).",
+   "Zaštita na radu: odgovorna osoba koja ne provede propisane mjere kažnjava se novčano ili zatvorom do 1 godine (čl. 285). Ako zbog nepostavljenih ili neispravnih zaštitnih naprava ili kršenja pravila zaštite nastane opasnost za život ili veću imovinu: 3 mjeseca do 5 godina (čl. 325), a ako nastupi smrt: 1 do 12 godina, kod nehata 1 do 8 godina (čl. 328).",
+   "Ko u vrijeme opasnosti od bolesti i štetočina koje mogu ugroziti biljni svijet ne postupi po naredbi nadležnog organa: zatvor do 1 godine, a uz znatnu štetu do 3 godine (čl. 310). Onečišćenje okoliša koje na širem području može ugroziti opstanak šuma: 3 mjeseca do 5 godina, iz nehata novčana kazna ili zatvor do 1 godine (čl. 303)."
+  ],
+  "wood": [
+   "Pri otkupu drveta koje bi moglo biti bespravno posječeno: ko kupi, pribavi, prikrije ili proda stvar za koju zna da potiče iz krivičnog djela: novčana kazna ili zatvor do 3 godine; ako nije znao, a po okolnostima je mogao znati: novčana kazna ili zatvor do 6 mjeseci (čl. 300).",
+   "Trgovina bez ovlaštenja robom nabavljenom radi prodaje u vrijednosti preko 10.000 KM ili u većem obimu: 3 mjeseca do 3 godine; 6 mjeseci do 5 godina ako korist prelazi 30.000 KM, postoji mreža preprodavača ili je promet robe zabranjen ili ograničen. Roba se oduzima (čl. 267).",
+   "Neistinit podatak, izostavljen važan podatak ili ovjera neistinitog sadržaja u poslovnim knjigama i ispravama koje se moraju voditi, što može obuhvatiti i propisanu prateću dokumentaciju za drvo: novčana kazna ili zatvor do 3 godine (čl. 261)."
+  ],
+  "caution": "Rezime ne obuhvata cijeli zakon, nego izbor djela. Koje je djelo u pitanju i da li je zaposlenik ŠPD službena ili odgovorna osoba, cijeni se u svakom slučaju prema definicijama i ovlaštenjima (čl. 2). Pronevjera u službi traži stvari povjerene u službi ili na radu „u institucijama u Federaciji”, pa primjenu na javno preduzeće treba provjeriti (čl. 384)."
+ },
+ "fbih-zakon-o-penzijskom-osiguranju": {
+  "overview": "Uređuje obavezno i dobrovoljno penzijsko i invalidsko osiguranje u FBiH: ko je osiguran, šta ulazi u staž, uslove za starosnu, invalidsku i porodičnu penziju, te prava kod povrede na radu i profesionalne bolesti. Obavezuje osiguranike, poslodavce kao obveznike uplate doprinosa i Federalni zavod za penzijsko i invalidsko osiguranje (čl. 1, 2, 128).",
+  "points": [
+   "Starosna penzija: 65 godina života i najmanje 15 godina staža osiguranja (ili najmanje 20 godina penzijskog staža), ili 40 godina staža osiguranja bez obzira na godine života (čl. 40).",
+   "Prijevremena penzija je prelazni izuzetak s uslovima koji rastu svake godine. Muškarci: u 2026. godini 64 godine i 6 mjeseci života i 39 godina i 6 mjeseci staža osiguranja, i to je posljednja godina na listi. Žene: u 2026. godini 59 godina i 6 mjeseci života i 34 godine i 6 mjeseci staža, u 2027. godini 60 godina života i 35 godina staža, a lista ide do 2036. godine (čl. 142, 143).",
+   "Prijevremeni odlazak smanjuje penziju: za svaki mjesec prije 65. godine života penzija se umanjuje za 0,333333 %. Za svaki mjesec kasnijeg odlaska poslije 65. godine uvećava se za 0,166666 % (čl. 145, 146).",
+   "Povreda na radu je i povreda na redovnom putu od stana do mjesta rada i nazad. Ne priznaje se, između ostalog, ako je nastala namjerno ili iz krajnje nepažnje radnika, zbog pijanstva, više sile, isključive odgovornosti trećeg lica ili namjernog nekorištenja zaštitne opreme; u sporu o tome dokazuje poslodavac (čl. 49).",
+   "Profesionalna bolest je bolest nastala u toku osiguranja zbog dužeg neposrednog uticaja procesa i uslova rada; listu bolesti, radnih mjesta i uslova propisuje Federalno ministarstvo rada i socijalne politike (čl. 33, 50, 51).",
+   "Invalidska penzija traži utvrđenu I. kategoriju invalidnosti (gubitak radne sposobnosti). Ako je uzrok povreda na radu ili profesionalna bolest, dužina staža nije bitna i penzija se računa kao za 40 godina staža osiguranja; kod povrede van rada ili bolesti staž mora pokrivati najmanje jednu trećinu radnog vijeka (čl. 48, 58, 62).",
+   "Naknada za fizičku onesposobljenost pripada ako je onesposobljenost najmanje 30% i nastala je zbog povrede na radu ili bolesti uzrokovane radom; iznosi od 18% do 60% propisane osnove, zavisno od stepena (čl. 67).",
+   "Rok za zahtjev je bitan: starosna penzija teče od prvog dana nakon prestanka osiguranja ako se zahtjev podnese u roku od tri mjeseca; kasniji zahtjev vrijedi od dana podnošenja i tri mjeseca unazad. Isti rok od tri mjeseca vrijedi i za invalidsku i porodičnu penziju (čl. 106, 107, 108)."
+  ],
+  "forestry": [
+   "Staž s uvećanim trajanjem moguć je za naročito teška, opasna i po zdravlje štetna radna mjesta, uz dodatno plaćen doprinos i uvećanje od najviše 50%. Zakon ne nabraja zanimanja: da li je obuhvaćeno mjesto sjekača ili drugog radnika u šumi zavisi od pravilnika ministarstva, odnosno posebnog zakona (čl. 30, 31, 33, 34).",
+   "Ako radno mjesto nije u pravilniku, prijedlog mogu dati poslodavac, inspektor rada ili sindikat, uz analizu i mišljenje ovlaštene stručne organizacije i nadležnog organa nadzora. Priznata mjesta idu na reviziju najkasnije u roku od pet godina; ako se revizija ne pokrene na vrijeme, uvećano računanje prestaje (čl. 33, 35).",
+   "Radniku s uvećanim stažem starosna granica za penziju snižava se za ukupno uvećanje staža, ali najviše do 45 godina života (čl. 41, 42).",
+   "Radnik s promijenjenom radnom sposobnošću (II. kategorija) ima pravo na raspored na drugo odgovarajuće radno mjesto, prekvalifikaciju ili dokvalifikaciju (do navršenih 55 godina života) i naknadu plaće. Ta prava obezbjeđuje poslodavac kod kojeg je radio kad je invalidnost nastala, a naknada razlike zbog manje plaće pripada samo ako je uzrok povreda na radu ili profesionalna bolest (čl. 39, 52, 53, 54, 55).",
+   "Obaveze poslodavca: status osiguranika stiče se prijavom u Jedinstveni sistem Porezne uprave, a prestaje odjavom. Osigurani su i radnici na privremenim i povremenim poslovima, a učenike i studente na praksi treba prijaviti za slučaj povrede na radu. Kazna za poslodavca je 2.000 do 10.000 KM, a za odgovorno lice 500 do 2.000 KM (čl. 11, 16, 17, 18, 138).",
+   "Ako je invalidnost, tjelesno oštećenje ili smrt radnika posljedica toga što poslodavac nije proveo propisane mjere zaštite na radu, Zavod od poslodavca može tražiti naknadu štete, obračunatu prema visini penzije ili naknade i očekivanom trajanju tog prava (čl. 132, 133).",
+   "Rad na sezonskim poslovima s radnim vremenom dužim od punog preračunava se na puno radno vrijeme, ali staž s efektivnim trajanjem ne može preći 12 mjeseci u kalendarskoj godini (čl. 26, 29)."
+  ],
+  "caution": "Neslužbeni prečišćeni tekst. Lista za prijevremenu penziju muškaraca završava s 2026. godinom, pa za kasnije godine provjeri važeći tekst i uslove kod Zavoda. Stope i rokovi uplate doprinosa nisu u ovom zakonu nego u posebnom zakonu (čl. 126)."
+ },
+ "fbih-zakon-o-vijecu-zaposlenika": {
+  "overview": "Uređuje kako radnici biraju vijeće zaposlenika, šta ono radi i kada ga poslodavac mora informisati, konsultovati ili pribaviti njegovu saglasnost. Ne odnosi se na vojsku, policiju, organe uprave i službe za upravu (čl. 1, 2).",
+  "points": [
+   "Vijeće se formira na prijedlog sindikata ili najmanje 20% zaposlenih; ima od tri do devet članova, a mandat traje tri godine (čl. 3, 4, 8).",
+   "Izbori su neposredni i tajni, a važeći su ako je glasalo više od polovine svih zaposlenih; troškove snosi poslodavac. Birati i biti birani ne mogu članovi uprave, upravnog i nadzornog odbora i njihovih porodica, ni zaposlenici ovlašteni da zastupaju poslodavca prema zaposlenima (čl. 7, 8, 15).",
+   "Poslodavac najmanje svakih šest mjeseci informiše vijeće o rezultatima poslovanja, razvojnim planovima, promjenama plaća, zaštiti na radu i drugim pitanjima važnim za zaposlenike (čl. 22).",
+   "Konsultacija je obavezna prije važnih odluka: pravilnik o radu, plan zapošljavanja, premještaj i otkaz, zaštita na radu, nova tehnologija, plan godišnjih odmora, raspored radnog vremena i noćni rad (čl. 23).",
+   "Podaci o namjeravanoj odluci dostavljaju se vijeću najmanje 30 dana prije donošenja, a vijeće ima sedam dana za primjedbe; šutnja znači da primjedbi nema. Odluka donesena bez obavezne konsultacije je ništavna (čl. 24, 25).",
+   "Prethodna saglasnost vijeća potrebna je za otkaz članu vijeća, radniku s promijenjenom radnom sposobnošću ili neposrednom opasnošću od invalidnosti, radniku starijem od 55 i ženi starijoj od 50 godina, te za prikupljanje i davanje podataka o zaposleniku trećim licima. Ako se vijeće pisano ne izjasni u roku od 10 dana, smatra se da je saglasno; ako odbije, odlučuje arbitraža (čl. 26).",
+   "Vijeće može s poslodavcem zaključiti pisani sporazum koji neposredno važi za sve zaposlenike, ali ne o plaćama, trajanju radnog vremena i pitanjima iz kolektivnog ugovora, osim ako ga strane kolektivnog ugovora za to ovlaste (čl. 27).",
+   "Ako vijeće nije formirano, njegove obaveze i ovlaštenja ima sindikat (čl. 31)."
+  ],
+  "forestry": [
+   "Preduzeće s više organizacionih jedinica izvan sjedišta (npr. šumarije) može imati više vijeća; tada se formira i glavno vijeće od njihovih predstavnika, čiji se sastav i ovlaštenja uređuju sporazumom s poslodavcem (čl. 6).",
+   "Uprava prije odluke o rasporedu radnog vremena, premještaju, mjerama zaštite na radu ili uvođenju nove tehnologije treba računati na rok od 30 dana za dostavu podataka vijeću, inače rizikuje ništavnost odluke (čl. 23, 24, 25).",
+   "Vijeće prati uplatu doprinosa za penzijsko, zdravstveno i osiguranje od nezaposlenosti i ima pravo uvida u dokumentaciju (čl. 28).",
+   "Član vijeća može raditi za vijeće do šest radnih sati sedmično, uz naknadu najmanje u visini svoje plaće; poslodavac osigurava prostor i uslove za rad. Poslovnu tajnu član čuva i godinu dana nakon isteka mandata (čl. 33, 34, 36, 37).",
+   "Kazna za poslodavca je 1.000 do 7.000 KM, a za odgovorno lice 200 do 1.000 KM, npr. ako onemogući formiranje vijeća, ne informiše ga, ne konsultuje ili ne pribavi saglasnost; nadzor vrši inspekcija rada (čl. 38, 39)."
+  ],
+  "caution": "Zakon je stariji od važećeg Zakona o radu i s njim se ne poklapa u svemu. Ovdje je prag najmanje 15 zaposlenih (čl. 2), a čl. 119 Zakona o radu traži najmanje 30 radnika. Kod kolektivnog otkaza ovdje je uslov više od 10% zaposlenika, ali najmanje pet (čl. 23), a čl. 109 Zakona o radu veže obavezu za najmanje pet radnika u naredna tri mjeseca kod poslodavca s više od 30 radnika. Provjeri oba propisa."
+ },
+ "fbih-zakon-o-strajku": {
+  "overview": "Uređuje pravo zaposlenika na štrajk, najavu i uslove štrajka, poslove koji se ne smiju prekidati i pravo poslodavca da isključi zaposlenike s rada. Za vojsku, unutrašnje poslove, organe uprave i službe za upravu predviđen je poseban zakon (čl. 1).",
+  "points": [
+   "Štrajk poziva i provodi sindikat radi zaštite ekonomskih i socijalnih prava svojih članova, u skladu sa zakonom, pravilima sindikata o štrajku i kolektivnim ugovorom (čl. 2).",
+   "Učešće je slobodna odluka zaposlenika. Organizovanje zakonitog štrajka i učešće u njemu nije povreda ugovora o radu (čl. 3).",
+   "Štrajk se najavljuje poslodavcu pisano, najkasnije deset dana prije početka, s razlozima, mjestom, danom i vremenom početka; istovremeno se obavještava nadležno ministarstvo unutrašnjih poslova (čl. 4).",
+   "Sindikat i poslodavac, na prijedlog poslodavca, sporazumom utvrđuju poslove koji se ne mogu prekidati i broj ljudi koji rade. Ako se ne dogovore u roku od pet dana, odlučuje arbitraža, također u roku od pet dana; sindikat sporazum objavljuje najkasnije na dan najave štrajka (čl. 5).",
+   "Štrajk ne može početi prije završetka mirenja ili drugog dogovorenog načina mirnog rješavanja spora; mirenje traje najviše pet dana od dostave zahtjeva mirovnom vijeću (čl. 6).",
+   "Poslodavac može isključiti s rada samo zaposlenike koji ne štrajkuju, i to kao odgovor na započeti štrajk: najranije osam dana od početka, najviše polovinu broja štrajkača i najduže do kraja štrajka, uz uplatu doprinosa na osnovicu najniže plaće (čl. 7).",
+   "Za vrijeme zakonitog štrajka poslodavac ne može zaposliti nove ljude kao zamjenu za štrajkače, a plaću štrajkaču može smanjiti srazmjerno vremenu štrajka (čl. 8, 9).",
+   "O zahtjevu poslodavca da se zabrani nezakonit štrajk i zahtjevu sindikata da se zabrani nezakonito isključenje odlučuje općinski sud prema sjedištu poslodavca u roku od pet dana. Kazna za sindikat je 500 do 2.500 KM, za poslodavca 1.000 do 5.000 KM, a za odgovorno lice kod poslodavca 200 do 1.000 KM (čl. 10, 11, 12, 13, 14)."
+  ],
+  "forestry": [
+   "Zakon ne spominje šumarstvo među primjerima, ali se sporazumom mogu odrediti poslovi radi osiguranja imovine i sprečavanja ugrožavanja života. Na tom osnovu bi se u ŠPD moglo dogovoriti da se npr. čuvanje šuma ne prekida, bez onemogućavanja ili ograničavanja prava na štrajk (čl. 5).",
+   "Poslovi koji se ne prekidaju mogu se unaprijed urediti kolektivnim ugovorom, pa se o njima ne mora pregovarati tek kad je štrajk na pomolu (čl. 5).",
+   "Uprava ne smije onemogućiti rad na dogovorenim poslovima koji se ne prekidaju ni dovesti nove radnike umjesto štrajkača; oboje je prekršaj (čl. 8, 14).",
+   "Za štrajk upozorenja do dva sata pravila ovog zakona ne važe, osim obaveze sindikata da objavi sporazum o poslovima koji se ne prekidaju (čl. 2, 5)."
+  ],
+  "caution": "Zakon upućuje na mirenje iz starog Zakona o radu (Sl. novine FBiH 43/99) (čl. 6). Odredbe o mirenju u važećem Zakonu o radu prestale su važiti; zamijenio ih je Zakon o mirnom rješavanju radnih sporova FBiH (Sl. novine FBiH 49/21), pa postupak i rokove mirenja provjeri tamo."
+ },
+ "bih-zakon-o-zabrani-diskriminacije": {
+  "overview": "Okvirni zakon BiH o jednakom postupanju: određuje šta je diskriminacija, uključujući uznemiravanje, mobing i viktimizaciju, te kako se štiti pred Ombudsmenom i sudom. Obavezuje sve javne organe i sva pravna i fizička lica, u javnom i privatnom sektoru (čl. 1, 2, 4, 18).",
+  "points": [
+   "Diskriminacija je različito postupanje zbog npr. etničke pripadnosti, vjere, spola, starosti, invaliditeta, političkog uvjerenja ili članstva u sindikatu, koje ugrožava ravnopravno uživanje prava. Može biti neposredna ili posredna, kad naizgled neutralno pravilo nekoga stavlja u lošiji položaj (čl. 2, 3).",
+   "Mobing je ponavljanje nefizičkog uznemiravanja na radnom mjestu koje ponižava žrtvu, a svrha ili posljedica mu je pogoršanje radnih uslova ili profesionalnog statusa. Zabranjeni su i uznemiravanje, seksualno uznemiravanje, segregacija i izdavanje naloga ili poticanje na diskriminaciju (čl. 4).",
+   "Teret dokazivanja: kad osoba dostupnim dokazima učini vjerovatnim da je do diskriminacije došlo, druga strana mora dokazati da nije. To ne važi u prekršajnim i krivičnim postupcima (čl. 15).",
+   "Tužbom se može tražiti utvrđivanje diskriminacije, njena zabrana ili otklanjanje, naknada materijalne i nematerijalne štete i objava presude u medijima na trošak tuženog (čl. 12).",
+   "Rok za tužbu je tri godine od saznanja za povredu, a najviše pet godina od povrede. Kod kontinuirane diskriminacije računa se od posljednje radnje, a kod sistemske rokovi se ne računaju. Revizija je uvijek dozvoljena, u roku od tri mjeseca od uručenja drugostepene presude (čl. 13).",
+   "Sud može i prije tužbe odrediti mjeru osiguranja ako je povreda vjerovatna i ako je mjera potrebna da se spriječi teška povreda prava, nenadoknadiva šteta ili nasilje; postupci su hitni (čl. 11, 14).",
+   "Žalba se može podnijeti i Ombudsmenu za ljudska prava BiH, koji daje mišljenja i preporuke i može predložiti medijaciju. Tražene podatke i dokumente treba mu dostaviti najkasnije u roku od 30 dana (čl. 7).",
+   "Kazne za diskriminaciju: pravno lice 1.500 do 5.000 KM, odgovorno lice 700 do 1.500 KM, fizičko lice 550 do 1.500 KM. Ako se ne postupi po preporuci Ombudsmena ili nalogu suda, kazne su veće, za pravno lice do 10.000 KM (čl. 19)."
+  ],
+  "forestry": [
+   "Zakon važi za zapošljavanje, radne uslove, naknade, napredovanje, obuku i otpuštanje, pa ŠPD mora jednako postupati prema kandidatima na oglasu i prema svim radnicima, od sječe do uprave (čl. 2, 6).",
+   "Javna tijela i ostale pravne osobe dužni su u svojim aktima urediti jednako postupanje i osigurati efikasne interne procedure zaštite od diskriminacije. To se odnosi i na ŠPD kao pravno lice (čl. 24).",
+   "Zabranjeno je loše postupanje prema onome ko je u dobroj vjeri prijavio diskriminaciju, svjedočio ili odbio diskriminatorni nalog. Kazna za pravno lice je 1.000 do 10.000 KM, a za odgovorno lice 1.000 do 3.500 KM, odnosno 2.000 do 7.000 KM ako je postupilo s namjerom (čl. 18, 21).",
+   "Radniku s invaliditetom poslodavac prema potrebi prilagođava uslove da može raditi, napredovati i učestvovati u obuci, osim ako je teret nesrazmjeran; u sporu o propuštenom prilagođavanju dokazuje druga strana (čl. 5, 15).",
+   "Uslov vezan za lično obilježje, npr. starosnu dob, dopušten je kad ga zbog prirode posla stvarno traži konkretno radno mjesto, cilj je legitiman, a mjera srazmjerna (čl. 5)."
+  ],
+  "caution": "Rok od tri, odnosno pet godina odnosi se na tužbu po ovom zakonu (čl. 13). Zakon o radu FBiH ima poseban i mnogo kraći put: po čl. 12 Zakona o radu zaštita se od poslodavca traži u roku od 15 dana od saznanja, poslodavac ima 15 dana da udovolji, a zatim teče rok od 30 dana za tužbu. Kod neusaglašenosti s drugim zakonima, u postupcima po ovom zakonu primjenjuje se ovaj zakon (čl. 24)."
+ },
+ "fbih-zakon-o-finansijskom-poslovanju": {
+  "overview": "Uređuje finansijsku disciplinu u FBiH: obaveze uprave i nadzornog odbora za likvidnost i kapital, rokove plaćanja između firmi i prema javnom sektoru, posljedice kašnjenja i postupanje kod nelikvidnosti. Obavezuje poduzetnike i subjekte javnog prava, a ne odnosi se na banke, osiguranja i druge finansijske institucije (čl. 1, 2, 3).",
+  "points": [
+   "Uprava mora osigurati da društvo može platiti sve dospjele obaveze, pratiti rizike i planirati novčane prilive i odlive; nadzorni odbor nadzire likvidnost i poduzima mjere kad je nema (čl. 4, 5, 6, 7).",
+   "Kapital je neadekvatan kad gubitak tekuće godine zajedno s prenesenim gubicima dostigne polovinu osnovnog kapitala. Uprava tada u roku od osam dana analizira uzroke i predlaže mjere, odmah saziva skupštinu, a mjere provodi u roku od 90 dana; nadzorni odbor daje mišljenje u roku od osam dana (čl. 8, 9).",
+   "Rok plaćanja između poduzetnika može se ugovoriti do 60 dana. Duži, najviše 360 dana, samo pisano i uz bankarsku garanciju ili avaliranu mjenicu. Ako rok nije ugovoren, plaća se u roku od 30 dana, bez opomene (čl. 11).",
+   "Kad je dužnik subjekt javnog prava, rok je do 60 dana, izuzetno najviše 90 dana, a bez ugovorenog roka 30 dana. Rok po pravilu teče od prijema računa (čl. 11, 12).",
+   "Za kašnjenje povjeriocu bez opomene pripadaju zatezna kamata i posebna naknada od 100 KM, pored prava na naknadu štete. Ugovorna odredba kojom se to pravo isključuje ili ograničava je ništavna (čl. 13, 14, 15).",
+   "Poduzetnik je nelikvidan ako više od 60 dana kasni s kratkoročnim obavezama većim od 20% iznosa kratkoročnih obaveza iz zadnjeg godišnjeg izvještaja, ili više od 30 dana s plaćama i pripadajućim porezima i doprinosima (čl. 17).",
+   "U nelikvidnosti su dozvoljena plaćanja nužna za redovno poslovanje (npr. roba i usluge, plaće, porezi i doprinosi), a zabranjeni su npr. zajmovi, isplata dobiti, kupovina putničkih automobila i troškovi reprezentacije. Finansijsko restrukturiranje mora početi u roku od 60 dana (čl. 18).",
+   "Kazna za neplaćanje u roku ili kršenje pravila o nelikvidnosti je 5.000 do 15.000 KM za poduzetnika i 1.500 do 3.000 KM za odgovorno lice. Subjekt javnog prava za neplaćanje u roku plaća isto toliko (čl. 24, 25)."
+  ],
+  "forestry": [
+   "Ako se ŠPD smatra poduzetnikom (pravno lice koje na tržištu prodaje proizvode radi dobiti), njegovi ugovori s drugim firmama podliježu roku do 60 dana. Privredna društva koja odgovaraju definiciji poduzetnika nisu subjekti javnog prava ni kad su ugovorni organi po propisu o javnim nabavkama (čl. 2, 11).",
+   "Kad ŠPD plaća izvođače radova u šumi, dobavljače goriva ili opreme, rok teče od prijema računa. Ako je račun stigao prije nego što je posao obavljen, rok teče od dana izvršenja, a ako je ugovoren pregled, od isteka roka za pregled, koji u pravilu ne može biti duži od 30 dana od prijema (čl. 11).",
+   "Kašnjenje plaća i pripadajućih doprinosa duže od 30 dana samo po sebi znači nelikvidnost, pa uprava mora ograničiti plaćanja i u roku od 60 dana poduzeti mjere restrukturiranja (čl. 17, 18).",
+   "Članovi uprave i nadzornog odbora lično odgovaraju, kaznom od 1.500 do 3.000 KM, ako ne postupe po pravilima za neadekvatan kapital (čl. 9, 24).",
+   "Nadzor ugovora između poduzetnika vrši Porezna uprava FBiH, a ugovora sa subjektima javnog prava budžetska inspekcija. Odgovorno lice mora dati dokumentaciju na uvid, a prigovor na zapisnik podnosi se u roku od pet dana (čl. 19, 21)."
+  ],
+  "wood": [
+   "Prodaja drveta pilanama i drugim firmama je transakcija između poduzetnika: duži rok od 60 dana traži pisani ugovor i bankarsku garanciju ili avaliranu mjenicu, a ako kupac kasni, ŠPD ima pravo na kamatu i 100 KM naknade. Kod otplate na rate to važi za svaku ratu posebno (čl. 11, 13, 14, 16).",
+   "Pravila ovog zakona ne odnose se na promet s potrošačima u maloprodaji, npr. ako se ogrjev na taj način prodaje građanima (čl. 10)."
+  ]
  }
 }

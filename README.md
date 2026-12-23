@@ -1,6 +1,6 @@
 # Forester – asistent za šumarske propise BiH / FBiH / USK
 
-Baza: 45 propisa (USK + FBiH + BiH), vidi docs/propisi.md.
+Baza: 72 propisa (USK + FBiH + BiH), vidi docs/propisi.md.
 
 Statički PWA (GitHub Pages, Preact + TypeScript). Pretraga propisa radi u browseru (MiniSearch nad članovima), LLM ide preko Cloudflare Workera da API ključ ne bude javan.
 
@@ -29,7 +29,7 @@ Biblioteka → **Dodaj PDF**. PDF se obrađuje u pregledniku (pdf.js, `src/pdf/`
 `data/faq.json`: pitanje, varijante, odgovor u Markdownu s referencama `[@lawId#broj]` (npr. `[@usk-zakon-o-sumama#14]`). `npm run ingest` provjerava da svaki citirani član postoji. Kad stručnjak pregleda odgovor, postavi `"reviewed": true`.
 
 ## Dodavanje propisa
-Tekst u `data/raw/<id>.txt` (članovi kao `Član N.`), unos u `data/registry.json` (za zakone o izmjenama dodaj `"amends": "<id osnovnog akta>"`), pa `npm run ingest`. Za glasnike u PDF-u: `python3 scripts/extract_acts.py glasnik.pdf <broj_akta> data/raw/<id>.txt`. Status: `docs/propisi.md`.
+Prečišćeni tekst s advokat-prnjavorac.com: `python3 -I scripts/import-law.py stranica.html data/raw/<id>.txt`. Tekst u `data/raw/<id>.txt` (članovi kao `Član N.`), unos u `data/registry.json` (za zakone o izmjenama dodaj `"amends": "<id osnovnog akta>"`), pa `npm run ingest`. Za glasnike u PDF-u: `python3 scripts/extract_acts.py glasnik.pdf <broj_akta> data/raw/<id>.txt`. Status: `docs/propisi.md`.
 
 ## Najjednostavnije: besplatni Gemini ključ (bez servera)
 Aplikacija → Postavke → zalijepi Gemini API ključ (aistudio.google.com/apikey) → "Sačuvaj i testiraj". Ključ ostaje samo u tvom browseru i ne ulazi u repozitorij. Nedostaci: besplatni nivo ima dnevna ograničenja i Google ga može koristiti za unapređenje modela; svaki korisnik unosi svoj ključ.

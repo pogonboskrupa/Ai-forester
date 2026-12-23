@@ -32,3 +32,11 @@ describe.skipIf(!existsSync(file))('sidra postoje u bazi', () => {
     for (const id of orgAnchorIds()) expect(ids.has(id), id).toBe(true);
   });
 });
+
+describe('članovi za temu, bez obzira ko pita', () => {
+  it('eksproprijacija šume i šumska krađa uključuju ključne članove', () => {
+    expect(orgAnchors('eksproprijacija šumskog zemljišta naknada')).toEqual(['fbih-zakon-o-eksproprijaciji#51', 'fbih-zakon-o-eksproprijaciji#52']);
+    expect(orgAnchors('kada je bespravna sječa krivično djelo')).toEqual(['fbih-krivicni-zakon#316', 'fbih-krivicni-zakon#315']);
+    expect(orgAnchors('starosna penzija')).toEqual([]);
+  });
+});
