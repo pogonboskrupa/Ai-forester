@@ -22,7 +22,10 @@ Ove činjenice o preduzeću nisu izvor: tvrdnje o propisima potkrepljuj samo izv
 }
 
 /** Ključni opći propisi za "naše" pitanje; id-jevi članova moraju postojati u bazi (provjerava test). */
-const ANCHORS: { when: RegExp; ids: string[] }[] = [
+const ANCHORS: { when: RegExp; ids: string[]; always?: boolean }[] = [
+  // always: tema je dovoljna; opći zakon bi inače nadglasali šumarski propisi koji ga samo spominju
+  { when: /eksproprij/, ids: ['fbih-zakon-o-eksproprijaciji#51', 'fbih-zakon-o-eksproprijaciji#52'], always: true },
+  { when: /sumsk\w* krad|krad\w* (drv|sum|stab)|(sjec|sum|drv)\w*.*krivicn|krivicn\w*.*(sjec|sum|drv)/, ids: ['fbih-krivicni-zakon#316', 'fbih-krivicni-zakon#315'], always: true },
   { when: /\bradni[ck]|radni odnos|radno vrijeme|zaposl|uposl|sindikat|vijece zaposlenika|pravilnik o radu|otkaz|visak radnika/, ids: ['fbih-zakon-o-radu#118', 'fbih-zakon-o-radu#119', 'fbih-zakon-o-radu#109'] },
   { when: /nadzorn\w* odbor|uprav\w* (drustva|preduzeca)|direktor|skupstin|javn\w* preduze|odbor za revizij|interna revizij|sukob interes|statut/, ids: ['fbih-zakon-o-javnim-preduzecima#5', 'fbih-zakon-o-javnim-preduzecima#12'] },
   { when: /nabavk|ugovorn\w* organ|tender|ponud/, ids: ['bih-zakon-o-javnim-nabavkama#4', 'fbih-zakon-o-javnim-preduzecima#34'] },
@@ -36,7 +39,7 @@ export const orgAnchorIds = (): string[] => ANCHORS.flatMap((a) => a.ids);
 /** Članovi koje treba uključiti u izvode za pitanje o obavezama/uređenju samog preduzeća (najviše max). */
 export function orgAnchors(question: string, max = 3): string[] {
   const q = fold(question);
-  if (!SELF.test(q)) return [];
-  const ids = ANCHORS.filter((a) => a.when.test(q)).flatMap((a) => a.ids);
+  const self = SELF.test(q);
+  const ids = ANCHORS.filter((a) => (a.always || self) && a.when.test(q)).flatMap((a) => a.ids);
   return [...new Set(ids)].slice(0, max);
 }

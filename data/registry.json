@@ -4,33 +4,11 @@
   "file": "usk-zakon-o-sumama.txt",
   "title": "Zakon o šumama USK",
   "level": "USK",
-  "gazette": "Sl. glasnik USK 22/12 (izmjene: 16/16, 12/17)",
+  "gazette": "Sl. glasnik USK 22/12, 16/16, 12/17, 25/17, 4/19, 23/23, 8/26 (neslužbeni prečišćeni tekst)",
   "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakoni-Unsko-sanskog-kantona/Zakon-o-sumama-Unsko-sanskog-kantona.html",
   "topic": "Šumarstvo",
-  "notice": "Zakon je kasnije mijenjan još dva puta: 2023. (Zakon o izmjenama i dopunama Zakona o šumama, Sl. glasnik USK 23/23) i 2026. (izmjene usvojene u Skupštini USK u martu 2026: čuvari šuma – lugari, njihove ovlasti i kontrola prevoza drveta). Tekstovi tih izmjena još nisu u aplikaciji – dodajte ih preko „Dodaj PDF\" kad ih nabavite."
- },
- {
-  "id": "usk-zakon-izmjene-dopune-2016",
-  "file": "usk-zakon-izmjene-dopune-2016.txt",
-  "title": "Zakon o izmjenama i dopunama Zakona o šumama USK",
-  "level": "USK",
-  "gazette": "Sl. glasnik USK 16/16",
-  "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
-  "topic": "Šumarstvo",
-  "amends": "usk-zakon-o-sumama"
- },
- {
-  "id": "usk-zakon-izmjena-2017",
-  "file": "usk-zakon-izmjena-2017.txt",
-  "title": "Zakon o izmjeni Zakona o šumama USK",
-  "level": "USK",
-  "gazette": "Sl. glasnik USK 12/17",
-  "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
-  "topic": "Šumarstvo",
-  "amends": "usk-zakon-o-sumama"
+  "notice": "Prečišćeni tekst uključuje izmjene zaključno sa brojem 8/26. Odredbe čl. 5, 6, 7 i 36 zakona o izmjenama iz broja 8/26 primjenjuju se od 1.1.2027., odnosno od usvajanja Budžeta za 2027. (plaće i primanja zaposlenih u Upravi za šumarstvo iz Budžeta Kantona). Ministarstvo je imalo rok od šest mjeseci da uskladi pravilnike, pa pravilnici iz 2012. mogu odstupati od zakona. Postupci započeti ranije završavaju se po starom zakonu."
  },
  {
   "id": "usk-pravilnik-doznaka",
@@ -39,7 +17,7 @@
   "level": "USK",
   "gazette": "Sl. glasnik USK 26/12",
   "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
+  "sourceUrl": "https://vladausk.ba/propisi",
   "topic": "Šumarstvo"
  },
  {
@@ -49,7 +27,7 @@
   "level": "USK",
   "gazette": "Sl. glasnik USK 26/12",
   "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
+  "sourceUrl": "https://vladausk.ba/propisi",
   "topic": "Šumarstvo",
   "notice": "Pravilnik je izmijenjen i dopunjen 2025. (Sl. glasnik USK 13/25). Tekst te izmjene još nije u aplikaciji."
  },
@@ -60,7 +38,7 @@
   "level": "USK",
   "gazette": "Sl. glasnik USK 26/12",
   "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
+  "sourceUrl": "https://vladausk.ba/propisi",
   "topic": "Šumarstvo"
  },
  {
@@ -70,7 +48,7 @@
   "level": "USK",
   "gazette": "Sl. glasnik USK 26/12",
   "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
+  "sourceUrl": "https://vladausk.ba/propisi",
   "topic": "Šumarstvo"
  },
  {
@@ -80,7 +58,7 @@
   "level": "USK",
   "gazette": "Sl. glasnik USK 26/12",
   "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
+  "sourceUrl": "https://vladausk.ba/propisi",
   "topic": "Šumarstvo"
  },
  {
@@ -90,8 +68,9 @@
   "level": "USK",
   "gazette": "Sl. glasnik USK 7/13",
   "inForce": true,
-  "sourceUrl": "https://vladausk.ba/v4/preuzimanje/9",
-  "topic": "Šumarstvo"
+  "sourceUrl": "https://vladausk.ba/propisi",
+  "topic": "Šumarstvo",
+  "notice": "Zakon o šumama (izmjene zaključno sa 8/26) u čl. 61 zabranjuje davanje u zakup šuma i šumskog zemljišta u državnom vlasništvu bez izuzetaka. Ova odluka iz 2013. zato može imati značaj samo za ranije zaključene ugovore."
  },
  {
   "id": "fbih-zakon-o-lovstvu",
@@ -431,11 +410,11 @@
  {
   "id": "fbih-zakon-o-zastiti-okolisa",
   "file": "fbih-zakon-o-zastiti-okolisa.txt",
-  "title": "Zakon o zaštiti okoliša (FBiH, osnovni tekst)",
+  "title": "Zakon o zaštiti okoliša FBiH",
   "level": "FBiH",
-  "gazette": "Sl. novine FBiH 33/03 (izmjene: 38/09)",
+  "gazette": "Sl. novine FBiH 15/21 (neslužbeni prečišćeni tekst)",
   "inForce": true,
-  "sourceUrl": "https://zppks.ba/wp-content/uploads/2022/02/zakon_o_zastiti_okolisa.pdf",
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-zastiti-okolisa-Federacije-BiH.html",
   "topic": "Okoliš"
  },
  {
@@ -609,6 +588,146 @@
   "gazette": "Sl. glasnik BiH 12/25 (neslužbeni prečišćeni tekst)",
   "inForce": true,
   "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-zastiti-licnih-podataka-BiH.html",
+  "topic": "Kancelarijsko poslovanje"
+ },
+ {
+  "id": "usk-zakon-o-inspekcijama",
+  "file": "usk-zakon-o-inspekcijama.txt",
+  "title": "Zakon o inspekcijama USK",
+  "level": "USK",
+  "gazette": "Sl. glasnik USK 3/21 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakoni-Unsko-sanskog-kantona/Zakon-o-inspekcijama-Unsko-sanskog-kantona.html",
+  "topic": "Opći propisi"
+ },
+ {
+  "id": "usk-zakon-o-prostornom-uredjenju",
+  "file": "usk-zakon-o-prostornom-uredjenju.txt",
+  "title": "Zakon o prostornom uređenju i građenju USK",
+  "level": "USK",
+  "gazette": "Sl. glasnik USK 8/25 (prečišćeni tekst), 8/26",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakoni-Unsko-sanskog-kantona/Zakon-o-prostornom-uredjenju-i-gradjenju-Unsko-sanskog-kantona.html",
+  "topic": "Zemljište i gradnja"
+ },
+ {
+  "id": "usk-zakon-o-koncesijama",
+  "file": "usk-zakon-o-koncesijama.txt",
+  "title": "Zakon o koncesijama USK",
+  "level": "USK",
+  "gazette": "Sl. glasnik USK 10/03, 7/09, 19/13, 9/17, 18/19 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakoni-Unsko-sanskog-kantona/Zakon-o-koncesijama-Unsko-sanskog-kantona.html",
+  "topic": "Poslovanje preduzeća"
+ },
+ {
+  "id": "usk-zakon-o-vodama",
+  "file": "usk-zakon-o-vodama.txt",
+  "title": "Zakon o vodama USK",
+  "level": "USK",
+  "gazette": "Sl. glasnik USK 4/11 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakoni-Unsko-sanskog-kantona/Zakon-o-vodama-Unsko-sanskog-kantona.html",
+  "topic": "Vode"
+ },
+ {
+  "id": "fbih-zakon-o-eksproprijaciji",
+  "file": "fbih-zakon-o-eksproprijaciji.txt",
+  "title": "Zakon o eksproprijaciji FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 70/07, 36/10, 25/12, 8/15 (odl. US), 34/16 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-eksproprijaciji-Federacije-BiH.html",
+  "topic": "Zemljište i gradnja"
+ },
+ {
+  "id": "fbih-zakon-o-poljoprivrednom-zemljistu",
+  "file": "fbih-zakon-o-poljoprivrednom-zemljistu.txt",
+  "title": "Zakon o poljoprivrednom zemljištu FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 52/09 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-poljoprivrednom-zemljistu-Federacije-BiH.html",
+  "topic": "Zemljište i gradnja"
+ },
+ {
+  "id": "fbih-zakon-o-cestama",
+  "file": "fbih-zakon-o-cestama.txt",
+  "title": "Zakon o cestama FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 12/10, 16/10 (ispr.), 66/13 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-cestama-Federacije-BiH.html",
+  "topic": "Zemljište i gradnja"
+ },
+ {
+  "id": "fbih-krivicni-zakon",
+  "file": "fbih-krivicni-zakon.txt",
+  "title": "Krivični zakon FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 36/03, 21/04, 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Krivicni-zakon-Federacije-BiH.html",
+  "topic": "Opći propisi"
+ },
+ {
+  "id": "fbih-zakon-o-penzijskom-osiguranju",
+  "file": "fbih-zakon-o-penzijskom-osiguranju.txt",
+  "title": "Zakon o penzijskom i invalidskom osiguranju FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 13/18, 93/19, 90/21, 19/22, 42/23, 47/24, 19/25, 6/26 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-penzijskom-i-invalidskom-osiguranju-Federacije-BiH.html",
+  "topic": "Radni odnosi"
+ },
+ {
+  "id": "fbih-zakon-o-vijecu-zaposlenika",
+  "file": "fbih-zakon-o-vijecu-zaposlenika.txt",
+  "title": "Zakon o vijeću zaposlenika FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 38/04 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-vijecu-uposlenika-Federacije-BiH.html",
+  "topic": "Radni odnosi"
+ },
+ {
+  "id": "fbih-zakon-o-strajku",
+  "file": "fbih-zakon-o-strajku.txt",
+  "title": "Zakon o štrajku FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 14/00 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-strajku-Federacije-BiH.html",
+  "topic": "Radni odnosi"
+ },
+ {
+  "id": "bih-zakon-o-zabrani-diskriminacije",
+  "file": "bih-zakon-o-zabrani-diskriminacije.txt",
+  "title": "Zakon o zabrani diskriminacije BiH",
+  "level": "BiH",
+  "gazette": "Sl. glasnik BiH 59/09, 66/16 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-zabrani-diskriminacije-Bosne-i-Hercegovine.html",
+  "topic": "Radni odnosi"
+ },
+ {
+  "id": "fbih-zakon-o-finansijskom-poslovanju",
+  "file": "fbih-zakon-o-finansijskom-poslovanju.txt",
+  "title": "Zakon o finansijskom poslovanju FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 48/16 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-finansijskom-poslovanju-Federacije-BiH.html",
+  "topic": "Poslovanje preduzeća"
+ },
+ {
+  "id": "fbih-zakon-o-arhivskoj-gradji",
+  "file": "fbih-zakon-o-arhivskoj-gradji.txt",
+  "title": "Zakon o arhivskoj građi FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 45/02 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-arhivskoj-gradji-Federacije-BiH.html",
   "topic": "Kancelarijsko poslovanje"
  }
 ]

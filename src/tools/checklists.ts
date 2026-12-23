@@ -16,7 +16,7 @@ export const CHECKLISTS: Checklist[] = [
     title: 'Doznaka stabala',
     who: 'Doznačar, upravnik šumarije',
     items: [
-      { text: 'Doznaku vrši dipl. inž./master šumarstva sa stručnim ispitom kojeg je odredio korisnik šuma (za sanitarnu sječu i izdanačke šume i bačelor/tehničar s 5 godina iskustva)', source: 'usk-zakon-o-sumama#14' },
+      { text: 'Doznaku vrši dipl. inž. ili master/bachelor šumarstva (240 ECTS) sa stručnim ispitom, kojeg je odredio korisnik šuma (za sanitarnu sječu i izdanačke šume i bachelor sa 180 ECTS ili tehničar s 5 godina iskustva)', source: 'usk-zakon-o-sumama#14' },
       { text: 'Imovinsko-pravni odnosi su riješeni, granice utvrđene i vidno obilježene na terenu', source: 'usk-zakon-o-sumama#14' },
       { text: 'Doznaka je u skladu s projektom za izvođenje i godišnjim planom', source: 'usk-zakon-o-sumama#13' },
       { text: 'Stabla su žigosana čekićem za doznaku (šesterokut) i obrojčana na žilištu nakon zatesivanja', source: 'usk-pravilnik-zigosanje-otpremni#7' },
@@ -70,9 +70,9 @@ export const CHECKLISTS: Checklist[] = [
     items: [
       { text: 'Zemljišnoknjižni izvadak (ili uvjerenje suda + posjedovni list)', source: 'usk-zakon-o-sumama#14' },
       { text: 'Kopija katastarskog plana', source: 'usk-zakon-o-sumama#14' },
-      { text: 'Saglasnost svih suvlasnika ovjerena kod notara i izjave vlasnika susjednih parcela', source: 'usk-zakon-o-sumama#14' },
+      { text: 'Ovjerena saglasnost svih suvlasnika / suposjednika', source: 'usk-zakon-o-sumama#14' },
       { text: 'Rješenje Uprave za šumarstvo i izvršena doznaka', source: 'usk-zakon-o-sumama#14' },
-      { text: 'Ugovor o stručnim poslovima (naknada najviše 10 % cijene na panju)', source: 'usk-zakon-izmjene-dopune-2016#6' },
+      { text: 'Ugovor o stručnim poslovima (naknada najviše 10 % cijene na panju)', source: 'usk-zakon-o-sumama#50' },
       { text: 'Drvo žigosano i otpremni iskaz izdat prije odvoza', source: 'usk-zakon-o-sumama#26' },
     ],
   },

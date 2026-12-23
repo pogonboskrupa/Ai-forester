@@ -26,11 +26,11 @@ export interface EventDeadline {
 }
 
 export const ANNUAL: AnnualDeadline[] = [
-  { month: 2, day: 1, title: 'Evidencije o radovima u privatnim šumama za prethodnu godinu moraju biti upisane', who: 'Uprava za šumarstvo / pravno lice za privatne šume', source: 'usk-zakon-izmjene-dopune-2016#6' },
+  { month: 2, day: 1, title: 'Evidencije o radovima u privatnim šumama za prethodnu godinu moraju biti upisane', who: 'Uprava za šumarstvo / pravno lice za privatne šume', source: 'usk-zakon-o-sumama#50' },
   { month: 2, day: 28, title: 'Dostava evidencija o izvršenim radovima za prethodnu godinu Upravi za šumarstvo', who: 'Korisnik šuma (ŠPD)', source: 'usk-zakon-o-sumama#52' },
-  { month: 2, day: 28, title: 'Dostava evidencija za privatne šume kantonalnom ministarstvu', who: 'Pravno lice za stručne poslove u privatnim šumama', source: 'usk-zakon-izmjene-dopune-2016#6' },
+  { month: 2, day: 28, title: 'Dostava evidencija za privatne šume kantonalnom ministarstvu', who: 'Pravno lice za stručne poslove u privatnim šumama', source: 'usk-zakon-o-sumama#50' },
   { month: 12, day: 1, title: 'Dostava godišnjeg plana realizacije ŠPO za narednu godinu Ministarstvu', who: 'Korisnik šuma (ŠPD)', source: 'usk-zakon-o-sumama#12' },
-  { month: 12, day: 31, title: 'Donošenje Osnovnog cjenovnika šumskih drvnih sortimenata za narednu godinu', who: 'Korisnik šuma (ŠPD)', source: 'usk-zakon-o-sumama#12' },
+  { month: 12, day: 31, title: 'Donošenje Jedinstvenog minimalnog cjenovnika o prodaji roba i usluga za narednu godinu', who: 'Korisnik šuma (ŠPD)', source: 'usk-zakon-o-sumama#12' },
 ];
 
 export const SEASONS: Season[] = [
@@ -47,7 +47,8 @@ export const EVENTS: EventDeadline[] = [
   { event: 'Donošenje projekta za izvođenje', title: 'Izvršenje radova predviđenih projektom', amount: 2, unit: 'y', source: 'usk-zakon-o-sumama#13' },
   { event: 'Čista sječa ili šumski požar', title: 'Pošumljavanje sječine / paljevine', amount: 2, unit: 'y', source: 'usk-zakon-o-sumama#21' },
   { event: 'Prijem rješenja Uprave za šumarstvo (doznaka u privatnoj šumi)', title: 'Žalba Ministarstvu', amount: 15, unit: 'd', source: 'usk-zakon-o-sumama#14' },
-  { event: 'Prijem zahtjeva za mišljenje (izrada ŠPO)', title: 'Mišljenje jedinice lokalne samouprave i organa za vode', amount: 30, unit: 'd', source: 'usk-zakon-o-sumama#10' },
+  { event: 'Prijem rješenja o mjerama zaštite koje korisnik šuma provodi u privatnoj šumi', title: 'Žalba Ministarstvu (ne odlaže izvršenje)', amount: 15, unit: 'd', source: 'usk-zakon-o-sumama#24' },
+  { event: 'Dostava prijedloga šumskogospodarske osnove', title: 'Mišljenje Uprave, lokalne samouprave i organa za vode (mjesec dana; bez odgovora se smatra pozitivnim)', amount: 30, unit: 'd', source: 'usk-zakon-o-sumama#10' },
 ];
 
 export const addDays = (d: Date, n: number): Date => {

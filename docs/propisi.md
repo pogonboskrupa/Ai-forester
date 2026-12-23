@@ -1,13 +1,11 @@
 # Propisi u bazi – status
 
-Izvori: vladausk.ba (Službeni glasnik USK), fmpvs.gov.ba (Službene novine FBiH), faolex.fao.org. Raw tekst: `data/raw/`, metapodaci: `data/registry.json`. Izdvajanje iz PDF-a: `scripts/extract_acts.py`.
+Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `scripts/import-law.py`), vladausk.ba (Službeni glasnik USK), fmpvs.gov.ba (Službene novine FBiH), faolex.fao.org. Raw tekst: `data/raw/`, metapodaci: `data/registry.json`. Izdvajanje iz PDF-a: `scripts/extract_acts.py`.
 
-## Učitano (45 propisa)
+## Učitano (72 propisa)
 | Tema | Nivo | Akt | Glasnik |
 |---|---|---|---|
-| Šumarstvo | USK | Zakon o šumama USK | Sl. glasnik USK 22/12 (izmjene: 16/16, 12/17) |
-| Šumarstvo | USK | Zakon o izmjenama i dopunama Zakona o šumama USK | Sl. glasnik USK 16/16 |
-| Šumarstvo | USK | Zakon o izmjeni Zakona o šumama USK | Sl. glasnik USK 12/17 |
+| Šumarstvo | USK | Zakon o šumama USK | Sl. glasnik USK 22/12, 16/16, 12/17, 25/17, 4/19, 23/23, 8/26 (neslužbeni prečišćeni tekst) |
 | Šumarstvo | USK | Pravilnik o načinu odabiranja, doznaci i sječi stabala ili površina za sječu (USK) | Sl. glasnik USK 26/12 |
 | Šumarstvo | USK | Pravilnik o obimu mjera o uspostavljanju i održavanju šumskog reda (USK) | Sl. glasnik USK 26/12 |
 | Šumarstvo | USK | Pravilnik o uslovima za pašu, žirenje, brst, kresanje i skupljanje u šumi (USK) | Sl. glasnik USK 26/12 |
@@ -47,22 +45,51 @@ Izvori: vladausk.ba (Službeni glasnik USK), fmpvs.gov.ba (Službene novine FBiH
 | Šumarstvo | FBiH | Uredba o šumama (FBiH) | Sl. novine FBiH 83/09 (izmjene: 26/10, 38/10, 60/11) |
 | Šumarstvo | FBiH | Uredba o izmjenama i dopunama Uredbe o šumama (FBiH) | Sl. novine FBiH 26/10 |
 | Šumarstvo | FBiH | Uredba o izmjenama Uredbe o šumama (FBiH) | Sl. novine FBiH 60/11 |
-| Okoliš | FBiH | Zakon o zaštiti okoliša (FBiH, osnovni tekst) | Sl. novine FBiH 33/03 (izmjene: 38/09) |
+| Okoliš | FBiH | Zakon o zaštiti okoliša FBiH | Sl. novine FBiH 15/21 (neslužbeni prečišćeni tekst) |
 | Vode | FBiH | Zakon o vodama (FBiH) | Sl. novine FBiH 70/06 |
 | Požari | USK | Zakon o zaštiti od požara i vatrogastvu USK | Sl. glasnik USK 4/13 |
+| Radni odnosi | FBiH | Zakon o radu FBiH | Sl. novine FBiH 26/16, 89/18, 23/20, 49/21, 103/21, 44/22, 39/24 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | FBiH | Zakon o zaštiti na radu FBiH | Sl. novine FBiH 79/20 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | FBiH | Opći kolektivni ugovor za teritoriju FBiH | Sl. novine FBiH 48/16, 62/16 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | FBiH | Zakon o doprinosima FBiH | Sl. novine FBiH 35/98 … 6/23, 28/23 (odl. US), 33/25 (neslužbeni prečišćeni tekst) |
+| Poslovanje preduzeća | FBiH | Zakon o javnim preduzećima u FBiH | Sl. novine FBiH 8/05, 81/08, 22/09, 109/12 (neslužbeni prečišćeni tekst) |
+| Poslovanje preduzeća | FBiH | Zakon o privrednim društvima FBiH | Sl. novine FBiH 81/15, 75/21 (neslužbeni prečišćeni tekst) |
+| Poslovanje preduzeća | FBiH | Zakon o računovodstvu i reviziji u FBiH | Sl. novine FBiH 15/21 (neslužbeni prečišćeni tekst) |
+| Poslovanje preduzeća | BiH | Zakon o javnim nabavkama BiH | Sl. glasnik BiH 39/14, 59/22, 50/24 (neslužbeni prečišćeni tekst) |
+| Poslovanje preduzeća | FBiH | Zakon o slobodi pristupa informacijama u FBiH | Sl. novine FBiH 32/01, 48/11 (neslužbeni prečišćeni tekst) |
+| Opći propisi | FBiH | Zakon o prekršajima FBiH | Sl. novine FBiH 63/14, 19/25; Sl. glasnik BiH 41/22, 68/22 (odl. US BiH) (neslužbeni prečišćeni tekst) |
+| Opći propisi | FBiH | Zakon o upravnom postupku FBiH | Sl. novine FBiH 2/98, 48/99, 61/22 (neslužbeni prečišćeni tekst) |
+| Okoliš | FBiH | Zakon o zaštiti prirode FBiH | Sl. novine FBiH 66/13, 10/25 (neslužbeni prečišćeni tekst) |
+| Kancelarijsko poslovanje | FBiH | Zakon o elektronskom dokumentu FBiH | Sl. novine FBiH 55/13 (neslužbeni prečišćeni tekst) |
+| Kancelarijsko poslovanje | BiH | Zakon o elektronskom potpisu BiH | Sl. glasnik BiH 91/06 (neslužbeni prečišćeni tekst) |
+| Kancelarijsko poslovanje | BiH | Zakon o zaštiti ličnih podataka BiH | Sl. glasnik BiH 12/25 (neslužbeni prečišćeni tekst) |
+| Opći propisi | USK | Zakon o inspekcijama USK | Sl. glasnik USK 3/21 (neslužbeni prečišćeni tekst) |
+| Zemljište i gradnja | USK | Zakon o prostornom uređenju i građenju USK | Sl. glasnik USK 8/25 (prečišćeni tekst), 8/26 |
+| Poslovanje preduzeća | USK | Zakon o koncesijama USK | Sl. glasnik USK 10/03, 7/09, 19/13, 9/17, 18/19 (neslužbeni prečišćeni tekst) |
+| Vode | USK | Zakon o vodama USK | Sl. glasnik USK 4/11 (neslužbeni prečišćeni tekst) |
+| Zemljište i gradnja | FBiH | Zakon o eksproprijaciji FBiH | Sl. novine FBiH 70/07, 36/10, 25/12, 8/15 (odl. US), 34/16 (neslužbeni prečišćeni tekst) |
+| Zemljište i gradnja | FBiH | Zakon o poljoprivrednom zemljištu FBiH | Sl. novine FBiH 52/09 (neslužbeni prečišćeni tekst) |
+| Zemljište i gradnja | FBiH | Zakon o cestama FBiH | Sl. novine FBiH 12/10, 16/10 (ispr.), 66/13 (neslužbeni prečišćeni tekst) |
+| Opći propisi | FBiH | Krivični zakon FBiH | Sl. novine FBiH 36/03, 21/04, 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | FBiH | Zakon o penzijskom i invalidskom osiguranju FBiH | Sl. novine FBiH 13/18, 93/19, 90/21, 19/22, 42/23, 47/24, 19/25, 6/26 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | FBiH | Zakon o vijeću zaposlenika FBiH | Sl. novine FBiH 38/04 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | FBiH | Zakon o štrajku FBiH | Sl. novine FBiH 14/00 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | BiH | Zakon o zabrani diskriminacije BiH | Sl. glasnik BiH 59/09, 66/16 (neslužbeni prečišćeni tekst) |
+| Poslovanje preduzeća | FBiH | Zakon o finansijskom poslovanju FBiH | Sl. novine FBiH 48/16 (neslužbeni prečišćeni tekst) |
+| Kancelarijsko poslovanje | FBiH | Zakon o arhivskoj građi FBiH | Sl. novine FBiH 45/02 (neslužbeni prečišćeni tekst) |
 
 **Napomene**
-- Izmjene USK Zakona o šumama (16/16, 12/17) i Uredbe o šumama FBiH (26/10, 60/11) su zasebni akti, nisu ugrađene u osnovni tekst; neki članovi više ne glase kao u osnovnom tekstu.
+- Zakon o šumama USK je prečišćeni tekst zaključno sa 8/26. Izmjene Uredbe o šumama FBiH (26/10, 60/11) su zasebni akti, nisu ugrađene u osnovni tekst.
 - Zakon o lovstvu FBiH je prečišćeni radni materijal.
 - Federalni zakon o šumama ne postoji; šumarstvo FBiH uređuje **Uredba o šumama** (83/09), a USK **Zakon o šumama** (22/12).
 - Akti bez numerisanih članova (naputak, odluke) podijeljeni su na dijelove ("dio N").
 
 ## Nedostaje
-- Zakon o zaštiti prirode FBiH (66/13): službeni tekst nije pronađen (kopija na FAOLEX-u je nepotpuna; ilijas.ba link vraća 404)
-- Izmjene Zakona o zaštiti okoliša (38/09) i novi Zakon o zaštiti od požara FBiH (64/09): nije pronađen čist tekst; u bazi je osnovni Zakon o okolišu (33/03) i USK Zakon o požarima (4/13)
+- Novi pravilnici USK čiji tekst nije javno dostupan (Službeni glasnik USK, pretplata): šumski red (13/25), uredsko poslovanje (96/19), pravilnik o izvođačima radova u šumarstvu
+- Uredba o kancelarijskom poslovanju FBiH (20/98)
+- Zakon USK o arhivskoj građi, Zakon o mirnom rješavanju radnih sporova FBiH (49/21)
+- Propis Vlade FBiH s popisom projekata i pogona za procjenu uticaja i okolinsku dozvolu
+- Zakon o zaštiti od požara FBiH (64/09)
 - Pravilnik o registrima sjemena (28/06): izvorni PDF je nepotpun (članovi 26-31 nedostaju)
-- Uputstvo o naknadama za zaštitu i podizanje šuma (USK): link na vladausk.ba vraća 404
-- Odluka o visini naknade (USK): skenirani PDF, treba OCR
-- Odluka o ŠGO (Sl. nov. FBiH 41/21, 46/21): ogroman PDF s tabelama, nije uključen
-- Pravilnici o sjemenu iz 2024 (52/24): višejezično izdanje, nije uključeno
-- Kasnije izmjene Zakona o šumama USK nakon 2017, EUDR (Uredba EU 2023/1115)
+- Odluka o visini naknade (USK): skenirani PDF, treba OCR; Uputstvo o naknadama (USK): link ne radi
+- Odluka o ŠGO (Sl. nov. FBiH 41/21, 46/21), pravilnici o sjemenu iz 2024 (52/24), EUDR (Uredba EU 2023/1115)

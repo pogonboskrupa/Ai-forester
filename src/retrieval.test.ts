@@ -125,6 +125,20 @@ describe.skipIf(!existsSync(file))('opći propisi (rad, poslovanje) i šumarski 
     setBusinessLaws(business);
     expect(ids('proglašenje nacionalnog parka zaštićeno područje')).toContain('fbih-zakon-o-zastiti-prirode');
   });
+  it('upiti o novim temama nalaze svoj zakon', () => {
+    setBusinessLaws(business);
+    const cases: [string, string][] = [
+      ['eksproprijacija nekretnine i naknada', 'fbih-zakon-o-eksproprijaciji'],
+      ['krivično djelo pustošenje šuma', 'fbih-krivicni-zakon'],
+      ['uslovi za starosnu penziju', 'fbih-zakon-o-penzijskom-osiguranju'],
+      ['najava štrajka', 'fbih-zakon-o-strajku'],
+      ['odobrenje za građenje', 'usk-zakon-o-prostornom-uredjenju'],
+      ['zaštitni pojas ceste', 'fbih-zakon-o-cestama'],
+      ['okolinska dozvola za pilanu', 'fbih-zakon-o-zastiti-okolisa'],
+      ['žalba na rješenje inspektora', 'usk-zakon-o-inspekcijama'],
+    ];
+    for (const [q, law] of cases) expect(ids(q), q).toContain(law);
+  });
   it('šumarski upiti ne vraćaju opće propise', () => {
     setBusinessLaws(business);
     for (const q of ['Ko vrši doznaku stabala za sječu?', 'koja je kazna za bespravnu sječu', 'otpremni iskaz za drvo', 'obaveze lugara čuvara šuma']) {

@@ -1,3 +1,4 @@
+import { currentId } from './movedArticles';
 import { batch, computed, effect, signal } from '@preact/signals';
 import type MiniSearch from 'minisearch';
 import type { Article, Conversation, FaqEntry, LawInfo, Msg, Project, UserLaw } from './types';
@@ -63,7 +64,7 @@ export function toast(text: string, kind: Toast['kind'] = 'ok'): void {
 const search = createSearchIndex();
 let faqIndex: MiniSearch<FaqEntry> | null = null;
 const byId = computed(() => new Map(articles.value.map((a) => [a.id, a])));
-export const articleById = (id: string) => byId.value.get(id);
+export const articleById = (id: string) => byId.value.get(currentId(id));
 export const lawById = (id: string) => laws.value.find((l) => l.id === id);
 export const activeConv = computed(() => conversations.value.find((c) => c.id === activeConvId.value) ?? null);
 export const projectOf = (id: string | null) => projects.value.find((p) => p.id === id) ?? null;
