@@ -8,6 +8,7 @@ import type { Article, FaqEntry, Level } from '../types';
 import { bookmarks, isBookmarked, toggle } from '../bookmarks';
 import { findArticleNo } from '../jump';
 import { loadFile } from '../pdf/files';
+import { LawRow } from './LawRow';
 import { Icon } from './Icon';
 import { LawSummaryCard } from './LawSummary';
 
@@ -138,13 +139,9 @@ function SpdView() {
           return (
             <section key={g} class="spd-group">
               <h3>{g}</h3>
-              <div class="law-grid">
+              <div class="law-list">
                 {inGroup.map((l) => (
-                  <button key={l.id} class="law-card" onClick={() => (libraryFocus.value = { lawId: l.id })}>
-                    <div class="row gap"><span class="badge lvl-ŠPD">ŠPD</span></div>
-                    <strong>{l.title}</strong>
-                    <span class="muted xs">{l.gazette} · {l.articleCount} čl.</span>
-                  </button>
+                  <LawRow key={l.id} l={l} onOpen={() => (libraryFocus.value = { lawId: l.id })} />
                 ))}
               </div>
             </section>
@@ -200,7 +197,7 @@ function ArticleItem({ a, open, showLaw }: { a: Article; open?: boolean; showLaw
   return (
     <details class={`article ${a.amendedBy?.length ? 'outdated' : ''}`} open={open} id={`art-${a.id}`}>
       <summary>
-        <span class="art-no">čl. {a.number}</span>
+        <span class="plate art-no">{a.number}</span>
         <span class="grow">{a.heading || (showLaw ? '' : a.text.slice(0, 90) + '…')}{showLaw && <span class="muted small"> · {a.lawTitle}</span>}</span>
         {a.amendedBy?.length ? <span class="pill warn" title="Član je izmijenjen kasnijim zakonom – važeći tekst je u izmjeni">zastarjelo</span> : null}
         <button type="button" class={`icon-btn sm star ${isBookmarked(a.id) ? 'on' : ''}`} aria-pressed={isBookmarked(a.id)} aria-label={isBookmarked(a.id) ? 'Ukloni iz sačuvanih' : 'Sačuvaj član'} title={isBookmarked(a.id) ? 'Ukloni iz sačuvanih' : 'Sačuvaj član'}
@@ -406,13 +403,9 @@ export function Library() {
                 {hits.map((a) => <ArticleItem key={a.id} a={a} showLaw />)}
               </div>
             ) : (
-              <div class="law-grid">
+              <div class="law-list">
                 {shown.map((l) => (
-                  <button key={l.id} class="law-card" onClick={() => libraryFocus.value = { lawId: l.id }}>
-                    <div class="row gap"><span class={`badge lvl-${l.level}`}>{l.level}</span><span class="muted xs">{l.topic ?? 'Šumarstvo'}</span>{l.custom && <span class="pill accent">dodano</span>}{l.summary && <span class="pill xs push-right">Rezime</span>}</div>
-                    <strong>{l.title}</strong>
-                    <span class="muted xs">{l.gazette} · {l.articleCount} čl.</span>
-                  </button>
+                  <LawRow key={l.id} l={l} onOpen={() => (libraryFocus.value = { lawId: l.id })} />
                 ))}
               </div>
             )}

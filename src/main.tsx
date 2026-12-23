@@ -1,4 +1,7 @@
+import './fonts.css';
 import './style.css';
+import './shell.css';
+import { setupNavigation } from './navHistory';
 import { setupPwa } from './pwa';
 import { effect } from '@preact/signals';
 import { applyLayout } from './layout';
@@ -53,7 +56,7 @@ function handleLaunchAction(): void {
 }
 
 function App() {
-  useEffect(() => void init().then(() => { handleLaunchAction(); setupUpdateChecks(); void restorePrivate(); }), []);
+  useEffect(() => void init().then(() => { handleLaunchAction(); setupNavigation(); setupUpdateChecks(); void restorePrivate(); }), []);
   useShortcuts();
   if (loadError.value) {
     return (

@@ -17,7 +17,7 @@ function Chip({ a, n, extra }: { a: Article; n: number; extra: Article[] }) {
       <button class={`source-chip ${openSourceId.value === a.id ? 'on' : ''} ${amenders.length ? 'outdated' : ''}`} onClick={() => (openSourceId.value = a.id)} title={amenders.length ? `${a.lawTitle} – zastarjeli tekst, član je izmijenjen` : a.lawTitle}>
         <span class="n">{n}</span>
         <span class="ellipsis">{a.lawTitle.replace(/\s*\((USK|FBiH|BiH)\)$/, '')}</span>
-        <span class="art">čl. {a.number}</span>
+        <span class="plate">{a.number}</span>
         {amenders.length > 0 && <span class="pill warn xs">zastarjelo</span>}
         {!amenders.length && notice && <span class="pill xs" title={notice}>provjeri izmjene</span>}
       </button>

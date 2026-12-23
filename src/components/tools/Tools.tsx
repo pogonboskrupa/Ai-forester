@@ -1,4 +1,4 @@
-import { signal } from '@preact/signals';
+import { toolTab, type ToolId } from '../../uiState';
 import { drawerOpen } from '../../store';
 import { Icon, type IconName } from '../Icon';
 import { Kazne } from './Kazne';
@@ -7,7 +7,6 @@ import { Registar } from './Registar';
 import { Rokovi } from './Rokovi';
 import { Zapisnik } from './Zapisnik';
 
-type ToolId = 'kazne' | 'zapisnik' | 'rokovi' | 'registar' | 'liste';
 const TABS: { id: ToolId; label: string; icon: IconName }[] = [
   { id: 'kazne', label: 'Kazne', icon: 'scale' },
   { id: 'zapisnik', label: 'Zapisnik', icon: 'edit' },
@@ -15,8 +14,6 @@ const TABS: { id: ToolId; label: string; icon: IconName }[] = [
   { id: 'registar', label: 'Registar', icon: 'folder' },
   { id: 'liste', label: 'Kontrolne liste', icon: 'check' },
 ];
-
-export const toolTab = signal<ToolId>('kazne');
 
 /** Terenski alati: kazne, zapisnik, rokovi, registri i kontrolne liste. */
 export function Tools() {

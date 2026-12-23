@@ -50,13 +50,17 @@ export function expandQuery(query: string): string {
 const tokenizeRaw = (q: string): string[] =>
   fold(q).split(/[^a-z0-9]+/).filter(Boolean);
 
-export function buildIndex(articles: Article[]): MiniSearch<Article> {
-  const ms = new MiniSearch<Article>({
+export function emptyIndex(): MiniSearch<Article> {
+  return new MiniSearch<Article>({
     fields: ['heading', 'text', 'lawTitle'],
     storeFields: ['lawId', 'lawTitle', 'level', 'gazette', 'number', 'heading', 'text'],
     tokenize,
     searchOptions: { tokenize, boost: { heading: 2, lawTitle: 1.5 }, fuzzy: 0.15, prefix: true },
   });
+}
+
+export function buildIndex(articles: Article[]): MiniSearch<Article> {
+  const ms = emptyIndex();
   ms.addAll(articles);
   return ms;
 }

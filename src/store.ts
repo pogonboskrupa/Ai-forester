@@ -50,8 +50,7 @@ export const openSourceId = signal<string | null>(null);
 export const libraryFocus = signal<{ lawId: string; articleId?: string } | null>(null);
 export type LibraryTab = 'laws' | 'duties' | 'faq' | 'spd' | 'saved';
 export const libraryTab = signal<LibraryTab>('laws');
-export type SettingsTab = 'app' | 'ai' | 'look';
-export const settingsTab = signal<SettingsTab>('app');
+export { settingsTab, type SettingsTab } from './uiState';
 
 export interface Toast { id: string; text: string; kind: 'ok' | 'err' }
 export const toasts = signal<Toast[]>([]);
@@ -71,6 +70,9 @@ export const projectOf = (id: string | null) => projects.value.find((p) => p.id 
 
 export const searchArticles = (q: string, lawIds?: string[], k = 30): Article[] =>
   search.search(q, k, lawIds);
+
+/** Za pretragu dok se kuca: prije nego što je indeks gotov ne vraća ništa, umjesto da zaustavi tastaturu. */
+export const searchArticlesLive = (q: string, k: number): Article[] => (search.isBuilt() ? search.search(q, k) : []);
 
 export async function init(): Promise<void> {
   try {
@@ -94,7 +96,7 @@ export async function init(): Promise<void> {
     rebuildCorpus();
     faqIndex = buildFaqIndex(f);
     ready.value = true;
-    whenIdle(() => search.warm(), 800); // indeks pretrage se gradi poslije prvog prikaza, ne prije njega
+    whenIdle(() => void search.warm(), 800); // indeks pretrage se gradi poslije prvog prikaza, u malim komadima
   } catch {
     loadError.value = 'Baza propisa nije učitana. Provjerite internet vezu i osvježite stranicu.';
     return;
@@ -127,7 +129,7 @@ function rebuildCorpus(): void {
   });
   setBusinessLaws(laws.value.filter((l) => l.topic && BUSINESS_TOPICS.has(l.topic)).map((l) => l.id));
   search.setArticles(all);
-  if (ready.value) whenIdle(() => search.warm(), 300); // korpus se promijenio: indeks se obnavlja u praznom hodu
+  if (ready.value) whenIdle(() => void search.warm(), 300); // korpus se promijenio: indeks se obnavlja u praznom hodu
 }
 
 export async function addUserLaws(items: UserLaw[]): Promise<void> {

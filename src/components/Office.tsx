@@ -1,14 +1,13 @@
-import { signal } from '@preact/signals';
 import { useEffect, useState } from 'preact/hooks';
 import { faq, laws, libraryFocus, libraryTab, drawerOpen, view } from '../store';
 import { load } from '../storage';
 import { bsDate, daysToDue, isOverdue, type DocEntry } from '../tools/office';
+import { LawRow } from './LawRow';
 import { Icon, type IconName } from './Icon';
 import { OFFICE_TOPIC, Djelovodnik, Pitanja, Predlosci } from './tools/Kancelarija';
 import { today } from './tools/shared';
 
-export type OfficeTab = 'pregled' | 'djelovodnik' | 'predlosci' | 'pitanja' | 'propisi';
-export const officeTab = signal<OfficeTab>('pregled');
+import { officeTab, type OfficeTab } from '../uiState';
 
 const TABS: { id: OfficeTab; label: string; icon: IconName }[] = [
   { id: 'pregled', label: 'Pregled', icon: 'book' },
@@ -90,13 +89,9 @@ function Propisi() {
     view.value = 'library';
   };
   return (
-    <div class="proc-grid">
+    <div class="law-list">
       {items.map((l) => (
-        <button key={l.id} class="law-card" onClick={() => open(l.id, l.level)}>
-          <div class="row gap"><span class={`badge lvl-${l.level}`}>{l.level}</span><span class="muted xs">{l.topic ?? ''}</span>{l.summary && <span class="pill xs push-right">Rezime</span>}</div>
-          <strong>{l.title}</strong>
-          <span class="muted xs">{l.gazette}</span>
-        </button>
+        <LawRow key={l.id} l={l} onOpen={() => open(l.id, l.level)} />
       ))}
     </div>
   );

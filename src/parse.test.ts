@@ -6,6 +6,10 @@ import type { LawMeta } from './types';
 const law: LawMeta = { id: 't', file: 't', title: 'T', level: 'USK', gazette: 'g', inForce: true, sourceUrl: '' };
 
 describe('parseArticles', () => {
+  it('odbacuje redove od samih zareza i tačaka nabrajanja, a znak \uf0b7 iz Worda pretvara u •', () => {
+    const a = parseArticles('Član 4.\nCijena se umanji za troškove sječe,\n,\n, , ,\nizrade i izvoza.\n\uf0b7 \uf0b7\n\uf0b7 prva stavka', law);
+    expect(a[0]?.text).toBe('Cijena se umanji za troškove sječe, izrade i izvoza.\n• prva stavka');
+  });
   it('uklanja kontrolne znakove iz PDF ekstrakcije', () => {
     const a = parseArticles('Član 5.\n1. \u0007Gospodari šumama bez plana.\n2. \u0000Vrši sječu.', law);
     expect(a[0]?.text).not.toMatch(/[\u0000-\u0008\u000b\u000e-\u001f]/);
