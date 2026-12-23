@@ -138,12 +138,25 @@ describe.skipIf(!existsSync(file))('opći propisi (rad, poslovanje) i šumarski 
       ['procjena uticaja na okoliš za krčenje šume', 'fbih-uredba-procjena-uticaja'],
       ['mirno rješavanje radnog spora miritelj', 'fbih-zakon-o-mirnom-rjesavanju-radnih-sporova'],
       ['žalba na rješenje inspektora', 'usk-zakon-o-inspekcijama'],
+      ['zastarjelost potraživanja od kupca', 'fbih-zakon-o-obligacionim-odnosima'],
+      ['stopa zatezne kamate', 'fbih-zakon-o-zateznoj-kamati'],
+      ['reklamacija skriveni nedostatak robe', 'fbih-zakon-o-obligacionim-odnosima'],
+      ['raskid ugovora zbog neispunjenja', 'fbih-zakon-o-obligacionim-odnosima'],
+      ['tužba u upravnom sporu rok', 'fbih-zakon-o-upravnim-sporovima'],
+      ['finansijsko upravljanje i kontrola izvještaj', 'fbih-zakon-o-finansijskom-upravljanju-i-kontroli'],
+      ['reprezentativni sindikat kod poslodavca', 'fbih-zakon-o-reprezentativnosti'],
+      ['kazna za odlaganje otpada bez dozvole', 'fbih-zakon-o-upravljanju-otpadom'],
+      ['obuka zaposlenih za zaštitu od požara', 'fbih-zakon-o-zastiti-od-pozara'],
     ];
     for (const [q, law] of cases) expect(ids(q), q).toContain(law);
   });
+  it('upit o vatri u šumi i dalje prvo vodi na kantonalni zakon o šumama', () => {
+    setBusinessLaws(business);
+    expect(ids('loženje vatre u šumi', 2)).toContain('usk-zakon-o-sumama');
+  });
   it('šumarski upiti ne vraćaju opće propise', () => {
     setBusinessLaws(business);
-    for (const q of ['Ko vrši doznaku stabala za sječu?', 'koja je kazna za bespravnu sječu', 'otpremni iskaz za drvo', 'obaveze lugara čuvara šuma']) {
+    for (const q of ['Ko vrši doznaku stabala za sječu?', 'koja je kazna za bespravnu sječu', 'otpremni iskaz za drvo', 'obaveze lugara čuvara šuma', 'zakup šumskog zemljišta', 'šteta od divljači', 'prodaja drveta iz privatne šume']) {
       expect(ids(q, 3).filter((id) => business.has(id)), q).toEqual([]);
     }
   });

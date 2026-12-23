@@ -2,7 +2,7 @@
 
 Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `scripts/import-law.py`), vladausk.ba (Službeni glasnik USK), fmpvs.gov.ba (Službene novine FBiH), faolex.fao.org. Raw tekst: `data/raw/`, metapodaci: `data/registry.json`. Izdvajanje iz PDF-a: `scripts/extract_acts.py`.
 
-## Učitano (77 propisa)
+## Učitano (84 propisa)
 | Tema | Nivo | Akt | Glasnik |
 |---|---|---|---|
 | Šumarstvo | USK | Zakon o šumama USK | Sl. glasnik USK 22/12, 16/16, 12/17, 25/17, 4/19, 23/23, 8/26 (neslužbeni prečišćeni tekst) |
@@ -82,6 +82,13 @@ Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `script
 | Radni odnosi | BiH | Zakon o zabrani diskriminacije BiH | Sl. glasnik BiH 59/09, 66/16 (neslužbeni prečišćeni tekst) |
 | Poslovanje preduzeća | FBiH | Zakon o finansijskom poslovanju FBiH | Sl. novine FBiH 48/16 (neslužbeni prečišćeni tekst) |
 | Kancelarijsko poslovanje | FBiH | Zakon o arhivskoj građi FBiH | Sl. novine FBiH 45/02 (neslužbeni prečišćeni tekst) |
+| Okoliš | FBiH | Zakon o upravljanju otpadom FBiH | Sl. novine FBiH 33/03, 72/09, 92/17, 72/24 (neslužbeni prečišćeni tekst) |
+| Požari | FBiH | Zakon o zaštiti od požara i vatrogastvu FBiH | Sl. novine FBiH 64/09 i izmjena iz oktobra 2025. (neslužbeni prečišćeni tekst) |
+| Opći propisi | FBiH | Zakon o upravnim sporovima FBiH | Sl. novine FBiH 9/05 (neslužbeni prečišćeni tekst) |
+| Radni odnosi | FBiH | Zakon o reprezentativnosti sindikata i udruženja poslodavaca FBiH | Sl. novine FBiH 103/21 |
+| Poslovanje preduzeća | FBiH | Zakon o finansijskom upravljanju i kontroli u javnom sektoru FBiH | Sl. novine FBiH 38/16 |
+| Poslovanje preduzeća | FBiH | Zakon o obligacionim odnosima (FBiH) | Sl. list SFRJ 29/78, 39/85, 45/89, 57/89; Sl. list RBiH 2/92, 13/93, 13/94; Sl. novine FBiH 29/03, 42/11 (neslužbeni prečišćeni tekst) |
+| Poslovanje preduzeća | FBiH | Zakon o visini stope zatezne kamate FBiH | Sl. novine FBiH 18/20 |
 
 **Napomene**
 - Zakon o šumama USK je prečišćeni tekst zaključno sa 8/26. Izmjene Uredbe o šumama FBiH (26/10, 60/11) su zasebni akti, nisu ugrađene u osnovni tekst.
@@ -94,7 +101,6 @@ Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `script
 - Uredba o kancelarijskom poslovanju FBiH (20/98)
 - Zakon USK o arhivskoj građi
 - Obrasci (prilozi III–VI) uz uredbe o procjeni uticaja i okolinskoj dozvoli
-- Zakon o zaštiti od požara FBiH (64/09)
 - Pravilnik o registrima sjemena (28/06): izvorni PDF je nepotpun (članovi 26-31 nedostaju)
 - Odluka o visini naknade (USK): skenirani PDF, treba OCR; Uputstvo o naknadama (USK): link ne radi
 - Odluka o ŠGO (Sl. nov. FBiH 41/21, 46/21), pravilnici o sjemenu iz 2024 (52/24), EUDR (Uredba EU 2023/1115)

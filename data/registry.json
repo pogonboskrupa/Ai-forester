@@ -458,6 +458,17 @@
   "topic": "Okoliš"
  },
  {
+  "id": "fbih-zakon-o-upravljanju-otpadom",
+  "file": "fbih-zakon-o-upravljanju-otpadom.txt",
+  "title": "Zakon o upravljanju otpadom FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 33/03, 72/09, 92/17, 72/24 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://fmoit.gov.ba/dokument/zakon-o-upravljanju-otpadom/",
+  "topic": "Okoliš",
+  "notice": "Službeni prečišćeni tekst nije objavljen. Osnovni zakon i tri izmjene spojeni su za ovu aplikaciju iz tekstova na stranici ministarstva; za službenu upotrebu provjerite glasila."
+ },
+ {
   "id": "fbih-zakon-o-vodama",
   "file": "fbih-zakon-o-vodama.txt",
   "title": "Zakon o vodama (FBiH)",
@@ -476,6 +487,17 @@
   "inForce": true,
   "sourceUrl": "https://kucz.ks.gov.ba/sites/kucz.ks.gov.ba/files/2025-03/zakon_o_zastiti_od_pozara_i_vatrogastvu_unsko-sanskog_kantona.pdf",
   "topic": "Požari"
+ },
+ {
+  "id": "fbih-zakon-o-zastiti-od-pozara",
+  "file": "fbih-zakon-o-zastiti-od-pozara.txt",
+  "title": "Zakon o zaštiti od požara i vatrogastvu FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 64/09 i izmjena iz oktobra 2025. (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://fbihvlada.gov.ba/bosanski/zakoni/2009/zakoni/39bos.htm",
+  "topic": "Požari",
+  "notice": "Čl. 112 i 114 uneseni su prema izmjeni proglašenoj 6. 10. 2025, a spajanje je urađeno za ovu aplikaciju. Izmjena je donesena nakon presuda Ustavnog suda FBiH; provjerite službeno glasilo prije primjene."
  },
  {
   "id": "fbih-zakon-o-radu",
@@ -588,6 +610,16 @@
   "gazette": "Sl. novine FBiH 2/98, 48/99, 61/22 (neslužbeni prečišćeni tekst)",
   "inForce": true,
   "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-upravnom-postupku-Federacije-BiH.html",
+  "topic": "Opći propisi"
+ },
+ {
+  "id": "fbih-zakon-o-upravnim-sporovima",
+  "file": "fbih-zakon-o-upravnim-sporovima.txt",
+  "title": "Zakon o upravnim sporovima FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 9/05 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-upravnim-sporovima-Federacije-BiH.html",
   "topic": "Opći propisi"
  },
  {
@@ -751,6 +783,16 @@
   "topic": "Radni odnosi"
  },
  {
+  "id": "fbih-zakon-o-reprezentativnosti",
+  "file": "fbih-zakon-o-reprezentativnosti.txt",
+  "title": "Zakon o reprezentativnosti sindikata i udruženja poslodavaca FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 103/21",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-reprezentativnosti-sindikata-i-udruzenja-poslodavaca-FBiH.html",
+  "topic": "Radni odnosi"
+ },
+ {
   "id": "bih-zakon-o-zabrani-diskriminacije",
   "file": "bih-zakon-o-zabrani-diskriminacije.txt",
   "title": "Zakon o zabrani diskriminacije BiH",
@@ -768,6 +810,37 @@
   "gazette": "Sl. novine FBiH 48/16 (neslužbeni prečišćeni tekst)",
   "inForce": true,
   "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-finansijskom-poslovanju-Federacije-BiH.html",
+  "topic": "Poslovanje preduzeća"
+ },
+ {
+  "id": "fbih-zakon-o-finansijskom-upravljanju-i-kontroli",
+  "file": "fbih-zakon-o-finansijskom-upravljanju-i-kontroli.txt",
+  "title": "Zakon o finansijskom upravljanju i kontroli u javnom sektoru FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 38/16",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-finansijskom-upravljanju-i-kontroli-u-javnom-sektoru-Federacije-BiH.html",
+  "topic": "Poslovanje preduzeća"
+ },
+ {
+  "id": "fbih-zakon-o-obligacionim-odnosima",
+  "file": "fbih-zakon-o-obligacionim-odnosima.txt",
+  "title": "Zakon o obligacionim odnosima (FBiH)",
+  "level": "FBiH",
+  "gazette": "Sl. list SFRJ 29/78, 39/85, 45/89, 57/89; Sl. list RBiH 2/92, 13/93, 13/94; Sl. novine FBiH 29/03, 42/11 (neslužbeni prečišćeni tekst)",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-obligacionim-odnosima-FBiH-RS.html",
+  "topic": "Poslovanje preduzeća",
+  "notice": "Preuzeti zakon bivše SFRJ: izrazi „savezni zakon“ i „društvena pravna lica“ su iz izvornika. Prikazan je tekst koji važi u FBiH, bez verzija za Republiku Srpsku."
+ },
+ {
+  "id": "fbih-zakon-o-zateznoj-kamati",
+  "file": "fbih-zakon-o-zateznoj-kamati.txt",
+  "title": "Zakon o visini stope zatezne kamate FBiH",
+  "level": "FBiH",
+  "gazette": "Sl. novine FBiH 18/20",
+  "inForce": true,
+  "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-visini-stope-zatezne-kamate-Federacije-BiH.html",
   "topic": "Poslovanje preduzeća"
  },
  {

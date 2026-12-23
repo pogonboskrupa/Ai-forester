@@ -45,4 +45,16 @@ describe('članovi za temu, bez obzira ko pita', () => {
     expect(orgAnchors('okolinska dozvola za pilanu')).toContain('fbih-uredba-okolinska-dozvola-prilozi#10');
     expect(orgAnchors('Kako se vrši doznaka stabala?')).toEqual([]);
   });
+  it('zastara, kašnjenje i reklamacija vode na tačne članove', () => {
+    expect(orgAnchors('kad zastarijeva dug kupca za drvo')).toEqual(['fbih-zakon-o-obligacionim-odnosima#374', 'fbih-zakon-o-obligacionim-odnosima#376', 'fbih-zakon-o-obligacionim-odnosima#371']);
+    expect(orgAnchors('kolika je zatezna kamata')).toContain('fbih-zakon-o-zateznoj-kamati#3');
+    expect(orgAnchors('reklamacija trupaca')).toContain('fbih-zakon-o-obligacionim-odnosima#481');
+    expect(orgAnchors('naknada radniku za gašenje požara')).toContain('fbih-zakon-o-zastiti-od-pozara#120');
+    expect(orgAnchors('zaštita šuma od požara')).toEqual([]);
+  });
+  it('zastara prekršaja i kašnjenje plaće ne vode na obligacione odnose', () => {
+    for (const q of ['zastarjelost prekršaja', 'zastara krivičnog djela', 'zastarjelost potraživanja iz radnog odnosa', 'kašnjenje plaće radnicima']) {
+      expect(orgAnchors(q).filter((id) => /obligacion|zateznoj/.test(id)), q).toEqual([]);
+    }
+  });
 });

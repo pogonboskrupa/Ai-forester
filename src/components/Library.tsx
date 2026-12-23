@@ -327,7 +327,7 @@ export function Library() {
               <h1>{law.title}</h1>
               <p class="muted">{law.gazette} · {law.articleCount} članova</p>
               <div class="row gap wrap">
-                {law.sourceUrl && <a class="btn sm" href={law.sourceUrl} target="_blank" rel="noreferrer noopener"><Icon name="external" size={14} /> Službeni izvor</a>}
+                {law.sourceUrl && <a class="btn sm" href={law.sourceUrl} target="_blank" rel="noreferrer noopener"><Icon name="external" size={14} /> Izvor</a>}
                 {law.custom && law.fileKey && (
                   <button class="btn sm" onClick={() => void openOriginal(law.fileKey!, law.file)}><Icon name="external" size={14} /> Izvorni PDF</button>
                 )}
