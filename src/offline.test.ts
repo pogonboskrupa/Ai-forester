@@ -120,7 +120,8 @@ describe.skipIf(!has)('odgovori bez AI-ja nad stvarnom bazom', () => {
   });
 
   it('pripremljen odgovor ne ide na pitanje o drugoj temi', () => {
-    expect(prepared('može li se prodati državna šuma')).toBeNull();
+    expect(prepared('može li se prodati državna šuma')?.id).toBe('promet-drzavne-sume');
+    expect(prepared('žalba na doznaku')).toBeNull();
     const own = faq.filter((f) => prepared(f.q)?.id !== f.id).map((f) => f.q);
     expect(own).toEqual([]);
   }, 30_000);
