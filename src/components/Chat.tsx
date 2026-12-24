@@ -89,8 +89,17 @@ export function Chat() {
     const el = logRef.current;
     if (el) atBottom.current = el.scrollHeight - el.scrollTop - el.clientHeight < 160;
   };
-  const toEnd = () => end.current?.scrollIntoView({ block: 'end', behavior: 'instant' as ScrollBehavior });
-  useEffect(() => { if (c?.messages.length && atBottom.current) toEnd(); }, [c?.messages.length, live?.text]);
+  // Gotov odgovor (bez AI-ja) stiže odjednom i čita se od početka, pa se na vrh dovodi pitanje; tekst koji se piše prati se do kraja.
+  const instant = live === null && c?.messages[c.messages.length - 1]?.role === 'assistant' && c.messages[c.messages.length - 1]?.kind !== 'ai';
+  const instantRef = useRef(instant);
+  instantRef.current = instant;
+  const toEnd = () => {
+    const asked = instantRef.current ? [...(logRef.current?.querySelectorAll('.msg-user') ?? [])].pop() : null;
+    const behavior = 'instant' as ScrollBehavior;
+    if (asked) asked.scrollIntoView({ block: 'start', behavior });
+    else end.current?.scrollIntoView({ block: 'end', behavior });
+  };
+  useEffect(() => { if (c?.messages.length && (atBottom.current || instant)) toEnd(); }, [c?.messages.length, live?.text]);
   useEffect(() => {
     atBottom.current = true;
     if (c?.messages.length) toEnd();

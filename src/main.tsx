@@ -1,3 +1,4 @@
+import { installStableTap } from './stableTap';
 import './fonts.css';
 import './style.css';
 import './shell.css';
@@ -88,6 +89,7 @@ function App() {
   );
 }
 
+installStableTap();
 render(<App />, document.getElementById('app')!);
 setupPwa();
 setupTabKeyboard();

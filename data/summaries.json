@@ -1775,5 +1775,42 @@
    "S oko 650 zaposlenih prag od 20% znači oko 130 članova (čl. 6)."
   ],
   "caution": "Reprezentativnost utvrđena prije ovog zakona ostaje na snazi (čl. 35)."
+ },
+ "eu-uredba-eudr": {
+  "overview": "Uredba EU 2023/1115 zabranjuje da se na tržište EU stavi drvo i proizvodi od drva ako potiču sa zemljišta iskrčenog poslije 31. 12. 2020, ako je šuma degradirana ili ako su nezakonito proizvedeni. Ne primjenjuje se direktno u BiH, ali pogađa svako drvo koje završi u EU.",
+  "points": [
+   "Uredba se za drvo primjenjuje od 30. decembra 2026. (čl. 38). Odgoda za mikro i mala preduzeća do 30. juna 2027. ne važi za proizvode od drva koje je pokrivala ranija uredba EU o drvu 995/2010 (čl. 38).",
+   "Tri uslova za stavljanje na tržište EU: proizvod nije povezan s deforestacijom, proizveden je po zakonima zemlje porijekla i pokriven je izjavom o dužnoj pažnji (čl. 3).",
+   "Kad drvo u EU prodaje firma izvan EU, obaveze gospodarskog subjekta ima prvo lice sa sjedištem u EU koje ga stavi u promet, dakle uvoznik ili kupac (čl. 7).",
+   "Taj subjekt prije uvoza prikuplja podatke, procjenjuje i smanjuje rizik i podnosi izjavu o dužnoj pažnji u informacijski sistem EU (čl. 4, 8).",
+   "Za proizvode iz zemalja niskog rizika važi pojednostavljen postupak: procjena i smanjenje rizika nisu potrebni, ali prikupljanje podataka jeste (čl. 13).",
+   "Podaci i izjave čuvaju se pet godina (čl. 4, 9).",
+   "Kazne propisuju države članice. Najviša novčana kazna za firmu mora biti najmanje 4% godišnjeg prometa u EU, uz oduzimanje robe i prihoda i privremeno isključenje iz javnih nabavki (čl. 25)."
+  ],
+  "forestry": [
+   "Kupac iz EU će od ŠPD-a tražiti: vrstu drveta s naučnim nazivom, količinu, zemlju proizvodnje, geolokaciju sječe, datum ili period sječe i dokaze o zakonitosti (čl. 9).",
+   "Geolokacija su koordinate zemljišne čestice s najmanje šest decimala. Za čestice veće od 4 hektara koje daju drvo potreban je poligon, a ne samo jedna tačka (čl. 2).",
+   "Zakonitost obuhvata prava korištenja zemljišta, zaštitu okoliša, propise o šumama i sječi, prava trećih lica i radnika, te poreze, carinu i antikorupciju (čl. 2).",
+   "Deforestacija je pretvaranje šume u poljoprivredno zemljište. Redovna sječa po planu, uz obnovu šume, nije deforestacija (čl. 2).",
+   "Degradacija znači pretvaranje primarne ili prirodno obnovljene šume u plantažu, ili takve šume u drugo pošumljeno zemljište (čl. 2)."
+  ],
+  "wood": [
+   "Pilana koja izvozi u EU mora za svaku pošiljku znati sve čestice s kojih drvo potiče. Ako je ijedna povezana s deforestacijom, isključuje se sva roba s te čestice (čl. 9).",
+   "Miješanje s drvetom nepoznatog porijekla ukida pojednostavljen postupak, zato drvo nepoznatog porijekla držite odvojeno (čl. 13)."
+  ],
+  "caution": "Ko tačno ima koju obavezu zavisi od ugovora i pariteta isporuke, pa to dogovorite s kupcem iz EU. Uredba ne traži da ŠPD iz BiH sam podnosi izjavu kad je uvoznik iz EU."
+ },
+ "eu-uredba-eudr-prilozi": {
+  "overview": "Popis proizvoda od drva na koje se EUDR odnosi, sadržaj izjave o dužnoj pažnji i razvrstavanje zemalja po riziku. Bosna i Hercegovina je zemlja niskog rizika.",
+  "points": [
+   "EU je Bosnu i Hercegovinu razvrstala u zemlje niskog rizika (dio 5). Uvoznik zato može koristiti pojednostavljen postupak dužne pažnje.",
+   "Obuhvaćeni su ogrjevno drvo, pelet, sječka i piljevina (4401), drveni ugljen (4402), trupci (4403), pragovi (4406), rezana građa (4407), furnir i ploče (dio 1).",
+   "Obuhvaćeni su i palete i ambalaža (4415), građevinska stolarija (4418), papir, drvena sjedala i namještaj (dio 2).",
+   "Izjava o dužnoj pažnji sadrži podatke o subjektu, oznaku i opis robe s naučnim nazivom, količinu, zemlju proizvodnje i geolokaciju svih čestica (dio 3)."
+  ],
+  "wood": [
+   "Ambalaža koja samo nosi ili štiti drugi proizvod nije obuhvaćena, a paleta koja se prodaje kao roba jeste (dio 2)."
+  ],
+  "caution": "Popis je iz verzije od 26. 12. 2025. Izmjena iz 2026 (2026/2102) mijenja dio oznaka, između ostalog za sjedala i za polovnu robu, i nije unesena. Uneseni su samo redovi za drvo."
  }
 }

@@ -4,7 +4,7 @@ import { fold, tokenize } from './text';
 
 // Specifičniji nivo ima prednost kod sukoba normi: USK > FBiH > BiH.
 // Interni akti ŠPD: blago iznad BiH, ispod zakona kantona (zakon je iznad internog akta).
-const LEVEL_BOOST = { USK: 1.3, FBiH: 1.1, ŠPD: 1.05, BiH: 1 } as const;
+const LEVEL_BOOST = { USK: 1.3, FBiH: 1.1, ŠPD: 1.05, BiH: 1, EU: 0.9 } as const;
 
 // Narodni izrazi koji se ne poklapaju s terminologijom propisa (npr. "prijevoz" -> "otpremni iskaz").
 const SYNONYMS: Record<string, string> = {
@@ -30,7 +30,7 @@ const SYNONYMS: Record<string, string> = {
 // u upitima koji nisu o tim temama; za upite o radu/poslovanju rangiraju se normalno.
 export const BUSINESS_TOPICS: ReadonlySet<string> = new Set(['Radni odnosi', 'Poslovanje preduzeća', 'Opći propisi', 'Kancelarijsko poslovanje', 'Zemljište i gradnja']);
 const BUSINESS_QUERY =
-  /(radn|zaposl|ugovor o radu|otkaz|odmor|plat[aeiu]\b|place\b|sindikat|kolektiv|prekovrem|disciplin|mobing|nadzorn|uprav\w* odbor|direktor|skupstin|drustv|racunovod|revizij|nabavk|tender|pristup\w* informac|upravn\w* postup|zalb|prekrsajn\w* (postup|nalog)|zastarjel|poslovn|javn\w* preduze|doprinos|zastit\w* na radu|povred\w* na radu|elektronsk|potpis|arhiv|dokument|licn\w* podat|kancelarij|urudzb|djelovodnik|dopis|pisarnic|protokol|eksproprij|krivicn|penzij|strajk|diskrimin|koncesij|gradenj|gradevin|urbanist|zastitn\w* pojas|javn\w* cest|magistraln|regionaln\w* cest|poljoprivredn\w* zemljist|inspekcijsk\w* nadzor|inspektor|insolvent|blagajn|zastara|zastarij|potrazivanj|kamat|reklamacij|(raskid|neispunjenj)\w* ugovor|upravn\w* spor|nakna\w* stet|bankarsk\w* garancij|finansijsk\w* upravljanj|\bfuk\b|reprezentativn)/;
+  /(radn|zaposl|ugovor o radu|otkaz|odmor|plat[aeiu]\b|place\b|sindikat|kolektiv|prekovrem|disciplin|mobing|nadzorn|uprav\w* odbor|direktor|skupstin|drustv|racunovod|revizij|nabavk|tender|pristup\w* informac|upravn\w* postup|zalb|prekrsajn\w* (postup|nalog)|zastarjel|poslovn|javn\w* preduze|doprinos|zastit\w* na radu|povred\w* na radu|elektronsk|potpis|arhiv|dokument|licn\w* podat|kancelarij|urudzb|djelovodnik|dopis|pisarnic|protokol|eksproprij|krivicn|penzij|strajk|diskrimin|koncesij|gradj?enj|gradj?evin|urbanist|zastitn\w* pojas|javn\w* cest|magistraln|regionaln\w* cest|poljoprivredn\w* zemljist|inspekcijsk\w* nadzor|inspektor|insolvent|blagajn|zastara|zastarij|potrazivanj|kamat|reklamacij|(raskid|neispunjenj)\w* ugovor|upravn\w* spor|nakna\w* stet|bankarsk\w* garancij|finansijsk\w* upravljanj|\bfuk\b|reprezentativn)/;
 const DEMOTE = 0.4;
 let businessLaws: ReadonlySet<string> = new Set();
 export const setBusinessLaws = (ids: Iterable<string>): void => {

@@ -2,7 +2,8 @@ import { currentId } from './movedArticles';
 import { batch, computed, effect, signal } from '@preact/signals';
 import type MiniSearch from 'minisearch';
 import type { Article, Conversation, FaqEntry, LawInfo, Msg, Project, UserLaw } from './types';
-import { buildFaqIndex, extractiveAnswer, matchFaq } from './answer';
+import { buildFaqIndex, matchFaq } from './answer';
+import { answerOffline, articleAnswer, buildKnowledge, faqFits, findArticle, relatedQuestions, standaloneQuestion, type Knowledge } from './offline';
 import { orgAnchors } from './org';
 import { findSummaryLaw, summaryMarkdown } from './summary';
 import { BUSINESS_TOPICS, setBusinessLaws } from './search';
@@ -20,6 +21,7 @@ export type View = 'chat' | 'library' | 'project' | 'settings' | 'import' | 'too
 
 const uid = () => crypto.randomUUID();
 const CONTEXT_K = 8;
+const OFFLINE_K = 40; // bez AI-ja se više kandidata ponovo rangira po stavovima
 const HISTORY_TURNS = 8;
 
 export const articles = signal<Article[]>([]);
@@ -63,6 +65,10 @@ export function toast(text: string, kind: Toast['kind'] = 'ok'): void {
 
 const search = createSearchIndex();
 let faqIndex: MiniSearch<FaqEntry> | null = null;
+/** Pročitano znanje (rezimei, definicije) za odgovaranje bez AI-ja; obnavlja se kad se promijene propisi. */
+let knowledgeCache: Knowledge | null = null;
+const knowledge = (): Knowledge => (knowledgeCache ??= buildKnowledge(laws.value, articles.value));
+const warmUp = (delay: number): void => { whenIdle(() => void search.warm().then(() => { whenIdle(() => void knowledge(), 200); }), delay); };
 const byId = computed(() => new Map(articles.value.map((a) => [a.id, a])));
 export const articleById = (id: string) => byId.value.get(currentId(id));
 export const lawById = (id: string) => laws.value.find((l) => l.id === id);
@@ -97,7 +103,7 @@ export async function init(): Promise<void> {
     rebuildCorpus();
     faqIndex = buildFaqIndex(f);
     ready.value = true;
-    whenIdle(() => void search.warm(), 800); // indeks pretrage se gradi poslije prvog prikaza, u malim komadima
+    warmUp(800); // indeks pretrage se gradi poslije prvog prikaza, u malim komadima
   } catch {
     loadError.value = 'Baza propisa nije učitana. Provjerite internet vezu i osvježite stranicu.';
     return;
@@ -130,7 +136,8 @@ function rebuildCorpus(): void {
   });
   setBusinessLaws(laws.value.filter((l) => l.topic && BUSINESS_TOPICS.has(l.topic)).map((l) => l.id));
   search.setArticles(all);
-  if (ready.value) whenIdle(() => void search.warm(), 300); // korpus se promijenio: indeks se obnavlja u praznom hodu
+  knowledgeCache = null;
+  if (ready.value) warmUp(300); // korpus se promijenio: indeks se obnavlja u praznom hodu
 }
 
 export async function addUserLaws(items: UserLaw[]): Promise<void> {
@@ -280,10 +287,22 @@ async function generate(convId: string, question: string, history: Msg[], opts: 
     return;
   }
 
-  // 1) Provjereni odgovor iz baze čestih pitanja: trenutan, besplatan, isti svaki put.
-  const hit = !opts.forceAi && faqIndex ? matchFaq(faqIndex, faq.value, question) : null;
+  const askedBefore = history.filter((m) => m.role === 'user').map((m) => m.text);
+  const full = standaloneQuestion(question, askedBefore);
+  const lastReply = [...history].reverse().find((m) => m.role === 'assistant');
+
+  // 1) Bez AI-ja: traži se tačno određen član ("član 33 zakona o šumama").
+  const exact = useAi ? null : findArticle(question, laws.value, (id) => byId.value.get(id), lastReply?.sourceIds[0]?.split('#')[0]);
+  if (exact) {
+    finish({ ...articleAnswer(exact, articleById), id: msgId, role: 'assistant', kind: 'search', model: 'Tekst člana', ts: Date.now() });
+    return;
+  }
+
+  // 2) Provjereni odgovor iz baze čestih pitanja: trenutan, besplatan, isti svaki put.
+  const match = !opts.forceAi && faqIndex ? matchFaq(faqIndex, faq.value, full) : null;
+  const hit = match && match.answer !== lastReply?.text && faqFits(knowledge(), full, match) ? match : null;
   if (hit) {
-    finish({ id: msgId, role: 'assistant', text: hit.answer, sourceIds: hit.sourceIds, kind: 'faq', model: hit.reviewed ? 'Provjeren odgovor' : 'Pripremljen odgovor · nacrt', ts: Date.now() });
+    finish({ id: msgId, role: 'assistant', text: hit.answer, sourceIds: hit.sourceIds, related: relatedQuestions(knowledge(), full, faq.value, hit.id), kind: 'faq', model: hit.reviewed ? 'Provjeren odgovor' : 'Pripremljen odgovor · nacrt', ts: Date.now() });
     return;
   }
 
@@ -297,17 +316,20 @@ async function generate(convId: string, question: string, history: Msg[], opts: 
   const pins = orgAnchors(question)
     .map(articleById)
     .filter((a): a is Article => !!a && (!scope || scope.includes(a.lawId)));
+
+  // 3) Bez AI-ja: tvrdnje iz rezimea i najbolji stavovi iz propisa.
+  if (!useAi) {
+    const candidates = search.search(full, OFFLINE_K, scope);
+    const { text, sourceIds, related } = answerOffline({ question: full, knowledge: knowledge(), candidates, pins, byId: articleById, faq: faq.value, scope });
+    finish({ id: msgId, role: 'assistant', text, sourceIds, related, kind: 'search', model: 'Bez AI', ts: Date.now() });
+    return;
+  }
+
   const found = search.search(retrievalQuery(question, history), CONTEXT_K, scope).filter((a) => !pins.some((p) => p.id === a.id));
   const ctx = withAmendments([...pins, ...found].slice(0, CONTEXT_K), CONTEXT_K + 3);
   const base = { id: msgId, role: 'assistant' as const, sourceIds: ctx.map((a) => a.id), ts: Date.now() };
 
-  // 2) Bez AI-ja: izdvojene odredbe iz pretrage.
-  if (!useAi) {
-    finish({ ...base, text: extractiveAnswer(question, ctx), kind: 'search', model: 'Pretraga (bez AI)' });
-    return;
-  }
-
-  // 3) AI odgovor uz streaming.
+  // 4) AI odgovor uz streaming.
   controller = new AbortController();
   streaming.value = { convId, msgId, text: '' };
   let reply: Msg;

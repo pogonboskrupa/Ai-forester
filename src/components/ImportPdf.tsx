@@ -6,7 +6,7 @@ import { addUserLaws, drawerOpen, laws, libraryFocus, toast, view } from '../sto
 import type { Level } from '../types';
 import { Icon } from './Icon';
 
-const LEVELS: Level[] = ['USK', 'FBiH', 'BiH'];
+const LEVELS: Level[] = ['USK', 'FBiH', 'BiH', 'EU'];
 const TOPICS = ['Šumarstvo', 'Sjeme i rasadnici', 'Lovstvo', 'Okoliš', 'Vode', 'Požari', 'Zdravlje bilja', 'Ostalo'];
 const MAX_MB = 40;
 

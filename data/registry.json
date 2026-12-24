@@ -852,5 +852,27 @@
   "inForce": true,
   "sourceUrl": "https://advokat-prnjavorac.com/Zakon-o-arhivskoj-gradji-Federacije-BiH.html",
   "topic": "Kancelarijsko poslovanje"
+ },
+ {
+  "id": "eu-uredba-eudr",
+  "file": "eu-uredba-eudr.txt",
+  "title": "Uredba EU o proizvodima bez deforestacije (EUDR)",
+  "level": "EU",
+  "gazette": "SL EU L 150/2023, 2023/1115; izmjene 2024/3234 i 2025/2650",
+  "inForce": true,
+  "sourceUrl": "https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:02023R1115-20260918",
+  "topic": "Šumarstvo",
+  "notice": "Prečišćeni tekst EUR-Lexa od 26. 12. 2025. na hrvatskom jeziku. Prilog I. je poslije izmijenjen Delegiranom uredbom (EU) 2026/2102 (na snazi od 18. 9. 2026), koja nije unesena: provjerite popis proizvoda na EUR-Lexu. Članci uredbe ovdje su označeni kao „član“."
+ },
+ {
+  "id": "eu-uredba-eudr-prilozi",
+  "file": "eu-uredba-eudr-prilozi.txt",
+  "title": "EUDR – prilozi i popis zemalja po riziku",
+  "level": "EU",
+  "gazette": "SL EU 2023/1115, prilozi I–III; 2025/1093",
+  "inForce": true,
+  "sourceUrl": "https://eur-lex.europa.eu/legal-content/HR/TXT/?uri=CELEX:02023R1115-20260918",
+  "topic": "Šumarstvo",
+  "notice": "Prečišćeni tekst EUR-Lexa od 26. 12. 2025. na hrvatskom jeziku. Prilog I. je poslije izmijenjen Delegiranom uredbom (EU) 2026/2102 (na snazi od 18. 9. 2026), koja nije unesena: provjerite popis proizvoda na EUR-Lexu. Članci uredbe ovdje su označeni kao „član“."
  }
 ]

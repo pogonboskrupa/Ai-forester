@@ -12,7 +12,7 @@ import { LawRow } from './LawRow';
 import { Icon } from './Icon';
 import { LawSummaryCard } from './LawSummary';
 
-const LEVELS: Level[] = ['USK', 'FBiH', 'BiH'];
+const LEVELS: Level[] = ['USK', 'FBiH', 'BiH', 'EU'];
 
 /** Odgovor s klikabilnim citatima [n] koji otvaraju član u bočnom panelu. */
 function FaqAnswer({ f }: { f: FaqEntry }) {
