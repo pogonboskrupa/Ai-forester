@@ -865,5 +865,443 @@
     ],
     "answer": "Na gotovo sve proizvode od drva:\n- ogrjevno drvo, pelet, sječka, piljevina, drveni ugljen, **trupci**, pragovi, **rezana građa**, furnir, ploče [@eu-uredba-eudr-prilozi#1]\n- palete i ambalaža koje se prodaju kao roba, građevinska stolarija, papir, drveni namještaj [@eu-uredba-eudr-prilozi#2]\n\nAmbalaža koja samo nosi ili štiti drugi proizvod nije obuhvaćena [@eu-uredba-eudr-prilozi#2].\n\nPopis je u septembru 2026. djelimično izmijenjen, a ta izmjena nije u aplikaciji. Za konkretnu carinsku oznaku provjerite važeći Prilog I na EUR-Lexu.",
     "reviewed": false
+  },
+  {
+    "id": "promet-drzavne-sume",
+    "topic": "Zemljište i gradnja",
+    "q": "Može li se državna šuma prodati, kupiti ili privatizovati?",
+    "alt": [
+      "mogu li kupiti dio državne šume",
+      "prodaja državne šume",
+      "kupovina državne šume",
+      "privatizacija šuma",
+      "zamjena državnog šumskog zemljišta"
+    ],
+    "answer": "**Ne.** Promet državnih šuma i šumskog zemljišta je zabranjen, a ugovor suprotan zakonu je **ništavan** [@usk-zakon-o-sumama#48].\n\n- **Izuzetak** je promet samo u svrhu arondacije i komasacije [@usk-zakon-o-sumama#48].\n- Državne šume ne mogu biti predmet **privatizacije** [@usk-zakon-o-sumama#48].\n- Nije dozvoljen ni direktni ni indirektni prenos vlasništva i drugih stvarnih prava [@usk-zakon-o-sumama#43].\n- Ranije pravo upravljanja, korištenja ili raspolaganja ne može se pretvoriti u pravo vlasništva [@usk-zakon-o-sumama#43].",
+    "reviewed": false
+  },
+  {
+    "id": "zauzimanje-sume",
+    "topic": "Zemljište i gradnja",
+    "q": "Šta kad neko bespravno zauzme državnu šumu ili šumsko zemljište?",
+    "alt": [
+      "uzurpacija šumskog zemljišta",
+      "bespravno zauzeto šumsko zemljište",
+      "neovlašteno zauzimanje šume",
+      "komšija ogradio državnu šumu"
+    ],
+    "answer": "Svako neovlašteno zauzimanje državne šume i šumskog zemljišta je **zabranjeno i kažnjivo** [@usk-zakon-o-sumama#47].\n\n- Bespravni korisnik mora napustiti zemljište **odmah po prijemu naloga** šumarskog inspektora ili čuvara šuma [@usk-zakon-o-sumama#47].\n- Bespravno korištenje ne vodi do vlasništva: prenos vlasništva nad državnom šumom nije dozvoljen [@usk-zakon-o-sumama#43].\n- Ako granica na terenu nije jasna, prvo je treba utvrditi po propisima o premjeru i katastru nekretnina [@usk-zakon-o-sumama#49].",
+    "reviewed": false
+  },
+  {
+    "id": "granice-suma",
+    "topic": "Zemljište i gradnja",
+    "q": "Ko obilježava i održava granice državnih šuma?",
+    "alt": [
+      "obilježavanje granice šume",
+      "granični znakovi u šumi",
+      "granica državne i privatne šume",
+      "neutvrđena granica šume"
+    ],
+    "answer": "Obilježavanje granica te čuvanje i održavanje graničnih znakova obavlja **korisnik šuma** [@usk-zakon-o-sumama#49].\n\n- Granice moraju biti obilježene **vidnim i trajnim znakovima** [@usk-zakon-o-sumama#49].\n- Neutvrđene granice utvrđuju se po propisima o premjeru i katastru, ucrtavaju u katastarske planove i provode kroz općinski katastarski operat [@usk-zakon-o-sumama#49].\n- Doznaka i sječa **nisu dozvoljene** u dijelovima šume gdje granice nisu utvrđene i propisno obilježene [@usk-zakon-o-sumama#14].",
+    "reviewed": false
+  },
+  {
+    "id": "vozila-u-sumi",
+    "topic": "Korištenje šume",
+    "q": "Smije li se voziti motornim vozilom ili biciklom po šumi i šumskom putu?",
+    "alt": [
+      "vožnja šumskim putem",
+      "kvad u šumi",
+      "motor kros u šumi",
+      "auto na šumskom putu",
+      "moto trka u šumi",
+      "biciklizam u šumi"
+    ],
+    "answer": "**Motorna vozila u pravilu ne smiju** u šumu ni na šumske puteve [@usk-zakon-o-sumama#41].\n\n**Dozvoljeno je** za gospodarenje šumama i nadzor, spašavanje, policijske istrage, vojne manevre, zaštitu od prirodnih katastrofa, pristup vlasnika, korisnika i pojedinaca zemljištu za koje su odgovorni, te za lokalno stanovništvo [@usk-zakon-o-sumama#41].\n\n- Vlasnik ili korisnik šuma može trećem licu **dogovorom** dozvoliti kretanje šumskim putem, i uz naknadu [@usk-zakon-o-sumama#41].\n- Za organizovane biciklističke i moto trke potrebna je dozvola korisnika ili vlasnika [@usk-zakon-o-sumama#41].\n- **Bicikli** su dozvoljeni na označenim vlakama i drugim rutama [@usk-zakon-o-sumama#41].\n- Štetu na šumskom putu nadoknađuje onaj ko ju je napravio [@usk-zakon-o-sumama#41].",
+    "reviewed": false
+  },
+  {
+    "id": "tehnicki-prijem",
+    "topic": "Doznaka i sječa",
+    "q": "Kako i kada se vrši tehnički prijem radova u šumi?",
+    "alt": [
+      "kontrola pošumljavanja",
+      "tehnički prijem radova",
+      "kolaudacija pošumljavanja",
+      "komisija za tehnički prijem",
+      "prijem radova po projektu za izvođenje"
+    ],
+    "answer": "Zahtjev se podnosi Upravi za šumarstvo **najkasnije 5 dana** od završetka radova, a prijem se vrši **najkasnije 30 dana** od okončanja radova [@usk-zakon-o-sumama#17].\n\n- **Komisija** ima tri člana: izrađivač projekta za izvođenje i dva predstavnika Uprave sa položenim stručnim ispitom [@usk-zakon-o-sumama#17].\n- **Nedostaci** se otklanjaju u roku koji odredi komisija, a zatim slijedi ponovni pregled [@usk-zakon-o-sumama#17].\n- **Pošumljavanje** se prima **dvije godine** nakon završetka radova (kolaudacija) [@usk-zakon-o-sumama#17].\n- Zapisnik se u roku od **8 dana** dostavlja i šumarskom inspektoru [@usk-zakon-o-sumama#17].",
+    "reviewed": false
+  },
+  {
+    "id": "strucni-sumarski-ispit",
+    "topic": "Uprava za šumarstvo",
+    "q": "Ko može polagati stručni šumarski ispit i ko ga je oslobođen?",
+    "alt": [
+      "stručni ispit šumarstvo",
+      "uslovi za stručni ispit",
+      "oslobođen stručnog ispita",
+      "polaganje stručnog ispita za inženjera šumarstva"
+    ],
+    "answer": "**Polagati mogu** diplomirani inženjeri (VII stepen), masteri i bachelori šumarstva sa **najmanje 1 godinom** radnog iskustva u struci [@usk-zakon-o-sumama#19].\n\n**Oslobođeni su** inženjeri, masteri i bachelori sa **više od 10 godina** iskustva u struci nakon sticanja zvanja, te magistri i doktori šumarskih nauka [@usk-zakon-o-sumama#19].\n\nUslove i način polaganja propisuje ministar pravilnikom [@usk-zakon-o-sumama#19]. Položen ispit je, uz ostalo, uslov za doznaku u državnim šumama [@usk-zakon-o-sumama#14].",
+    "reviewed": false
+  },
+  {
+    "id": "ko-izvodi-radove",
+    "topic": "Doznaka i sječa",
+    "q": "Ko smije izvoditi radove u šumi i može li građanin sam izrađivati ogrjev?",
+    "alt": [
+      "izvođači radova u šumarstvu",
+      "samoizrada ogrjeva",
+      "samoizrada drva u državnoj šumi",
+      "ogrjevno drvo do 20 m3"
+    ],
+    "answer": "Radove u šumi izvode fizička lica **obučena** za te poslove [@usk-zakon-o-sumama#18].\n\n**Izuzetak za ogrjev:** iz posječenih stabala, za vlastite potrebe i **do 20 m³**, mogu ga izrađivati vlasnik u svojoj šumi i građanin u državnoj šumi uz **dozvolu i nadzor korisnika šuma**. Rade na vlastitu odgovornost uz potpisanu izjavu i moraju uspostaviti šumski red [@usk-zakon-o-sumama#18].\n\n**Pravna lica** moraju obezbijediti mjere zaštite na radu i protivpožarne zaštite, te adekvatnu obuku zaposlenih [@usk-zakon-o-sumama#18].",
+    "reviewed": false
+  },
+  {
+    "id": "sanitarna-sjeca-rok",
+    "topic": "Uzgoj i zaštita",
+    "q": "Do kada se moraju posjeći zaražena i izvaljena stabla?",
+    "alt": [
+      "potkornjak napao smrče do kada posjeći",
+      "sanitarni užici rok",
+      "rok za sanitarnu sječu",
+      "izvale i vjetrolomi",
+      "stabla napadnuta potkornjakom"
+    ],
+    "answer": "- Sanitarni užici nastali **tokom zime**: najkasnije do **30. aprila** [@usk-pravilnik-sumski-red#3].\n- Nastali **kasnije**: do kraja tekuće godine [@usk-pravilnik-sumski-red#3].\n\nTo važi za živa, a zaražena i insektima napadnuta, veoma oštećena ili izvaljena stabla [@usk-pravilnik-sumski-red#3]. Oblovina i panjevi četinara i brijesta koraju se od **1. aprila do 1. novembra** [@usk-pravilnik-sumski-red#5].",
+    "reviewed": false
+  },
+  {
+    "id": "smjer-obaranja",
+    "topic": "Doznaka i sječa",
+    "q": "U kojem smjeru se obaraju stabla?",
+    "alt": [
+      "obaranje stabala uzbrdo",
+      "obaranje stabla niz brdo",
+      "pravac obaranja stabla"
+    ],
+    "answer": "U smjeru u kojem nastaje **najmanje štete** na podmlatku, susjednim stablima i zemljištu [@usk-pravilnik-sumski-red#4]. Na strmom terenu to je u pravilu **uzbrdo** [@usk-pravilnik-sumski-red#4] [@usk-pravilnik-doznaka#8].\n\n**Na stranu ili niz brdo** se smije izuzetno, ako se time izbjegava opasnost za život, bolje štiti sastojina ili oboreno stablo čuva od oštećenja [@usk-pravilnik-doznaka#8].\n\nKad stablo na strmom terenu ne može uzbrdo, doznačar pravac obaranja obilježava **strelicom**. U mladicima se prije sječe krešu donje grane krošnje [@usk-pravilnik-sumski-red#4].",
+    "reviewed": false
+  },
+  {
+    "id": "sumski-red-granje",
+    "topic": "Doznaka i sječa",
+    "q": "Šta se radi s granjem i ovršcima nakon sječe?",
+    "alt": [
+      "šumski red granje",
+      "slaganje granja poslije sječe",
+      "ovršci na sječini",
+      "gomile granja u šumi"
+    ],
+    "answer": "**Četinari:** granje i ovršci (deblji kraj ispod 7 cm) i kora slažu se u gomile, debljim krajevima prema unutra [@usk-pravilnik-sumski-red#5].\n\n**Lišćari:** granje i ovršci skraćuju se do **1 m** i ravnomjerno razbacuju po sječini [@usk-pravilnik-sumski-red#5].\n\n**Gomila ne smije biti** na podmlatku, uz živa stabla, u vodotoku, iznad izvorišta ni bliže od **10 m** od saobraćajnice [@usk-pravilnik-sumski-red#5].",
+    "reviewed": false
+  },
+  {
+    "id": "legitimacija-cuvara",
+    "topic": "Čuvarska služba",
+    "q": "Ko izdaje legitimaciju čuvaru šuma i šta ako se izgubi?",
+    "alt": [
+      "službena legitimacija lugara",
+      "izgubljena legitimacija čuvara šuma",
+      "zamjena legitimacije"
+    ],
+    "answer": "Izdaje je **nadležna kantonalna uprava** na osnovu rješenja o rasporedu na radno mjesto čuvara šuma [@usk-pravilnik-cuvari#6].\n\n- **Gubitak:** nova se traži od Uprave uz pismeno obrazloženje nestanka [@usk-pravilnik-cuvari#7].\n- **Oštećenje ili promjena podataka:** čuvar se javlja Upravi radi zamjene [@usk-pravilnik-cuvari#7].\n- **Prestanak rada** na tom mjestu: legitimacija se vraća Upravi [@usk-pravilnik-cuvari#7].",
+    "reviewed": false
+  },
+  {
+    "id": "steta-od-divljaci",
+    "topic": "Naknade",
+    "q": "Kome i u kojem roku se prijavljuje šteta od divljači i ko je plaća?",
+    "alt": [
+      "divlje svinje uništile kukuruz",
+      "divljač uništila usjev",
+      "medvjed uništio košnice",
+      "šteta od divljači",
+      "divlje svinje napravile štetu",
+      "šteta od medvjeda",
+      "naknada za štetu od divljači",
+      "medvjed napao stoku"
+    ],
+    "answer": "Prijava ide **kantonalnom ministarstvu odmah, a najkasnije za 3 dana** od nastanka štete. Ministarstvo zatim u roku od 3 dana određuje komisiju od tri člana [@fbih-zakon-o-lovstvu#73].\n\n**Ko plaća** [@fbih-zakon-o-lovstvu#70]:\n- divljač zaštićena **lovostajem**: korisnik lovišta, ako je oštećeni preduzeo propisane mjere zaštite\n- divljač pod **stalnom ili privremenom zabranom lova**: onaj ko je propisao zabranu\n- **medvjed** na utvrđenom uzgojnom području: Federacija 45 %, kantoni 25 %, korisnik lovišta 30 %\n\n**Nema naknade** za štetu od medvjeda na stoci bez pastira i tamo gdje je paša zabranjena. Oštećeni mora **sačuvati tragove** [@fbih-zakon-o-lovstvu#70].\n\nMinistarstvo prvo pokušava sporazum, koji ima snagu izvršnog naslova. Bez sporazuma slijedi tužba sudu [@fbih-zakon-o-lovstvu#74].",
+    "reviewed": false
+  },
+  {
+    "id": "krivolov-steta",
+    "topic": "Kazne",
+    "q": "Ko nadoknađuje štetu od krivolova?",
+    "alt": [
+      "krivolov",
+      "bespravni lov odšteta",
+      "odštetni cjenovnik divljač",
+      "nezakonit odstrel divljači"
+    ],
+    "answer": "Lice koje bespravnim lovom ili na drugi nezakonit način odstrijeli ili ošteti divljač plaća štetu **korisniku lovišta** u kojem divljač stalno boravi, prema **odštetnom cjenovniku** koji donosi federalni ministar [@fbih-zakon-o-lovstvu#72].\n\nSporove rješava nadležni sud, prema mjestu nastanka štete [@fbih-zakon-o-lovstvu#72].\n\nZa štetu koju pri lovu naprave **lovci i pomoćnici** odgovara korisnik lovišta, uz pravo regresa od njih [@fbih-zakon-o-lovstvu#71].",
+    "reviewed": false
+  },
+  {
+    "id": "prekrsajni-nalog",
+    "topic": "Kazne",
+    "q": "Šta uraditi kad dobijem prekršajni nalog i koji je rok?",
+    "alt": [
+      "prekršajni nalog",
+      "rok za prekršajni nalog",
+      "osporavanje prekršajnog naloga",
+      "šta ako ne platim prekršajni nalog",
+      "žalba na kaznu"
+    ],
+    "answer": "Imate **8 dana od uručenja** da platite ili **zatražite sudsko odlučivanje** [@fbih-zakon-o-prekrsajima#55].\n\n- **Plaćanje** znači prihvatanje odgovornosti; kasnije nema žalbe ni na visinu kazne [@fbih-zakon-o-prekrsajima#57].\n- **Ako ne uradite ništa**, nalog postaje konačan i izvršan, uz dodatnu taksu od **20 KM** [@fbih-zakon-o-prekrsajima#58].\n- **Ako tražite sud, a ne dođete na usmeni pretres**, smatra se da ste prihvatili odgovornost [@fbih-zakon-o-prekrsajima#66].\n- Na sudsko **rješenje o prekršaju** žalba se podnosi u roku od **15 dana** [@fbih-zakon-o-prekrsajima#81], sudu koji ga je donio [@fbih-zakon-o-prekrsajima#83].",
+    "reviewed": false
+  },
+  {
+    "id": "zalba-inspekcija",
+    "topic": "Kancelarijsko poslovanje",
+    "q": "Koji je rok za žalbu na rješenje kantonalnog inspektora i odlaže li ona izvršenje?",
+    "alt": [
+      "žalba na rješenje inspektora",
+      "žalba na inspekcijsko rješenje",
+      "žalba protiv šumarske inspekcije",
+      "odlaže li žalba rješenje inspekcije"
+    ],
+    "answer": "Rok je **8 dana** od prijema rješenja, ako zakonom nije drugačije određeno [@usk-zakon-o-inspekcijama#143].\n\n- **Ko rješava:** kod rješenja po kantonalnim propisima nadležno kantonalno ministarstvo, ako zakonom nije određen drugi organ [@usk-zakon-o-inspekcijama#143], i to u roku od **30 dana** [@usk-zakon-o-inspekcijama#144].\n- **Izvršenje:** žalba ga **u pravilu odgađa**, uz zakonske izuzetke [@usk-zakon-o-inspekcijama#143].\n- **Zabrana rada:** žalba ne odlaže izvršenje, npr. kod opasnosti po život i zdravlje ili rada bez odobrenja [@usk-zakon-o-inspekcijama#129].\n\nUvijek provjerite pouku o pravnom lijeku u samom rješenju.",
+    "reviewed": false
+  },
+  {
+    "id": "inspekcija-dolazak",
+    "topic": "Kancelarijsko poslovanje",
+    "q": "Smije li inspekcija doći nenajavljeno i šta joj moramo dati na uvid?",
+    "alt": [
+      "inspektor došao bez najave",
+      "inspekcija bez najave",
+      "nenajavljena inspekcija",
+      "dolazak inspektora",
+      "šta inspektor smije tražiti",
+      "dokumentacija za inspekciju"
+    ],
+    "answer": "**Da.** Kantonalni inspektor može doći bez najave u toku radnog vremena, a izuzetno i izvan njega ako je to opravdano i navedeno u nalogu [@usk-zakon-o-inspekcijama#101].\n\n- **Nalog** se ne predaje, ali se na vaš zahtjev **predočava**. Na njega nema žalbe [@usk-zakon-o-inspekcijama#94].\n- Preduzeće **mora odrediti lice** koje sudjeluje u nadzoru i daje na uvid poslovne knjige i dokumentaciju [@usk-zakon-o-inspekcijama#98].\n- Podatke inspektor može tražiti i od drugih zaposlenih [@usk-zakon-o-inspekcijama#98].\n- Ako se pregled ne završi u radnom vremenu, prostor ili oprema mogu se privremeno zapečatiti [@usk-zakon-o-inspekcijama#101].",
+    "reviewed": false
+  },
+  {
+    "id": "izuzece-sluzbenika",
+    "topic": "Kancelarijsko poslovanje",
+    "q": "Kada se službena osoba mora izuzeti iz upravnog postupka?",
+    "alt": [
+      "izuzeće službene osobe",
+      "sukob interesa u upravnom postupku",
+      "službenik u srodstvu sa strankom",
+      "zahtjev za izuzeće"
+    ],
+    "answer": "Izuzima se ako je [@fbih-zakon-o-upravnom-postupku#42]:\n- u istom predmetu stranka, suovlaštenik, svjedok, vještak, punomoćnik ili zastupnik\n- **srodnik** stranke, zastupnika ili punomoćnika: krvni u pravoj liniji, u pobočnoj do **4. stepena**, bračni drug ili po tazbini do **2. stepena**, i kad je brak prestao\n- s njima u odnosu staraoca, usvojioca, usvojenika ili hranioca\n- učestvovao u **prvostepenom** postupku\n\n**Stranka** može tražiti izuzeće i zbog drugih okolnosti koje dovode u sumnju nepristrasnost, ali ih mora navesti. Do odluke službenik radi samo ono što ne trpi odgađanje [@fbih-zakon-o-upravnom-postupku#44].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-placeno-odsustvo",
+    "topic": "Radni odnosi",
+    "q": "Koliko dana plaćenog odsustva ima radnik i za šta?",
+    "alt": [
+      "umro otac koliko slobodnih dana",
+      "smrt člana porodice slobodni dani",
+      "ženim se koliko slobodnih dana",
+      "plaćeno odsustvo",
+      "slobodni dani za smrt u porodici",
+      "slobodni dani za vjenčanje",
+      "slobodan dan za davanje krvi",
+      "slobodni dani za vjerski praznik",
+      "neplaćeno odsustvo"
+    ],
+    "answer": "Do **7 radnih dana** u kalendarskoj godini: stupanje u brak, porođaj supruge, teža bolest i smrt člana uže porodice ili domaćinstva [@fbih-zakon-o-radu#53].\n\n- **Davalac krvi:** najmanje 1 plaćen dan za svako darivanje [@fbih-zakon-o-radu#53].\n- **Vjerske ili tradicijske potrebe:** do 4 radna dana godišnje, od toga **2 plaćena** [@fbih-zakon-o-radu#54].\n- **Obrazovanje i drugi slučajevi:** prema kolektivnom ugovoru ili pravilniku o radu [@fbih-zakon-o-radu#53].\n- **Neplaćeno odsustvo** poslodavac može odobriti na pisani zahtjev; prava i obaveze iz rada tada miruju [@fbih-zakon-o-radu#54].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-porodiljno",
+    "topic": "Radni odnosi",
+    "q": "Koliko traje porođajno odsustvo i može li ga koristiti otac?",
+    "alt": [
+      "žena rodila koliko odsustvo",
+      "porodiljno odsustvo",
+      "porodiljsko",
+      "otac na porodiljnom",
+      "pola radnog vremena poslije porodiljnog"
+    ],
+    "answer": "**Jednu godinu neprekidno** [@fbih-zakon-o-radu#62].\n\n- Može početi **28 dana** prije očekivanog porođaja, po nalazu ljekara [@fbih-zakon-o-radu#62].\n- Može biti kraće, ali ne kraće od **42 dana** poslije porođaja [@fbih-zakon-o-radu#62].\n- **Otac** ga može koristiti nakon tih 42 dana, ako se roditelji sporazumiju [@fbih-zakon-o-radu#62].\n\n**Poslije odsustva** postoji pravo na pola radnog vremena: do 1. godine djeteta, a za blizance, treće i svako sljedeće dijete do 2. godine, ako kanton nije propisao duže [@fbih-zakon-o-radu#63]. Ako je djetetu po nalazu potrebna pojačana njega, jedan roditelj to pravo ima do **3. godine** [@fbih-zakon-o-radu#64].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-odmori",
+    "topic": "Radni odnosi",
+    "q": "Kolika je pauza u toku rada, dnevni i sedmični odmor?",
+    "alt": [
+      "pauza na poslu",
+      "odmor između dva radna dana",
+      "sedmični odmor",
+      "rad nedjeljom",
+      "rad na dan odmora"
+    ],
+    "answer": "- **Pauza:** najmanje **30 minuta** ako se radi duže od 6 sati; ne uračunava se u radno vrijeme [@fbih-zakon-o-radu#44]\n- **Dnevni odmor:** najmanje **12 sati** neprekidno; na sezonskim poslovima 10 sati, a za maloljetnike 12 [@fbih-zakon-o-radu#45]\n- **Sedmični odmor:** najmanje **24 sata** neprekidno [@fbih-zakon-o-radu#46]\n\nNa dan sedmičnog odmora radi se samo kod više sile, vanrednog povećanja posla koje se ne može riješiti drugačije, sprječavanja gubitka kvarljive robe i u slučajevima iz kolektivnog ugovora ili pravilnika. Zamjenski dan daje se u roku od najviše **dvije sedmice** [@fbih-zakon-o-radu#46].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-odredjeno",
+    "topic": "Radni odnosi",
+    "q": "Koliko najduže može trajati ugovor o radu na određeno vrijeme?",
+    "alt": [
+      "ugovor na određeno vrijeme",
+      "ugovor na određeno tri godine",
+      "prelazak na neodređeno",
+      "kad ugovor postaje stalni"
+    ],
+    "answer": "Najduže **tri godine** [@fbih-zakon-o-radu#22].\n\nAko radnik s istim poslodavcem radi po uzastopnim ugovorima **duže od tri godine bez prekida**, smatra se da je na **neodređeno**. Isto važi i kad u ugovoru uopšte ne piše trajanje [@fbih-zakon-o-radu#22].\n\nUgovor na određeno ne može prestati za vrijeme liječenja od **povrede na radu** ili profesionalne bolesti, osim kod težeg prijestupa ili teže povrede radne obaveze. To produženje ga ne pretvara u ugovor na neodređeno [@fbih-zakon-o-radu#71].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-otpremnina",
+    "topic": "Radni odnosi",
+    "q": "Kada radnik ima pravo na otpremninu i kolika je?",
+    "alt": [
+      "otpremnina",
+      "visina otpremnine",
+      "otpremnina kod otkaza",
+      "otpremnina invalid II kategorije"
+    ],
+    "answer": "Kad poslodavac otkaže ugovor na **neodređeno** nakon najmanje **2 godine** neprekidnog rada, osim ako je razlog kršenje ili neispunjavanje obaveza radnika [@fbih-zakon-o-radu#111].\n\n- **Najmanje** trećina prosječne plaće iz posljednja tri mjeseca za svaku navršenu godinu rada kod tog poslodavca [@fbih-zakon-o-radu#111]\n- **Najviše** šest takvih prosječnih plaća [@fbih-zakon-o-radu#111]\n- Radnik s **promijenjenom radnom sposobnosti**: najmanje 50 % više [@fbih-zakon-o-radu#74]\n\nTačan iznos određuje kolektivni ugovor, pravilnik o radu ili ugovor o radu, a isplata se uređuje pisanim ugovorom [@fbih-zakon-o-radu#111].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-bolovanje",
+    "topic": "Radni odnosi",
+    "q": "Koja prava i obaveze ima radnik na bolovanju ili nakon povrede na radu?",
+    "alt": [
+      "dobio otkaz na bolovanju",
+      "može li radnik na bolovanju dobiti otkaz",
+      "bolovanje",
+      "povreda na radu prava",
+      "otkaz na bolovanju",
+      "rok za prijavu bolovanja",
+      "povratak s bolovanja"
+    ],
+    "answer": "**Obaveza radnika:** pisanim putem obavijestiti poslodavca najkasnije za **3 dana** od početka spriječenosti [@fbih-zakon-o-radu#72].\n\n**Povreda na radu ili profesionalna bolest:** za vrijeme liječenja nema otkaza, osim kod težeg prijestupa ili teže povrede radne obaveze [@fbih-zakon-o-radu#71].\n\n**Povratak** [@fbih-zakon-o-radu#72]:\n- do **6 mjeseci** spriječenosti: na iste poslove, ako je radnik sposoban\n- **duže:** ako nema tih ni drugih odgovarajućih poslova, moguć je raspored prema spremi i sposobnosti, a otkaz tek kad ni to nije moguće i nakon konsultacija s vijećem zaposlenika\n\n**Invalid II kategorije:** poslodavac nudi ugovor za poslove za koje je radnik sposoban, ako postoje ili su mogući uz prekvalifikaciju [@fbih-zakon-o-radu#73]. Radnik ima pravo na naknadu plaće [@fbih-zakon-o-radu#81].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-zastita-prava",
+    "topic": "Radni odnosi",
+    "q": "Koji su rokovi kad poslodavac povrijedi pravo radnika?",
+    "alt": [
+      "zahtjev za zaštitu prava",
+      "tužba protiv poslodavca rok",
+      "žalba radnika poslodavcu",
+      "diskriminacija na poslu",
+      "radni spor rok"
+    ],
+    "answer": "1. **Zahtjev poslodavcu** u roku od **30 dana** od dostavljanja odluke ili saznanja za povredu [@fbih-zakon-o-radu#114].\n2. Poslodavac ima **30 dana** da udovolji [@fbih-zakon-o-radu#114].\n3. **Tužba sudu** u daljih **90 dana** [@fbih-zakon-o-radu#114].\n\nBez prethodnog zahtjeva nema sudske zaštite, **osim** za naknadu štete i druga novčana potraživanja [@fbih-zakon-o-radu#114].\n\n**Diskriminacija ima kraće rokove:** zahtjev za 15 dana od saznanja, poslodavac odgovara za 15, a tužba ide u daljih 30 dana [@fbih-zakon-o-radu#12].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-odbijanje-opasno",
+    "topic": "Radni odnosi",
+    "q": "Smije li radnik odbiti posao koji je opasan po život i zdravlje?",
+    "alt": [
+      "šef tjera na opasan posao",
+      "odbijanje opasnog rada",
+      "opasan posao odbiti",
+      "neposredna opasnost po život radnika",
+      "radnik napustio radno mjesto zbog opasnosti"
+    ],
+    "answer": "**Da**, ako smatra da mu prijeti neposredna opasnost po život i zdravlje [@fbih-zakon-o-zastiti-na-radu#53].\n\n- **Mora odmah obavijestiti** neposrednog rukovodioca i/ili radnika za zaštitu na radu, inspektora rada i predstavnika radnika [@fbih-zakon-o-zastiti-na-radu#53].\n- **Inspekcija rada** odmah izlazi na lice mjesta i naređuje mjere ili zabranjuje rad, ili radniku obrazlaže zašto zahtjev nije osnovan [@fbih-zakon-o-zastiti-na-radu#53].\n- Radnik **ne smije trpjeti posljedice**, osim ako poslodavac dokaže da se udaljio neopravdano [@fbih-zakon-o-zastiti-na-radu#53].",
+    "reviewed": false
+  },
+  {
+    "id": "radni-maloljetnici-nocni",
+    "topic": "Radni odnosi",
+    "q": "Koja ograničenja važe za maloljetne radnike i noćni rad?",
+    "alt": [
+      "rad maloljetnika",
+      "maloljetnik u šumi",
+      "noćni rad trudnice",
+      "noćni rad",
+      "ljekarski pregled noćnih radnika"
+    ],
+    "answer": "**Maloljetnici** ne smiju raditi naročito teške fizičke poslove ni poslove s povećanim rizikom za život, zdravlje i razvoj [@fbih-zakon-o-radu#57]. **Noćni rad** im je zabranjen; privremeni izuzetak moguć je kod havarije, više sile i zaštite interesa Federacije, uz saglasnost inspekcije rada [@fbih-zakon-o-radu#42].\n\n**Trudnice** ne rade noću od **6. mjeseca** trudnoće, a majke i usvojitelji do **2. godine** djeteta [@fbih-zakon-o-radu#41].\n\n**Noćnim radnicima** poslodavac osigurava ljekarski pregled najmanje **jednom u dvije godine** [@fbih-zakon-o-radu#41].",
+    "reviewed": false
+  },
+  {
+    "id": "penzija-uslovi",
+    "topic": "Radni odnosi",
+    "q": "Koji su uslovi za starosnu penziju?",
+    "alt": [
+      "starosna penzija",
+      "kad mogu u penziju",
+      "40 godina staža",
+      "uslovi za penzionisanje",
+      "65 godina penzija"
+    ],
+    "answer": "Jedno od sljedećeg [@fbih-zakon-o-penzijskom-osiguranju#40]:\n- **65 godina** života i najmanje **15 godina staža osiguranja**\n- **65 godina** života i najmanje **20 godina penzijskog staža**\n- **40 godina staža osiguranja**, bez obzira na godine života\n\nKo ima staž s **uvećanim trajanjem**, starosna granica mu se snižava za ukupno uvećanje [@fbih-zakon-o-penzijskom-osiguranju#41].",
+    "reviewed": false
+  },
+  {
+    "id": "strajk-najava",
+    "topic": "Radni odnosi",
+    "q": "Kako se i koliko ranije najavljuje štrajk?",
+    "alt": [
+      "najava štrajka",
+      "rok za najavu štrajka",
+      "organizovanje štrajka"
+    ],
+    "answer": "Pismeno, poslodavcu, najkasnije **10 dana prije početka** [@fbih-zakon-o-strajku#4].\n\nNajava sadrži **razloge, mjesto, dan i vrijeme** početka. Organizator istovremeno obavještava i nadležno ministarstvo unutrašnjih poslova [@fbih-zakon-o-strajku#4].",
+    "reviewed": false
+  },
+  {
+    "id": "nabavke-zalba",
+    "topic": "Poslovanje preduzeća",
+    "q": "Koji je rok za žalbu u postupku javne nabavke i kome se podnosi?",
+    "alt": [
+      "žalba na tender",
+      "rok za žalbu javna nabavka",
+      "žalba KRŽ-u",
+      "žalba na izbor ponuđača"
+    ],
+    "answer": "Podnosi se **KRŽ-u putem ugovornog organa**, pisano, u najmanje tri primjerka [@bih-zakon-o-javnim-nabavkama#99].\n\n**Rokovi** [@bih-zakon-o-javnim-nabavkama#101]:\n- na obavještenje, tendersku dokumentaciju ili njene izmjene: **10 dana** od objave\n- na otvaranje ponuda: **5 dana** od prijema zapisnika\n- na odluku o kvalifikovanosti, izboru ili poništenju: **10 dana** od prijema\n- kad organ propusti donijeti odluku: **10 dana** od dana kad ju je trebalo donijeti\n- ugovor zaključen bez postupka: **30 dana** od saznanja, najkasnije 1 godina od zaključenja",
+    "reviewed": false
+  },
+  {
+    "id": "nabavke-podugovaranje",
+    "topic": "Poslovanje preduzeća",
+    "q": "Smije li izvođač dio ugovora dati podugovaraču?",
+    "alt": [
+      "podugovaranje",
+      "podizvođač",
+      "odobrenje podugovarača",
+      "izvođač doveo podizvođača"
+    ],
+    "answer": "**Da, uz prethodno pismeno odobrenje** ugovornog organa za svaki bitan dio ugovora [@bih-zakon-o-javnim-nabavkama#73].\n\n- Ugovorni organ **ne može zabraniti** podugovaranje, ali može tražiti da se ponuđač o njemu izjasni [@bih-zakon-o-javnim-nabavkama#73].\n- Dobavljač unaprijed prijavljuje ko je podugovarač i šta preuzima; organ odgovara najkasnije za **15 dana** [@bih-zakon-o-javnim-nabavkama#73].\n- Odbijanje mora imati **objektivne razloge** [@bih-zakon-o-javnim-nabavkama#73].\n- Zaključeni podugovor dostavlja se **prije početka** njegove realizacije [@bih-zakon-o-javnim-nabavkama#73].",
+    "reviewed": false
+  },
+  {
+    "id": "nabavke-bez-objave",
+    "topic": "Poslovanje preduzeća",
+    "q": "Kada je dozvoljen pregovarački postupak bez objave obavještenja?",
+    "alt": [
+      "pregovarački postupak bez objave",
+      "direktno pregovaranje s dobavljačem",
+      "hitna nabavka bez tendera"
+    ],
+    "answer": "Samo **izuzetno** [@bih-zakon-o-javnim-nabavkama#21]:\n- u otvorenom ili ograničenom postupku **nije bilo nijedne prihvatljive ponude**, a uslovi se nisu bitno promijenili\n- u ograničenom postupku niko nije tražio učešće ili niko nije kvalifikovan, uz iste uslove\n- zbog tehničkih ili umjetničkih razloga ili **ekskluzivnih prava** ugovor može izvršiti samo određeni dobavljač\n- **krajnja hitnost** zbog nepredvidivih događaja, kad se ne mogu ispoštovati minimalni rokovi\n\nHitnost ne smije biti posljedica postupanja samog ugovornog organa [@bih-zakon-o-javnim-nabavkama#21].",
+    "reviewed": false
+  },
+  {
+    "id": "vlasnistvo-suma",
+    "topic": "Zemljište i gradnja",
+    "q": "U čijem su vlasništvu šume?",
+    "alt": [
+      "vlasništvo šuma",
+      "ko je vlasnik šume",
+      "čije su šume",
+      "dokaz vlasništva privatne šume"
+    ],
+    "answer": "Šume i šumsko zemljište su u vlasništvu **države** (državne šume) ili **fizičkih i pravnih lica** (privatne šume) [@usk-zakon-o-sumama#43].\n\n- **Privatna** je šuma za koju lice dokaže vlasništvo dokumentima iz zemljišne knjige [@usk-zakon-o-sumama#50].\n- Pravo upravljanja ili korištenja državne šume ne može se pretvoriti u vlasništvo [@usk-zakon-o-sumama#43].",
+    "reviewed": false
   }
 ]
