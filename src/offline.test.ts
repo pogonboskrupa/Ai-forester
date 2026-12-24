@@ -1,8 +1,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { buildFaqIndex, matchFaq } from './answer';
-import { DEV_CASES, FINAL_CASES, FRESH_CASES, HOLDOUT_CASES } from './offline.cases';
-import { answerOffline, articleAnswer, buildKnowledge, faqFits, findArticle, findDefinition, isFollowUp, relatedQuestions, standaloneQuestion } from './offline';
+import { DETAIL_CASES, DEV_CASES, FINAL_CASES, FRESH_CASES, HOLDOUT_CASES, LAST_CASES, UNSEEN_CASES } from './offline.cases';
+import { answerOffline, articleAnswer, buildKnowledge, findArticle, findCandidates, findDefinition, isFollowUp, pickFaq, readKnowledge, relatedQuestions, standaloneQuestion } from './offline';
 import { BUSINESS_TOPICS, buildIndex, retrieve, setBusinessLaws } from './search';
 import { similarity, stem } from './stem';
 import { tokenize } from './text';
@@ -61,6 +61,16 @@ describe('sastavljanje odgovora', () => {
     const laws = [law('z', 'Zakon o šumama', ['Uniformu nosi čuvar šuma (čl. 5).', 'Kazna za nošenje tuđe uniforme je 500 KM (čl. 5).'])];
     expect(run('ko nosi uniformu a kolika je kazna', [], laws).text).toMatch(/^- Kazna za nošenje/);
   });
+  it('čitanje u koracima daje isto znanje kao odjednom', () => {
+    const steps = readKnowledge([], [old, now]);
+    let step = steps.next();
+    while (!step.done) step = steps.next();
+    expect([...step.value.postings]).toEqual([...buildKnowledge([], [old, now]).postings]);
+  });
+  it('glagol i imenica od njega su srodni', () => {
+    expect(similarity(stem('objavljuje'), stem('objavljivanje'))).toBeGreaterThan(0.8);
+    expect(similarity(stem('zakupnina'), stem('zakup'))).toBe(0);
+  });
   it('bez podudaranja priznaje da nema odgovora', () => {
     const a = run('recept za pitu od jabuka', [old]);
     expect(a.confident).toBe(false);
@@ -81,19 +91,44 @@ describe.skipIf(!has)('odgovori bez AI-ja nad stvarnom bazom', () => {
   const map = new Map(arts.map((a) => [a.id, a]));
   const byId = (id: string) => map.get(id);
   const k = buildKnowledge(laws, arts);
-  const offline = (question: string) => answerOffline({ question, knowledge: k, candidates: retrieve(index, question, 40), byId, faq });
+  const offline = (question: string) => answerOffline({ question, knowledge: k, candidates: retrieve(index, question, 25), byId, faq });
+  const prepared = (q: string) => pickFaq(k, faq, matchFaq(faqIndex, faq, q), q);
   const reply = (q: string): string => {
-    const hit = matchFaq(faqIndex, faq, q);
-    return (hit && faqFits(k, q, hit) ? hit.answer : offline(q).text).replace(/\*\*/g, '');
+    return (prepared(q)?.answer ?? offline(q).text).replace(/\*\*/g, '');
   };
 
   // Neka pitanja su namjerno ostala neodgovorena: broj ne smije pasti kad se mijenja algoritam ili baza.
-  it('na skupu od 95 pitanja traženi podatak je u odgovoru najmanje 88 puta', () => {
+  it('na skupu od 95 pitanja traženi podatak je u odgovoru najmanje 92 puta', () => {
     const all = [...DEV_CASES, ...HOLDOUT_CASES, ...FRESH_CASES, ...FINAL_CASES];
     const missed = all.filter(([q, re]) => !re.test(reply(q))).map(([q]) => q);
     expect(all).toHaveLength(95);
-    expect(missed.length, missed.join('\n')).toBeLessThanOrEqual(7);
+    expect(missed.length, missed.join('\n')).toBeLessThanOrEqual(3);
   }, 60_000);
+
+  it('na skupu od 83 pitanja o detaljima tačan član je među izvorima najmanje 68 puta', () => {
+    const all = [...DETAIL_CASES, ...UNSEEN_CASES, ...LAST_CASES];
+    const missed = all.filter(([q, ...ids]) => !(prepared(q) ?? offline(q)).sourceIds.some((id) => ids.includes(id))).map(([q]) => q);
+    expect(all).toHaveLength(83);
+    expect(all.flatMap(([, ...ids]) => ids).filter((id) => !map.has(id))).toEqual([]);
+    expect(missed.length, missed.join('\n')).toBeLessThanOrEqual(15);
+  }, 60_000);
+
+  it('na da/ne pitanje prva dolazi rečenica koja zabranjuje ili dopušta', () => {
+    const a = offline('može li se prodati državna šuma');
+    expect(a.sourceIds[0]).toBe('usk-zakon-o-sumama#48');
+    expect(a.text.slice(0, 200)).toContain('Zabranjen je promet državnih šuma');
+  });
+
+  it('pripremljen odgovor ne ide na pitanje o drugoj temi', () => {
+    expect(prepared('može li se prodati državna šuma')).toBeNull();
+    const own = faq.filter((f) => prepared(f.q)?.id !== f.id).map((f) => f.q);
+    expect(own).toEqual([]);
+  }, 30_000);
+  it('projekat s odabranim propisima ne vraća druge propise', () => {
+    const found = findCandidates(k, 'doznaka stabala', 20, ['usk-pravilnik-doznaka']);
+    expect(found.length).toBeGreaterThan(0);
+    expect(found.every((a) => a.lawId === 'usk-pravilnik-doznaka')).toBe(true);
+  });
 
   it.each(['koliko košta iphone', 'ko je predsjednik amerike', 'kako popraviti menjač na traktoru', 'koliko je star Tito'])('ne izmišlja: %s', (q) => {
     expect(offline(q).confident).toBe(false);
