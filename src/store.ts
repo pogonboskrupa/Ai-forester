@@ -3,7 +3,7 @@ import { batch, computed, effect, signal } from '@preact/signals';
 import type MiniSearch from 'minisearch';
 import type { Article, Conversation, FaqEntry, LawInfo, Msg, Project, UserLaw } from './types';
 import { buildFaqIndex, matchFaq } from './answer';
-import { answerOffline, articleAnswer, buildKnowledge, faqFits, findArticle, relatedQuestions, standaloneQuestion, type Knowledge } from './offline';
+import { answerOffline, articleAnswer, findArticle, pickFaq, readKnowledge, relatedQuestions, standaloneQuestion, type Knowledge } from './offline';
 import { orgAnchors } from './org';
 import { findSummaryLaw, summaryMarkdown } from './summary';
 import { BUSINESS_TOPICS, setBusinessLaws } from './search';
@@ -21,7 +21,7 @@ export type View = 'chat' | 'library' | 'project' | 'settings' | 'import' | 'too
 
 const uid = () => crypto.randomUUID();
 const CONTEXT_K = 8;
-const OFFLINE_K = 40; // bez AI-ja se više kandidata ponovo rangira po stavovima
+const OFFLINE_K = 25; // bez AI-ja se više kandidata ponovo rangira po stavovima
 const HISTORY_TURNS = 8;
 
 export const articles = signal<Article[]>([]);
@@ -65,10 +65,32 @@ export function toast(text: string, kind: Toast['kind'] = 'ok'): void {
 
 const search = createSearchIndex();
 let faqIndex: MiniSearch<FaqEntry> | null = null;
-/** Pročitano znanje (rezimei, definicije) za odgovaranje bez AI-ja; obnavlja se kad se promijene propisi. */
+/** Pročitano znanje (rezimei, definicije, indeks riječi) za odgovaranje bez AI-ja; čita se ponovo kad se promijene propisi. */
 let knowledgeCache: Knowledge | null = null;
-const knowledge = (): Knowledge => (knowledgeCache ??= buildKnowledge(laws.value, articles.value));
-const warmUp = (delay: number): void => { whenIdle(() => void search.warm().then(() => { whenIdle(() => void knowledge(), 200); }), delay); };
+let reading: ReturnType<typeof readKnowledge> | null = null;
+/** Čita dalje dok ima vremena; vraća true kad je sve pročitano. */
+function readOn(until: number): boolean {
+  if (knowledgeCache) return true;
+  reading ??= readKnowledge(laws.value, articles.value);
+  do {
+    const step = reading.next();
+    if (step.done) {
+      knowledgeCache = step.value;
+      reading = null;
+      return true;
+    }
+  } while (performance.now() < until);
+  return false;
+}
+/** Pitanje koje stigne prije kraja čitanja dovrši samo ostatak. */
+const knowledge = (): Knowledge => {
+  readOn(Infinity);
+  return knowledgeCache!;
+};
+function warmKnowledge(): void {
+  if (!readOn(performance.now() + 10)) setTimeout(warmKnowledge, 0);
+}
+const warmUp = (delay: number): void => { whenIdle(() => void search.warm().then(warmKnowledge), delay); };
 const byId = computed(() => new Map(articles.value.map((a) => [a.id, a])));
 export const articleById = (id: string) => byId.value.get(currentId(id));
 export const lawById = (id: string) => laws.value.find((l) => l.id === id);
@@ -137,6 +159,7 @@ function rebuildCorpus(): void {
   setBusinessLaws(laws.value.filter((l) => l.topic && BUSINESS_TOPICS.has(l.topic)).map((l) => l.id));
   search.setArticles(all);
   knowledgeCache = null;
+  reading = null;
   if (ready.value) warmUp(300); // korpus se promijenio: indeks se obnavlja u praznom hodu
 }
 
@@ -299,8 +322,8 @@ async function generate(convId: string, question: string, history: Msg[], opts: 
   }
 
   // 2) Provjereni odgovor iz baze čestih pitanja: trenutan, besplatan, isti svaki put.
-  const match = !opts.forceAi && faqIndex ? matchFaq(faqIndex, faq.value, full) : null;
-  const hit = match && match.answer !== lastReply?.text && faqFits(knowledge(), full, match) ? match : null;
+  const match = !opts.forceAi && faqIndex ? pickFaq(knowledge(), faq.value, matchFaq(faqIndex, faq.value, full), full) : null;
+  const hit = match && match.answer !== lastReply?.text ? match : null;
   if (hit) {
     finish({ id: msgId, role: 'assistant', text: hit.answer, sourceIds: hit.sourceIds, related: relatedQuestions(knowledge(), full, faq.value, hit.id), kind: 'faq', model: hit.reviewed ? 'Provjeren odgovor' : 'Pripremljen odgovor · nacrt', ts: Date.now() });
     return;
@@ -370,6 +393,7 @@ export async function sendMessage(text: string): Promise<void> {
     updatedAt: Date.now(),
   }));
   await privatePending;
+  await new Promise((r) => setTimeout(r, 0)); // pitanje se prikaže prije nego što počne traženje odgovora
   await generate(convId, q, history);
 }
 

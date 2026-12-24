@@ -1,4 +1,5 @@
 import { emphasize, linkRefs } from './summary';
+import { relatedStems } from './concepts';
 import { fold } from './text';
 import { oneTypo, similarity, stem, words } from './stem';
 import type { Article, FaqEntry, LawInfo } from './types';
@@ -10,30 +11,24 @@ import type { Article, FaqEntry, LawInfo } from './types';
 
 const STOP = new Set(
   words(
-    'ko sta sto kako koji koja koje kojem kojim kojeg kojoj koga kome kom cega cime li da je su sam smo ste bi biti bude budu u i se si za na od do sa o a ali ili mi me ja ti on ona oni nas nase moze mogu mozemo mozes smije smijem smiju smijemo treba trebam trebamo mora moram moraju moramo morati kada kad gdje koliko kolika koliki kolike kakva kakav kakve iz po pri bez ako te to ta taj ovo ova ovaj jel dali jesu jeste nije nisu ne ima imam imaju imamo neko nesto samo vise jos onda zatim molim reci objasni kaze pise dobiti dobijem poslije prije kod prema kroz radi zbog ni niti nego kao mu ga ih im joj jedan jedna uraditi raditi ceka cekati hocu hoce hocemo platiti',
+    'ko sta sto kako koji koja koje kojem kojim kojeg kojoj koga kome kom cega cime li da je su sam smo ste bi biti bude budu u i se si za na od do sa o a ali ili mi me ja ti on ona oni nas nase moze mogu mozemo mozes smije smijem smiju smijemo treba trebam trebamo mora moram moraju moramo morati kada kad gdje koliko kolika koliki kolike kakva kakav kakve iz po pri bez ako te to ta taj ovo ova ovaj jel dali jesu jeste nije nisu ne ima imam imaju imamo neko nesto samo vise jos onda zatim molim reci objasni kaze pise dobiti dobijem poslije prije kod prema kroz radi zbog ni niti nego kao mu ga ih im joj jedan jedna ciji cija cije cijem cijoj uraditi raditi ceka cekati hocu hoce hocemo platiti dugo manja manji manju manje veca veci vece',
   ),
 );
-const WEAK = new Set(words('zakon zakona zakonu pravilnik propis propisa clan clana clanu odredba najveca najmanja dozvoljeno dozvoljen dozvoljena dozvoljene posebno dugo potrebno rok roku roka dana godina godine federacije bih fbih usk').map(stem));
+const WEAK = new Set(words('zakon zakona zakonu pravilnik propis propisa clan clana clanu odredba najveca najmanja dozvoljeno dozvoljen dozvoljena dozvoljene posebno potrebno rok roku roka dana godina godine federacije bih fbih usk').map(stem));
 
-/** Riječi koje ljudi koriste umjesto izraza iz propisa. Svaka grupa je jedan pojam. */
-const CONCEPTS: readonly (readonly string[])[] = [
-  'plata placa zarada', 'prevoz prijevoz transport prevoziti', 'radnik zaposlenik uposlenik zaposleni', 'trupac oblovina balvan klada',
-  'ogrev ogrjevno ogrjev', 'kazna globa kaznjava kazniti kaznom', 'lugar cuvar', 'penzija mirovina', 'otkaz otpustiti razrijesen otpustanje',
-  'jelka jelke', 'vatra lozenje paljenje loziti', 'pasa ispasa pasarenje stoka ovce koze', 'motorka pila pilama', 'potok rijeka vodotok vodotoka povrsinska vodno',
-  'auto vozilo kamion traktor motor motornim', 'tender nabavka nabavci nabavke', 'ugovor sporazum', 'firma preduzece drustvo pravno', 'sumarija podruznica',
-  'porijeklo podrijetlo porijekla', 'sjeci sjeca sjece posjeci', 'cetinar cetinara smrca smrce jela bor', 'vrijeme vremena sezona', 'zastara zastarijeva zastarjelost zastariti zastarjeti', 'potpisati potpisivanje potpisivanja', 'kora koranje okoriti guliti guljenje', 'ukradeno krada kradeno krivicnog', 'put putevi cesta cestu ceste',
-  'baznu gsm bazne', 'zatvor zatvorom', 'koncesija koncesije', 'kupac kupovina kupiti kupi', 'prodaja prodavati prodaje', 'sef rukovodilac direktor', 'nocu nocni', 'zalba zaliti zali zalbe',
-  'opasan opasna opasno opasnost opasni', 'posao posla poslovi poslova', 'pretezak preopterecen pretovaren prekoracenje prekoracenjem tezina tezinu opterecenje opterecenja', 'smanjuje umanjuje smanjenje', 'ranije prijevremeni prijevremena prijevremenog', 'pocinje pocetka pocetak', 'vrsta nacin vrste nacina', 'lagerovati lagerovanje skladistiti skladistenje stovariste',
-  'zenka krmaca', 'lov lovna lovi lovi loviti lova', 'sirina sirok siroka', 'evidencija registar', 'medvjed medved', 'pecat zig cekic', 'napraviti izraditi izradivati', 'saditi posaditi', 'prikljucak prikljuciti spaja', 'EUDR deforestacija deforestacijom', 'sedmicno nedjeljno',
-].map((g) => [...new Set(words(g).map(stem))]);
+const YES_NO = /^(moze|mogu|mozemo|smije|smijem|smiju|smijemo|da li|je li|jel)\b/;
+/** Rečenica koja nešto zabranjuje ili dopušta, dakle odgovara na da/ne pitanje. */
+const RULING = /zabranj|nije (dozvolj|dopu)|ne (smije|mo[zž]e|mogu)|dozvoljen|dopu[sš]ten|mogu? se|mo[zž]e (se|samo)|samo (ako|uz|u svrhu)/i;
 
 /** Vrsta podatka koju pitanje traži: takva rečenica mora sadržavati iznos, rok ili procenat. */
 const WANTS: readonly (readonly [RegExp, RegExp])[] = [
+  [/^ko (moze|mogu|smije) (biti|se|postati)/, /(može|mogu) (biti|se)|imenuje se|mora (imati|ispunj)|uslov|uvjet/i],
+  [/^koj[aei] su\b|^nabroj|^sta (mora|treba)? ?sadrz/, /:|naročito/],
   [/kazn|globa|cijen|zakupnin|kosta|placa se|naknada? iznos/, /\d\s?(KM|%)|zatvor/],
   [/\bkada?\b/, /\d{1,2}\.\s?\d{1,2}\.|\d\. ?(januar|februar|mart|april|maj|jun|jul|avgust|septemb|oktob|novemb|decemb)|godišnj/i],
   [/\brok|koliko (dana|dugo|traje|godin|mjesec|se ceka|vremena|prije)|trajanj|\btraje\b/, /\d+\.?\s?(dana?|mjesec|godin|sat)|\d{1,2}\.\s?\d{1,2}\.|\d\. (januar|februar|mart|april|maj|jun|jul|avgust|septemb|oktob|novemb|decemb)|(dva|dvije|tri|četiri|pet|šest|sedam|osam|deset|petnaest) (dana|godin|mjesec)|jednom godišnje|nakon|prije/i],
   [/koliko|kolik|sirin|visin|velicin/, /\d/],
-  [/^ko\b|\bko (je|ima|moze|vodi|vrsi|izdaje|mora)/, /vodi|izdaje|vrši|donosi|utvrđuje|obavlja|dužan|mogu|može|pripada/],
+  [/^ko\b|\bko (je|ima|moze|vodi|vrsi|izdaje|mora|donosi|propisuje)/, /vodi|izdaje|vrši|donosi|donijet|propis(uje|at)|imenuje|određuje|utvrđuje|obavlja|dužan|mogu|može|pripada/],
 ];
 
 interface Doc { stems: ReadonlySet<string>; title: ReadonlySet<string> }
@@ -46,7 +41,12 @@ export interface Knowledge {
   facts: readonly Fact[];
   definitions: readonly Definition[];
   weight: (s: string) => number;
-  vocabulary: ReadonlySet<string>;
+  /** Osnova riječi → članovi u kojima se javlja, kao parovi [redni broj, učestalost]. */
+  postings: ReadonlyMap<string, readonly number[]>;
+  articles: readonly Article[];
+  lengths: readonly number[];
+  /** Osnove po prva tri slova, da se srodne riječi traže samo među mogućima. */
+  byPrefix: ReadonlyMap<string, readonly string[]>;
 }
 
 const DEF_HEADING = /definicij|pojmov|pojam|znacenj|izraz|termin/;
@@ -56,45 +56,80 @@ const DEF_LINE = /^["„“”]?([^–:"„“”]{3,70}?)["“”]?\s+(?:[–-]
 // "Vlasnik je dužan…", "Lov je zabranjen…" su pravila, ne definicije.
 const NOT_DEF = /^(?:u |na |za |od |po |ako |kad|duz|obavez|odgovor|zabranj|dozvol|potreb|moguc|nije |bi[ot]|pravo |izvrsen|uredjen|propisan|ovlasten)/;
 
-/** Prvo zbirni članovi "Definicije", zatim rečenice "X je …" na početku stava bilo kojeg člana. */
-function readDefinitions(articles: readonly Article[]): Definition[] {
-  const read = (a: Article, glossary: boolean): Definition[] => {
-    const lines = a.text.split('\n');
-    return lines.flatMap((raw, i) => {
-      const line = raw.trim().replace(MARKER, '');
-      const regarded = REGARDED.exec(line);
-      const m = regarded ?? DEF_LINE.exec(line);
-      if (!m || (!glossary && !regarded && (!m[2] || NOT_DEF.test(fold(line.slice(m[0].length)))))) return [];
-      const term = words(m[1]!).filter((w) => !STOP.has(w)).map(stem);
-      if (!term.length || term.length > (glossary ? 6 : 3)) return [];
-      const items = line.endsWith(':') ? lines.slice(i + 1, i + 7).filter((l) => MARKER.test(l.trim())) : [];
-      return [{ term, articleId: a.id, text: [line, ...items].join(' ') }];
-    });
-  };
-  const isGlossary = (a: Article) => DEF_HEADING.test(fold(a.heading)) || /(sljede|slijede)\S+ (znacenj|izraz|pojm)|znacenje:|definicije:|izrazi znace/.test(fold(a.text.slice(0, 260)));
-  const glossary = articles.filter(isGlossary);
-  return [...glossary.flatMap((a) => read(a, true)), ...articles.filter((a) => !isGlossary(a)).flatMap((a) => read(a, false))];
+const isGlossary = (a: Article): boolean =>
+  DEF_HEADING.test(fold(a.heading)) || /(sljede|slijede)\S+ (znacenj|izraz|pojm)|znacenje:|definicije:|izrazi znace/.test(fold(a.text.slice(0, 260)));
+
+/** Definicije iz zbirnog člana, ili rečenice "X je …" na početku stava bilo kojeg člana. */
+function readDefinitions(a: Article, glossary: boolean): Definition[] {
+  const lines = a.text.split('\n');
+  return lines.flatMap((raw, i) => {
+    const line = raw.trim().replace(MARKER, '');
+    const regarded = REGARDED.exec(line);
+    const m = regarded ?? DEF_LINE.exec(line);
+    if (!m || (!glossary && !regarded && (!m[2] || NOT_DEF.test(fold(line.slice(m[0].length)))))) return [];
+    const term = words(m[1]!).filter((w) => !STOP.has(w)).map(stem);
+    if (!term.length || term.length > (glossary ? 6 : 3)) return [];
+    const items = line.endsWith(':') ? lines.slice(i + 1, i + 7).filter((l) => MARKER.test(l.trim())) : [];
+    return [{ term, articleId: a.id, text: [line, ...items].join(' ') }];
+  });
 }
 
-export function buildKnowledge(laws: readonly LawInfo[], articles: readonly Article[]): Knowledge {
+const STEP = 40;
+
+/** Čitanje svih propisa u koracima, da se na telefonu može raditi u pozadini bez zastajkivanja ekrana. */
+export function* readKnowledge(laws: readonly LawInfo[], articles: readonly Article[]): Generator<void, Knowledge> {
   const facts = laws.flatMap((law) => {
     if (!law.summary) return [];
     const title = toStems(law.title);
     const s = law.summary;
     return [...s.points, ...(s.forestry ?? []), ...(s.wood ?? [])].map((text): Fact => ({ law, text, title, stems: toStems(text) }));
   });
-  const df = new Map<string, number>();
-  for (const f of facts) for (const t of f.stems) df.set(t, (df.get(t) ?? 0) + 1);
-  const n = facts.length + 1;
+  yield;
+  const postings = new Map<string, number[]>();
+  const lengths: number[] = [];
+  const definitions: Definition[][] = [[], []];
+  for (const [i, a] of articles.entries()) {
+    const tf = new Map<string, number>();
+    const count = (text: string, by: number) => words(text).forEach((w) => { const s = stem(w); tf.set(s, (tf.get(s) ?? 0) + by); });
+    count(a.text, 1);
+    count(a.heading, 3);
+    let length = 0;
+    for (const [s, n] of tf) {
+      length += n;
+      const list = postings.get(s);
+      if (list) list.push(i, n);
+      else postings.set(s, [i, n]);
+    }
+    lengths.push(length);
+    const glossary = isGlossary(a);
+    definitions[glossary ? 0 : 1]!.push(...readDefinitions(a, glossary));
+    if (i % STEP === 0) yield;
+  }
+  const byPrefix = new Map<string, string[]>();
+  for (const s of postings.keys()) {
+    const p = s.slice(0, 3);
+    const list = byPrefix.get(p);
+    if (list) list.push(s);
+    else byPrefix.set(p, [s]);
+  }
+  const n = articles.length + 1;
+  const df = (s: string) => (postings.get(s)?.length ?? 0) / 2;
   return {
-    facts,
-    definitions: readDefinitions(articles),
-    weight: (s) => (WEAK.has(s) ? 0.25 : 1) * Math.log(1 + n / (1 + (df.get(s) ?? 0))),
-    vocabulary: new Set(df.keys()),
+    facts, postings, articles, lengths, byPrefix,
+    definitions: definitions.flat(), // prvo zbirni članovi "Definicije"
+    weight: (s) => (WEAK.has(s) ? 0.25 : 1) * Math.log(1 + n / (1 + df(s))),
   };
 }
 
-interface Term { forms: readonly string[]; weight: number }
+export function buildKnowledge(laws: readonly LawInfo[], articles: readonly Article[]): Knowledge {
+  const steps = readKnowledge(laws, articles);
+  for (;;) {
+    const r = steps.next();
+    if (r.done) return r.value;
+  }
+}
+
+interface Term { forms: readonly string[]; weight: number; known: boolean; memo: Map<string, number> }
 
 /** Značajne riječi pitanja, svaka sa svojim sinonimima; greška u kucanju se ispravlja prema rječniku propisa. */
 export function queryTerms(k: Knowledge, question: string): Term[] {
@@ -104,36 +139,79 @@ export function queryTerms(k: Knowledge, question: string): Term[] {
 }
 let last: { k: Knowledge; question: string; terms: Term[] } | null = null;
 
+const similarIn = (k: Knowledge, s: string): string[] => (k.byPrefix.get(s.slice(0, 3)) ?? []).filter((v) => similarity(s, v) > 0);
+
 function readTerms(k: Knowledge, question: string): Term[] {
   const stems = [...new Set(words(question).filter((w) => !STOP.has(w)).map(stem))];
-  const seen = new Set<readonly string[]>();
-  return stems.flatMap((s) => {
-    const known = [...k.vocabulary].some((v) => similarity(s, v) > 0) || CONCEPTS.some((g) => g.includes(s));
-    const fixed = known ? s : ([...k.vocabulary].find((v) => oneTypo(s, v)) ?? s);
-    const group = CONCEPTS.find((g) => g.includes(fixed));
-    if (group) {
-      if (seen.has(group)) return [];
-      seen.add(group);
+  const used = new Set<string>();
+  return stems.flatMap((s): Term[] => {
+    if (used.has(s)) return [];
+    const isKnown = (x: string) => similarIn(k, x).length > 0 || relatedStems(x).length > 0;
+    let fixed = s;
+    if (!isKnown(s)) {
+      // Od mogućih ispravki uzima se riječ koja je u propisima najčešća.
+      const options = [...k.postings.keys()].filter((v) => oneTypo(s, v));
+      fixed = options.sort((a, b) => k.postings.get(b)!.length - k.postings.get(a)!.length)[0] ?? s;
     }
-    return [{ forms: [fixed, ...(group ?? []).filter((g) => g !== fixed)], weight: k.weight(fixed) }];
+    const forms = [fixed, ...relatedStems(fixed)];
+    forms.forEach((f) => used.add(f));
+    // Riječ koju propisi ne poznaju, a ima srodan izraz, vrijedi koliko i taj izraz.
+    const present = forms.find((f) => k.postings.has(f)) ?? fixed;
+    return [{ forms, weight: k.weight(present), known: isKnown(fixed), memo: new Map() }];
   });
 }
 
-const bestMatch = (forms: readonly string[], doc: ReadonlySet<string>): number => {
+/** Članovi koji pokrivaju najviše značajnih riječi pitanja (BM25 nad punim osnovama riječi i sinonimima). */
+export function findCandidates(k: Knowledge, question: string, max: number, scope?: readonly string[]): Article[] {
+  const total = new Map<number, number>();
+  const average = k.lengths.reduce((a, b) => a + b, 0) / (k.lengths.length || 1);
+  for (const term of queryTerms(k, question)) {
+    const best = new Map<number, number>();
+    term.forms.forEach((form, i) => {
+      for (const s of similarIn(k, form)) {
+        const scale = (s === form ? 1 : 0.75) * (i ? 0.85 : 1);
+        const list = k.postings.get(s)!;
+        for (let p = 0; p < list.length; p += 2) {
+          const doc = list[p]!;
+          const tf = list[p + 1]!;
+          const value = (scale * tf * 2.2) / (tf + 1.2 * (0.4 + (0.6 * k.lengths[doc]!) / average));
+          if (value > (best.get(doc) ?? 0)) best.set(doc, value);
+        }
+      }
+    });
+    for (const [doc, v] of best) total.set(doc, (total.get(doc) ?? 0) + v * term.weight);
+  }
+  const allowed = scope?.length ? new Set(scope) : null;
+  return [...total]
+    .filter(([doc]) => !allowed || allowed.has(k.articles[doc]!.lawId))
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, max)
+    .map(([doc]) => k.articles[doc]!);
+}
+
+/** Koliko riječ iz teksta odgovara pojmu iz pitanja (0–1); pamti se jer se iste riječi stalno ponavljaju. */
+function wordMatch(term: Term, word: string): number {
+  const known = term.memo.get(word);
+  if (known !== undefined) return known;
+  const value = term.forms.reduce((best, f, i) => Math.max(best, similarity(f, word) * (i ? 0.9 : 1)), 0);
+  term.memo.set(word, value);
+  return value;
+}
+
+function bestMatch(term: Term, doc: ReadonlySet<string>): number {
   let best = 0;
-  forms.forEach((f, i) => {
-    const scale = i === 0 ? 1 : 0.9;
-    if (doc.has(f)) best = Math.max(best, scale);
-    else if (best < 0.75) for (const d of doc) best = Math.max(best, similarity(f, d) * scale);
-  });
+  for (const word of doc) {
+    best = Math.max(best, wordMatch(term, word));
+    if (best === 1) break;
+  }
   return best;
-};
+}
 
 /** Koliki dio (po težini) značajnih riječi pitanja tekst pokriva, 0–1. Riječ samo iz naslova propisa vrijedi manje. */
 export function coverage(terms: readonly Term[], doc: Doc, titleWeight = 0.85): number {
   const total = terms.reduce((s, t) => s + t.weight, 0);
   if (!total) return 0;
-  return terms.reduce((s, t) => s + t.weight * Math.max(bestMatch(t.forms, doc.stems), titleWeight * bestMatch(t.forms, doc.title)), 0) / total;
+  return terms.reduce((s, t) => s + t.weight * Math.max(bestMatch(t, doc.stems), titleWeight * bestMatch(t, doc.title)), 0) / total;
 }
 
 const typeBonus = (q: string, text: string): number => {
@@ -142,6 +220,14 @@ const typeBonus = (q: string, text: string): number => {
 };
 /** Kad se pita za kaznu, tekst iste teme koji kaznu ne spominje nije odgovor. */
 const offTopic = (q: string, text: string): number => (/kazn|globa/.test(q) && !/kazn|globa|zatvor/.test(fold(text)) ? 0.5 : 1);
+/** Kaznene odredbe ponavljaju riječi svakog pravila; odgovor su samo kad se pita za kaznu ili krivicu. */
+const penalClause = (q: string, text: string): number =>
+  !/kazn|globa|zatvor|krivic|prekrsaj/.test(q) && /kazni(t|ti)? (ce|se)|kaznit|kaznom|krivicn\w* djel/.test(fold(text)) ? -0.15 : 0;
+/** Rečenica koja počinje pojmom iz pitanja govori upravo o njemu ("Stranka u postupku može biti…"). */
+const subjectBonus = (terms: readonly Term[], text: string): number => {
+  const start = new Set(words(text.slice(0, 90)).filter((w) => !/^\d/.test(w)).slice(0, 4).map(stem));
+  return Math.min(0.12, 0.06 * terms.filter((t) => [...start].some((w) => similarity(t.forms[0]!, w) > 0)).length);
+};
 const LEVEL_BONUS: Partial<Record<Article['level'], number>> = { USK: 0.04, ŠPD: 0.03, FBiH: 0.01 };
 
 export interface Scored<T> { item: T; score: number; cover: number }
@@ -153,7 +239,7 @@ export function rankFacts(k: Knowledge, question: string, scope?: readonly strin
     .filter((f) => !scope?.length || scope.includes(f.law.id))
     .map((item) => {
       const cover = coverage(terms, item) * offTopic(q, item.text);
-      return { item, cover, score: cover + (cover > 0.3 ? typeBonus(q, item.text) + (LEVEL_BONUS[item.law.level] ?? 0) - Math.min(0.05, item.stems.size / 2000) : 0) };
+      return { item, cover, score: cover + (cover > 0.3 ? typeBonus(q, item.text) + penalClause(q, item.text) + subjectBonus(terms, item.text) + (LEVEL_BONUS[item.law.level] ?? 0) - Math.min(0.05, item.stems.size / 2000) : 0) };
     })
     .filter((x) => x.cover > 0.3)
     .sort((a, b) => b.score - a.score);
@@ -164,26 +250,47 @@ const splitUnits = (text: string): string[] =>
 
 export interface Passage { article: Article; text: string }
 
+interface Prepared { heading: Doc; whole: Doc; units: readonly { unit: string; text: string; doc: Doc }[] }
+const prepared = new WeakMap<Article, Prepared>();
+
+/** Član razložen na stavove s osnovama riječi; pamti se dok je član u upotrebi. */
+function prepare(article: Article): Prepared {
+  const known = prepared.get(article);
+  if (known) return known;
+  const title = toStems(`${article.lawTitle} ${article.heading}`);
+  const units = splitUnits(article.text);
+  const result: Prepared = {
+    heading: { stems: toStems(article.heading), title: new Set() },
+    whole: { stems: toStems(article.text), title },
+    units: units.map((unit, i) => {
+      // Stavka nabrajanja ima smisla tek uz uvodnu rečenicu ("Zabranjeno je:").
+      const lead = /^(\(?\d+[.)]|[a-z]\)|[-–•])/.test(unit) ? (units.slice(0, i).reverse().find((x) => x.endsWith(':')) ?? '') : '';
+      const text = lead ? `${lead} ${unit}` : unit;
+      return { unit, text, doc: { stems: toStems(text), title } };
+    }),
+  };
+  prepared.set(article, result);
+  return result;
+}
+
 /** Najbolji stav (jedna do dvije rečenice) svakog kandidata iz pretrage. */
 export function rankPassages(k: Knowledge, question: string, candidates: readonly Article[]): Scored<Passage>[] {
   const terms = queryTerms(k, question);
   const q = fold(question);
   return candidates
     .flatMap((article, rank): Scored<Passage>[] => {
-      const units = splitUnits(article.text);
-      const title = toStems(`${article.lawTitle} ${article.heading}`);
-      const heading = coverage(terms, { stems: toStems(article.heading), title: new Set() });
-      const best = units
-        .map((u, i) => {
-          // Stavka nabrajanja ima smisla tek uz uvodnu rečenicu ("Zabranjeno je:").
-          const lead = /^(\(?\d+[.)]|[a-z]\)|[-–•])/.test(u) ? (units.slice(0, i).reverse().find((x) => x.endsWith(':')) ?? '') : '';
-          const text = lead ? `${lead} ${u}` : u;
-          const cover = coverage(terms, { stems: toStems(text), title }, 0.4) * offTopic(q, text);
-          return { text, cover, score: cover + (cover > 0.3 ? typeBonus(q, u) : 0) };
+      const p = prepare(article);
+      const best = p.units
+        .map(({ unit, text, doc }) => {
+          const cover = coverage(terms, doc, 0.4) * offTopic(q, text);
+          return { text, cover, score: cover + (cover > 0.3 ? typeBonus(q, unit) + penalClause(q, text) + subjectBonus(terms, unit) + (YES_NO.test(q) && RULING.test(unit) ? 0.12 : 0) - Math.min(0.08, text.length / 6000) : 0) };
         })
         .sort((a, b) => b.score - a.score)[0];
       if (!best) return [];
-      return [{ item: { article, text: best.text }, cover: best.cover, score: best.score + 0.15 * heading + (LEVEL_BONUS[article.level] ?? 0) - rank * 0.003 }];
+      // Pojmovi pitanja često stoje u različitim stavovima istog člana.
+      const whole = coverage(terms, p.whole, 0.4);
+      const heading = coverage(terms, p.heading);
+      return [{ item: { article, text: best.text }, cover: best.cover, score: best.score + 0.3 * heading + 0.3 * whole + (LEVEL_BONUS[article.level] ?? 0) - rank * 0.003 }];
     })
     .sort((a, b) => b.score - a.score);
 }
@@ -272,16 +379,29 @@ export function answerOffline({ question, knowledge, candidates, pins = [], byId
   };
 
   const facts = rankFacts(knowledge, question, scope);
-  const passages = rankPassages(knowledge, question, [...pins, ...candidates.filter((c) => !pins.some((p) => p.id === c.id))]);
+  // Prednost imaju članovi iz oba izvora: indeksa pretrage i pročitanog znanja.
+  const own = findCandidates(knowledge, question, 40, scope);
+  const pool = [...new Map([...pins, ...own, ...candidates].map((a) => [a.id, byId(a.id) ?? a])).values()];
+  const ranked = rankPassages(knowledge, question, pool);
+  const yesNo = YES_NO.test(fold(question));
+  // Na da/ne pitanje ispred ostalih ide gotovo jednako dobar stav koji nešto zabranjuje ili dopušta.
+  const rules = (p: Scored<Passage>) => yesNo && p.cover >= CONFIDENT && p.score >= ranked[0]!.score - 0.2 && RULING.test(p.item.text);
+  const passages = [...ranked.filter(rules), ...ranked.filter((p) => !rules(p))];
+  // Riječ koju propisi uopšte ne poznaju nosi bitan dio pitanja: odgovor ne može biti siguran.
+  const terms = queryTerms(knowledge, question);
+  const alien = terms.filter((t) => !t.known).reduce((n, t) => n + t.weight, 0) >= 0.35 * terms.reduce((n, t) => n + t.weight, 0);
   const top = facts[0];
-  const direct = top && top.cover >= CONFIDENT ? facts.filter((f) => f.cover >= CONFIDENT * 0.9 && f.score >= top.score - 0.12).slice(0, 3) : [];
+  // Član koji pitanje pokriva bitno bolje od rezimea je konkretniji odgovor.
+  const lead = passages[0];
+  const ruling = !!lead && !!top && rules(lead) && !RULING.test(top.item.text);
+  const specific = !!top && ((lead?.cover ?? 0) - top.cover > 0.2 || ruling);
+  const direct = top && !specific && top.cover >= CONFIDENT ? facts.filter((f) => f.cover >= CONFIDENT * 0.9 && f.score >= top.score - 0.12).slice(0, 3) : [];
   // Bitna riječ pitanja koju najbolja tvrdnja ne spominje dobija svoju tvrdnju ("maloljetnici" + "motorna pila").
   if (top && direct.length && direct.length < 3) {
-    const terms = queryTerms(knowledge, question);
     const heaviest = Math.max(...terms.map((t) => t.weight));
-    const missed = terms.find((t) => t.weight >= heaviest * 0.75 && !direct.some((d) => bestMatch(t.forms, d.item.stems) || bestMatch(t.forms, d.item.title)));
-    const extra = missed && facts.find((f) => !direct.includes(f) && bestMatch(missed.forms, f.item.stems) > 0);
-    if (extra) direct.push(extra);
+    const missed = terms.find((t) => t.weight >= heaviest * 0.75 && !direct.some((d) => bestMatch(t, d.item.stems) || bestMatch(t, d.item.title)));
+    const other = missed && facts.find((f) => !direct.includes(f) && bestMatch(missed, f.item.stems) > 0);
+    if (other) direct.push(other);
   }
   const definition = findDefinition(knowledge, question);
   const parts: string[] = [];
@@ -289,19 +409,20 @@ export function answerOffline({ question, knowledge, candidates, pins = [], byId
   if (definition && (!scope?.length || scope.includes(definition.articleId.split('#')[0]!))) {
     parts.push(`${bold(clip(definition.text, 700))} ${cite(definition.articleId)}\n_${byId(definition.articleId)?.lawTitle ?? ''}_`);
   }
-  const strong = passages.filter((p) => p.cover >= (parts.length || direct.length ? 0.6 : 0.5)).slice(0, parts.length || direct.length ? 2 : 4);
+  const strong = passages.filter((p) => p.cover >= (parts.length || direct.length ? 0.6 : 0.5)).slice(0, parts.length || direct.length ? 3 : 4);
   // Bez sigurnog odgovora pokazuju se i najbliže tvrdnje, uz jasnu napomenu.
-  const near = direct.length || definition ? [] : facts.filter((f) => f.cover >= NEAR).slice(0, 3);
+  // Uz konkretniji član ostaje i najbliža tvrdnja iz rezimea, ali iza njega.
+  const extra = specific ? facts.filter((f) => f.cover >= 0.5).slice(0, 2) : [];
+  const near = direct.length || definition || specific ? [] : facts.filter((f) => f.cover >= NEAR).slice(0, 3);
   const claims = direct.length ? direct : near;
-  const sure = parts.length > 0 || direct.length > 0 || (passages[0]?.cover ?? 0) >= CONFIDENT;
-  if (claims.length) {
-    const lines = claims.map(({ item }) => {
+  const sure = !alien && (parts.length > 0 || direct.length > 0 || (passages[0]?.cover ?? 0) >= CONFIDENT);
+  const listFacts = (list: readonly Scored<Fact>[]): string =>
+    list.map(({ item }) => {
       const refs = linkRefs(item.text, item.law, (id) => !!byId(id)).flatMap((p) => (typeof p === 'string' ? [] : [p.id]));
       const text = item.text.replace(/\s*\((?:čl\.|članovi?|dio)[^)]*\)/giu, '').trim();
       return `- ${bold(text)} ${[...new Set(refs)].map(cite).join('')} _(${item.law.title})_`;
-    });
-    parts.push(lines.join('\n'));
-  }
+    }).join('\n');
+  if (claims.length) parts.push(listFacts(claims));
 
   const shown = strong.length || parts.length ? strong : passages.filter((p) => p.cover >= 0.4).slice(0, 3);
   if (shown.length) {
@@ -312,6 +433,7 @@ export function answerOffline({ question, knowledge, candidates, pins = [], byId
     });
     parts.push(`${claims.length || definition ? '#### Iz teksta propisa\n' : ''}${quotes.join('\n\n')}`);
   }
+  if (extra.length) parts.push(`#### Povezano\n${listFacts(extra)}`);
   if (!parts.length) {
     return { text: 'U propisima koje imam nisam našao odgovor na ovo pitanje. Pokušajte drugim riječima ili navedite propis i član, npr. **„član 33 zakona o šumama“**.', sourceIds, related: relatedQuestions(knowledge, question, faq), confident: false };
   }
@@ -321,11 +443,33 @@ export function answerOffline({ question, knowledge, candidates, pins = [], byId
 
 /** Pripremljen odgovor vrijedi samo ako stvarno pokriva pitanje i ako neka tvrdnja iz propisa ne odgovara bitno bolje. */
 export function faqFits(k: Knowledge, question: string, f: FaqEntry): boolean {
-  const cover = Math.max(...[f.q, ...f.alt, `${f.q} ${f.alt.join(' ')}`].map((s) => coverage(queryTerms(k, question), { stems: toStems(s), title: toStems(f.topic) })));
+  const terms = queryTerms(k, question);
+  const asked = { stems: toStems(question), title: new Set<string>() };
+  const phrases = [f.q, ...f.alt];
+  const cover = Math.max(...[...phrases, phrases.join(' ')].map((s) => coverage(terms, { stems: toStems(s), title: toStems(f.topic) })));
+  // I obrnuto: pitanje mora sadržavati glavni pojam pripremljenog pitanja ("prodaja šume" nije "otpremni iskaz").
+  const back = Math.max(...phrases.map((s) => coverage(readTerms(k, s), asked)));
+  if (back < 0.5) return false;
   // Pitanje o kazni ne zadovoljava odgovor na istu temu koji kazne ne spominje.
   if (/kazn|globa/.test(fold(question)) && !/kazn|globa|zatvor/.test(fold([f.q, ...f.alt, f.answer].join(' ')))) return false;
   const fact = rankFacts(k, question)[0]?.cover ?? 0;
-  return cover >= 0.5 && fact - cover < 0.25 && !(fact >= 0.85 && cover < 0.7);
+  const passage = rankPassages(k, question, findCandidates(k, question, 15))[0]?.cover ?? 0;
+  return cover >= 0.5 && passage - cover < 0.3 && fact - cover < 0.25 && !(fact >= 0.85 && cover < 0.7);
+}
+
+/**
+ * Pripremljen odgovor za pitanje: prijedlog grube pretrage ako stvarno odgovara, inače pitanje koje
+ * istim ili srodnim riječima pita isto (poklapanje u oba smjera).
+ */
+export function pickFaq(k: Knowledge, faq: readonly FaqEntry[], rough: FaqEntry | null, question: string): FaqEntry | null {
+  if (rough && faqFits(k, question, rough)) return rough;
+  const stems = { stems: toStems(question), title: new Set<string>() };
+  const terms = queryTerms(k, question);
+  const best = faq
+    .flatMap((f) => [f.q, ...f.alt].map((phrase) => ({ f, there: coverage(terms, { stems: toStems(phrase), title: new Set() }), back: coverage(readTerms(k, phrase), stems) })))
+    .filter((x) => x.there >= 0.85 && x.back >= 0.7)
+    .sort((a, b) => b.there + b.back - a.there - a.back)[0];
+  return best && faqFits(k, question, best.f) ? best.f : null;
 }
 
 /** Pripremljena pitanja na istu temu; korisniku su sljedeći korak kad nema AI-ja da pita dalje. */

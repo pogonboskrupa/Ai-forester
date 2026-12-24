@@ -6,7 +6,19 @@ import { fold } from './text';
  */
 const ENDINGS = ['ovima', 'evima', 'ijama', 'ujemo', 'ajući', 'ovati', 'ama', 'ima', 'oga', 'ega', 'omu', 'emu', 'ovi', 'evi', 'ove', 'ova', 'iti', 'ati', 'eti', 'uje', 'uju', 'ajo', 'aju', 'ju', 'om', 'em', 'og', 'eg', 'im', 'ih', 'oj', 'am', 'a', 'e', 'i', 'o', 'u'].map(fold);
 
+const cache = new Map<string, string>();
+
+/** Ista riječ se u propisima ponavlja hiljadama puta, pa se osnova računa jednom. */
 export function stem(word: string): string {
+  const known = cache.get(word);
+  if (known !== undefined) return known;
+  const s = computeStem(word);
+  if (cache.size > 150_000) cache.clear();
+  cache.set(word, s);
+  return s;
+}
+
+function computeStem(word: string): string {
   // đ se kuca kao "đ", "dj" ili "d"
   const w = fold(word).replace(/dj/g, 'd');
   if (/\d/.test(w) || w.length < 4) return w;
@@ -23,11 +35,15 @@ const commonPrefix = (a: string, b: string): number => {
   return i;
 };
 
+/** Glagol i imenica od njega: objavljuje – objavljivanje, izvoditi – izvođenje. */
+const root = (s: string): string => s.replace(/^(.{4,}?)(ivanj|avanj|anj|enj|uj)$/, '$1');
+
 /** 1 = ista riječ, 0,75 = isti korijen (prodaja – prodavati), 0 = nije isto. */
 export function similarity(a: string, b: string): number {
   if (a === b) return 1;
   // "otpremnina" nije "otpremni", "zakupnina" nije "zakup"
   if (/nin$/.test(a) !== /nin$/.test(b)) return 0;
+  if (root(a) === root(b)) return 0.9;
   const p = commonPrefix(a, b);
   return p >= 4 && p >= Math.min(a.length, b.length) - 1 && p >= Math.max(a.length, b.length) * 0.6 ? 0.75 : 0;
 }
