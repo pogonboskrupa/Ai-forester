@@ -2,7 +2,7 @@
 
 Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `scripts/import-law.py`), vladausk.ba (Službeni glasnik USK), fmpvs.gov.ba (Službene novine FBiH), faolex.fao.org. Raw tekst: `data/raw/`, metapodaci: `data/registry.json`. Izdvajanje iz PDF-a: `scripts/extract_acts.py`.
 
-## Učitano (84 propisa)
+## Učitano (86 propisa)
 | Tema | Nivo | Akt | Glasnik |
 |---|---|---|---|
 | Šumarstvo | USK | Zakon o šumama USK | Sl. glasnik USK 22/12, 16/16, 12/17, 25/17, 4/19, 23/23, 8/26 (neslužbeni prečišćeni tekst) |
@@ -89,8 +89,11 @@ Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `script
 | Poslovanje preduzeća | FBiH | Zakon o finansijskom upravljanju i kontroli u javnom sektoru FBiH | Sl. novine FBiH 38/16 |
 | Poslovanje preduzeća | FBiH | Zakon o obligacionim odnosima (FBiH) | Sl. list SFRJ 29/78, 39/85, 45/89, 57/89; Sl. list RBiH 2/92, 13/93, 13/94; Sl. novine FBiH 29/03, 42/11 (neslužbeni prečišćeni tekst) |
 | Poslovanje preduzeća | FBiH | Zakon o visini stope zatezne kamate FBiH | Sl. novine FBiH 18/20 |
+| Šumarstvo | EU | Uredba EU o proizvodima bez deforestacije (EUDR) | SL EU L 150/2023, 2023/1115; izmjene 2024/3234 i 2025/2650 |
+| Šumarstvo | EU | EUDR – prilozi i popis zemalja po riziku | SL EU 2023/1115, prilozi I–III (samo drvo); 2025/1093 |
 
 **Napomene**
+- EUDR je prečišćeni tekst od 26. 12. 2025. na hrvatskom. Delegirana uredba (EU) 2026/2102, koja mijenja Prilog I, nije unesena.
 - Zakon o šumama USK je prečišćeni tekst zaključno sa 8/26. Izmjene Uredbe o šumama FBiH (26/10, 60/11) su zasebni akti, nisu ugrađene u osnovni tekst.
 - Zakon o lovstvu FBiH je prečišćeni radni materijal.
 - Federalni zakon o šumama ne postoji; šumarstvo FBiH uređuje **Uredba o šumama** (83/09), a USK **Zakon o šumama** (22/12).
@@ -103,4 +106,4 @@ Izvori: advokat-prnjavorac.com (neslužbeni prečišćeni tekstovi; uvoz `script
 - Obrasci (prilozi III–VI) uz uredbe o procjeni uticaja i okolinskoj dozvoli
 - Pravilnik o registrima sjemena (28/06): izvorni PDF je nepotpun (članovi 26-31 nedostaju)
 - Odluka o visini naknade (USK): skenirani PDF, treba OCR; Uputstvo o naknadama (USK): link ne radi
-- Odluka o ŠGO (Sl. nov. FBiH 41/21, 46/21), pravilnici o sjemenu iz 2024 (52/24), EUDR (Uredba EU 2023/1115)
+- Odluka o ŠGO (Sl. nov. FBiH 41/21, 46/21), pravilnici o sjemenu iz 2024 (52/24)

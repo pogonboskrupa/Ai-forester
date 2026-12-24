@@ -2,7 +2,7 @@ import { useState } from 'preact/hooks';
 import { citedNumbers, renderMarkdown } from '../md';
 import { isConfigured } from '../settings';
 import { shareText } from '../share';
-import { articleById, editLastQuestion, lawById, openSourceId, regenerate, toast } from '../store';
+import { articleById, editLastQuestion, lawById, openSourceId, regenerate, sendMessage, toast } from '../store';
 import type { Article, Msg } from '../types';
 import { Icon } from './Icon';
 
@@ -116,6 +116,12 @@ export function AssistantMessage({ m, last, streamingText, question = '' }: { m:
         <div class={`md ${streamingText !== undefined ? 'caret' : ''}`} onClick={onClick} dangerouslySetInnerHTML={{ __html: renderMarkdown(text, ids.length) }} />
       )}
       {m && <SourceChips ids={ids} text={text} />}
+      {m && last && !!m.related?.length && (
+        <div class="related">
+          <span class="related-title">Srodna pitanja</span>
+          {m.related.map((q) => <button key={q} onClick={() => void sendMessage(q)}><Icon name="search" size={14} /><span>{q}</span></button>)}
+        </div>
+      )}
       {m && last && (m.kind === 'faq' || m.kind === 'search') && isConfigured() && (
         <button class="btn sm ask-ai" onClick={() => void regenerate({ forceAi: true })}><Icon name="sparkle" size={14} /> Pitaj AI za detaljniji odgovor</button>
       )}

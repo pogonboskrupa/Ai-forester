@@ -24,6 +24,7 @@
   --fbih: #1f4f9c;
   --bih: #8f5206;
   --spd: #6f358f;
+  --eu: #0b5f6e;
   --shadow: 0 10px 30px rgba(12, 30, 20, 0.18);
   --shadow-sm: 0 0 0 transparent; /* plohe dijele linije, ne sjenke; sjenku ima samo ono što lebdi */
   --pine: #143526; /* okvir aplikacije, isti u obje teme */
@@ -68,7 +69,7 @@
     --usk: #79c79b;
     --fbih: #8db4f5;
     --bih: #e6ae62;
-    --spd: #cda6e8;
+    --spd: #cda6e8; --eu: #7fcbd9;
     --shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
     color-scheme: dark;
   }
@@ -97,7 +98,7 @@
   --usk: #79c79b;
   --fbih: #8db4f5;
   --bih: #e6ae62;
-  --spd: #cda6e8;
+  --spd: #cda6e8; --eu: #7fcbd9;
   --shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
   color-scheme: dark;
 }
@@ -201,6 +202,7 @@ input[type='checkbox'] { accent-color: var(--accent); width: 16px; height: 16px;
 .badge.lvl-USK { color: var(--usk); background: color-mix(in srgb, var(--usk) 12%, transparent); }
 .badge.lvl-FBiH { color: var(--fbih); background: color-mix(in srgb, var(--fbih) 12%, transparent); }
 .badge.lvl-ŠPD { color: var(--spd); background: color-mix(in srgb, var(--spd) 12%, transparent); }
+.badge.lvl-EU { color: var(--eu); background: color-mix(in srgb, var(--eu) 12%, transparent); }
 .badge.lvl-BiH { color: var(--bih); background: color-mix(in srgb, var(--bih) 14%, transparent); }
 
 /* ---------- Layout ---------- */
@@ -264,6 +266,12 @@ input[type='checkbox'] { accent-color: var(--accent); width: 16px; height: 16px;
 .source-more { height: 30px; padding: 0 10px; border-radius: var(--radius); border: 1px dashed var(--border-strong); color: var(--muted); font-size: 0.84rem; }
 .source-more:hover { color: var(--text); border-color: var(--accent); }
 .panel-scrim { display: none; }
+.msg-user { scroll-margin-top: 12px; }
+.related { display: grid; gap: 6px; margin: 4px 0 2px; }
+.related-title { color: var(--muted); font-size: 0.84rem; font-weight: 600; }
+.related button { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: var(--text); text-align: left; }
+.related button:hover { border-color: var(--accent); }
+.related .icon { flex: none; color: var(--muted); }
 .msg-actions { display: flex; align-items: center; gap: 2px; opacity: 0.75; }
 .msg-ai:hover .msg-actions { opacity: 1; }
 .msg-actions .muted { margin-left: 8px; }

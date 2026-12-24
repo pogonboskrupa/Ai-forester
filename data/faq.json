@@ -837,5 +837,33 @@
     ],
     "answer": "Kad je registrovan najmanje **12 mjeseci**, finansira se pretežno iz članarina i vlastitih izvora [@fbih-zakon-o-reprezentativnosti#5] i ima najmanje **20% zaposlenih** kao članove [@fbih-zakon-o-reprezentativnosti#6]. Ako to niko ne ispunjava, reprezentativan je sindikat s najviše članova [@fbih-zakon-o-reprezentativnosti#10].\n\n1. Sindikat podnosi zahtjev **poslodavcu**.\n2. Poslodavac odlučuje rješenjem u roku od **30 dana**.\n3. Ako ne odluči, sindikat se obraća ministarstvu nadležnom za rad [@fbih-zakon-o-reprezentativnosti#20].\n\nReprezentativni sindikat kolektivno pregovara i zaključuje kolektivne ugovore [@fbih-zakon-o-reprezentativnosti#22]. Pred poslodavcem svoje članove mogu zastupati svi sindikati [@fbih-zakon-o-reprezentativnosti#4].",
     "reviewed": false
+  },
+  {
+    "id": "eudr-sta-trazi",
+    "topic": "Promet drveta",
+    "q": "Šta kupac iz EU traži od nas zbog EUDR uredbe?",
+    "alt": [
+      "EUDR uredba obaveze",
+      "izvoz drveta u EU dokumentacija",
+      "geolokacija sječe za kupca iz EU",
+      "uredba o deforestaciji šta trebamo",
+      "od kada važi EUDR",
+      "kad počinje primjena EUDR uredbe"
+    ],
+    "answer": "Od **30. decembra 2026.** drvo smije na tržište EU samo uz izjavu o dužnoj pažnji [@eu-uredba-eudr#38][@eu-uredba-eudr#3]. Podnosi je **prvo lice iz EU** koje drvo stavi u promet, najčešće uvoznik [@eu-uredba-eudr#7], ali podatke mora dobiti od vas.\n\n**Pripremite za svaku isporuku** [@eu-uredba-eudr#9]:\n- vrstu drveta, s naučnim (latinskim) nazivom, i količinu\n- zemlju proizvodnje i datum ili period sječe\n- **geolokaciju** svih čestica s kojih drvo potiče: koordinate sa šest decimala, a za čestice veće od **4 ha** poligon [@eu-uredba-eudr#2]\n- dokaze da je sječa zakonita: osnova, doznaka, projekat za izvođenje, otpremni iskaz\n\n**Olakšica:** BiH je zemlja **niskog rizika** [@eu-uredba-eudr-prilozi#5], pa uvoznik ne mora raditi procjenu rizika ako drvo nije miješano s drvetom nepoznatog porijekla [@eu-uredba-eudr#13].\n\nPopis dokaza o zakonitosti je prijedlog prema našim propisima; uredba ih ne nabraja. Tačan format dogovorite s kupcem.",
+    "reviewed": false
+  },
+  {
+    "id": "eudr-proizvodi",
+    "topic": "Promet drveta",
+    "q": "Na koje se proizvode od drva odnosi EUDR?",
+    "alt": [
+      "EUDR pelet ogrjev piljevina",
+      "EUDR proizvodi popis",
+      "da li EUDR važi za palete",
+      "EUDR namještaj parket"
+    ],
+    "answer": "Na gotovo sve proizvode od drva:\n- ogrjevno drvo, pelet, sječka, piljevina, drveni ugljen, **trupci**, pragovi, **rezana građa**, furnir, ploče [@eu-uredba-eudr-prilozi#1]\n- palete i ambalaža koje se prodaju kao roba, građevinska stolarija, papir, drveni namještaj [@eu-uredba-eudr-prilozi#2]\n\nAmbalaža koja samo nosi ili štiti drugi proizvod nije obuhvaćena [@eu-uredba-eudr-prilozi#2].\n\nPopis je u septembru 2026. djelimično izmijenjen, a ta izmjena nije u aplikaciji. Za konkretnu carinsku oznaku provjerite važeći Prilog I na EUR-Lexu.",
+    "reviewed": false
   }
 ]

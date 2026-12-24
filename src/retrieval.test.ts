@@ -29,7 +29,7 @@ describe.skipIf(!existsSync(file))('sinonimi', () => {
   });
 });
 
-import { buildFaqIndex, extractiveAnswer, matchFaq } from './answer';
+import { buildFaqIndex, matchFaq } from './answer';
 import type { FaqEntry } from './types';
 
 const faqFile = 'public/data/faq.json';
@@ -80,16 +80,6 @@ describe.skipIf(!existsSync(faqFile))('provjereni odgovori', () => {
   it('ne vraća gotov odgovor za nepovezana pitanja', () => {
     expect(m('Koliko košta lovačka karta za divlju svinju?')).toBeNull();
     expect(m('Kako se registruje rasadnik sadnica?')).toBeNull();
-  });
-});
-
-describe.skipIf(!existsSync(file))('odgovor bez AI-ja', () => {
-  const arts = JSON.parse(readFileSync(file, 'utf8')) as Article[];
-  const idx = buildIndex(arts);
-  it('izdvaja rečenice s citatima', () => {
-    const ans = extractiveAnswer('rok važenja otpremnog iskaza', retrieve(idx, 'rok važenja otpremnog iskaza', 5));
-    expect(ans).toContain('[1]');
-    expect(ans).toMatch(/48 sati/);
   });
 });
 

@@ -7,7 +7,9 @@ export function fold(s: string): string {
 }
 
 export function tokenize(s: string): string[] {
+  // đ se kuca kao "đ", "dj" ili "d" (gradnja puta: "gradenje", "gradjenje")
   return fold(s)
+    .replace(/dj/g, 'd')
     .split(/[^a-z0-9]+/)
     .filter((t) => t.length > 1)
     .map((t) => (t.length > 5 ? t.slice(0, 5) : t));

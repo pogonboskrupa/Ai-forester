@@ -125,6 +125,7 @@ export function Home() {
               <button class="btn mark" disabled={!q.trim()}>Pitaj</button>
             </form>
             <ModeBar />
+            <p class="home-status">{laws.value.length} propisa · {articles.value.length.toLocaleString('de-DE')} članova · radi bez interneta</p>
           </div>
         </header>
 

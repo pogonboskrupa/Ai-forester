@@ -82,7 +82,7 @@ button.cite:hover, [data-cite]:hover { background: var(--mark); color: var(--mar
 .row-item.ask .row-lead { color: var(--mark); }
 .ask-row > span { flex: 1; min-width: 0; }
 .lvl { flex: none; width: 48px; font: 700 1.1rem/1 var(--head); color: var(--muted); }
-.lvl-USK { color: var(--usk); } .lvl-FBiH { color: var(--fbih); } .lvl-BiH { color: var(--bih); } .lvl-ŠPD { color: var(--spd); }
+.lvl-USK { color: var(--usk); } .lvl-FBiH { color: var(--fbih); } .lvl-BiH { color: var(--bih); } .lvl-ŠPD { color: var(--spd); } .lvl-EU { color: var(--eu); }
 
 /* ---------- Početna ---------- */
 .page-inner.home-scroll { max-width: none; padding: 0 0 48px; gap: 0; }
@@ -101,6 +101,8 @@ button.cite:hover, [data-cite]:hover { background: var(--mark); color: var(--mar
 .home-top .segmented { background: var(--pine-2); }
 .home-top .segmented button { color: var(--pine-muted); }
 .home-top .segmented button.on { background: var(--pine-fg); color: var(--pine); }
+
+.home-status { margin: 10px 0 0; color: var(--pine-muted); font-size: 0.9rem; }
 .home-body { display: flex; flex-direction: column; gap: 28px; padding-top: 24px; }
 .home-body h2 { margin: 0 0 10px; }
 .index { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--border); overflow: hidden; }

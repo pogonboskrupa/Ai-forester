@@ -1,6 +1,6 @@
 import MiniSearch from 'minisearch';
 import { fold, tokenize } from './text';
-import type { Article, FaqEntry } from './types';
+import type { FaqEntry } from './types';
 
 // Upitne i pomoćne riječi ne nose značenje za podudaranje pitanja.
 const STOP = new Set(
@@ -50,46 +50,6 @@ export function matchFaq(ms: MiniSearch<FaqEntry>, faq: FaqEntry[], question: st
     }
   }
   return best?.entry ?? null;
-}
-
-/** Rečenice/stavovi člana poredani po broju riječi iz pitanja. */
-function bestSentences(text: string, tokens: string[], max: number): string[] {
-  const parts = text
-    .split(/\n|(?<=[.;:])\s+(?=[A-ZČĆŠŽĐ(])/)
-    .map((s) => s.trim())
-    .filter((s) => s.length > 20);
-  const scored = parts.map((s, i) => {
-    const words = new Set(tokenize(s));
-    return { s, i, score: tokens.filter((t) => words.has(t)).length };
-  });
-  const top = scored.filter((x) => x.score > 0).sort((a, b) => b.score - a.score || a.i - b.i).slice(0, max);
-  return (top.length ? top : scored.slice(0, 1)).sort((a, b) => a.i - b.i).map((x) => (x.s.length > 420 ? `${x.s.slice(0, 400)}…` : x.s));
-}
-
-/** Odgovor bez AI-ja: najrelevantnije odredbe s izdvojenim rečenicama, uz citate [n]. */
-export function extractiveAnswer(question: string, ctx: Article[], max = 5): string {
-  if (!ctx.length) {
-    return 'Nisam pronašao odredbe koje odgovaraju pitanju. Pokušajte drugim riječima (npr. "doznaka", "otpremni iskaz", "kazna za sječu") ili pretražite Biblioteku.';
-  }
-  const tokens = contentTokens(question);
-  const shown = ctx.slice(0, max);
-  const pos = new Map(ctx.map((a, i) => [a.id, i + 1]));
-  const amends = new Set(shown.flatMap((a) => a.amendedBy ?? []));
-  const blocks = shown.map((a, i) => {
-    const name = `${a.lawTitle}, član ${a.number}${a.heading ? ` – ${a.heading}` : ''}`;
-    const refs = (a.amendedBy ?? []).map((id) => pos.get(id)).filter((n): n is number => !!n);
-    if (refs.length) {
-      // Zastarjeli tekst: kratko, precrtano, uz upućivanje na važeću izmjenu.
-      const quote = bestSentences(a.text, tokens, 1).map((s) => `> ~~${s}~~`).join('\n');
-      return `~~${name}~~ [${i + 1}] – **zastarjeli tekst**, važi izmjena ${refs.map((n) => `[${n}]`).join('')}\n${quote}`;
-    }
-    const title = amends.has(a.id) ? `**Važeća izmjena – ${name}** [${i + 1}]` : `**${name}** [${i + 1}]`;
-    // Članovi zakona o izmjenama su kratki i smisleni samo cijeli.
-    const quotes = amends.has(a.id) ? `> ${a.text.length > 700 ? `${a.text.slice(0, 680)}…` : a.text}`.replace(/\n/g, '\n> ') : bestSentences(a.text, tokens, 2).map((s) => `> ${s}`).join('\n');
-    const outdatedNoRef = a.amendedBy?.length ? '\n_Član je izmijenjen kasnijim zakonom – otvorite izvor za važeći tekst._' : '';
-    return `${title}\n${quotes}${outdatedNoRef}`;
-  });
-  return `Najrelevantnije odredbe za vaše pitanje:\n\n${blocks.join('\n\n')}`;
 }
 
 export const normalizeQuestion = (q: string): string => fold(q).replace(/[^a-z0-9 ]+/g, ' ').trim();

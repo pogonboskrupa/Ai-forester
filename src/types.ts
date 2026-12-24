@@ -1,5 +1,5 @@
 /** ŠPD = interni akti šumskoprivrednog društva (šifrovani paket, src/private.ts). */
-export type Level = 'BiH' | 'FBiH' | 'USK' | 'ŠPD';
+export type Level = 'BiH' | 'FBiH' | 'USK' | 'ŠPD' | 'EU';
 
 /** Rezime propisa: najbitnije stavke s referencama oblika "(čl. 14)"; piše se iz stvarnog teksta propisa. */
 export interface LawSummary {
@@ -65,6 +65,7 @@ export interface Msg {
   model?: string;
   /** faq = provjereni odgovor iz baze, search = odgovor iz pretrage bez AI-ja */
   kind?: 'ai' | 'faq' | 'search';
+  related?: string[]; // srodna pitanja koja se mogu postaviti jednim dodirom
   ts: number;
 }
 
